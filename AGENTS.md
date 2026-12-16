@@ -1,0 +1,2 @@
+# Christendom Atlas
+Read README.md and all docs before implementation. Use only audited public data. Never commit internal research, private addresses, unlicensed images or unresolved sensitive claims. Preserve stable IDs and source provenance. Implement the static Astro/TypeScript site, test it and report remaining defects. No backend or accounts. Do not deploy publicly until owner approves. The media-enrichment and final data release gate must be satisfied before calling the site launch-ready.
