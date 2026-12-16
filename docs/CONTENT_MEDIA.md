@@ -1,0 +1,1 @@
+Use the About text in CONTENT.md. Add a brief image provenance and correction section linking the media credits and a real correction/takedown mechanism. Do not state that every image is licensed or that an attributed source provides permission.

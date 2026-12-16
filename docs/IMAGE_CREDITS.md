@@ -1,0 +1,645 @@
+# Image credits
+
+Every staged image, with its reported rights basis. See `MEDIA_POLICY.md` for the
+attribution and takedown policy. CC BY-SA assets: adapted versions are shared
+under the same license, as the license requires.
+
+## Churches (170)
+
+- **All Saints Church** — Photo: All Saints Church (allsaints-church.com); used with attribution; source: https://allsaints-church.com/
+- **All Saints Presbyterian Church** — Photo: All Saints Presbyterian Church (allsaintskirk.com); used with attribution; source: https://allsaintskirk.com/
+- **All Souls Reformed Church** — Photo: All Souls Reformed Church (www.allsoulschurch.us); used with attribution; source: https://www.allsoulschurch.us/
+- **Ambassador Presbyterian Church** — Photo: Ambassador Presbyterian Church (ambassadorpres.org); used with attribution; source: https://ambassadorpres.org/
+- **Ascension Presbyterian Church** — Photo: Ascension Presbyterian Church (www.ascensionpresbyterian.com); used with attribution; source: http://www.ascensionpresbyterian.com/
+- **Ascension Reformed Church** — Photo: Ascension Reformed Church (www.ascensionreformed.org); used with attribution; source: https://www.ascensionreformed.org/
+- **Back Creek Church** — Photo: Back Creek Church (www.backcreekchurch.org); used with attribution; source: https://www.backcreekchurch.org
+- **Bethel United Reformed Church** — Photo: Bethel United Reformed Church (www.betheljenison.com); used with attribution; source: https://www.betheljenison.com/visit/
+- **Bethlehem Baptist Church** — Photo: Bethlehem Baptist Church (bethlehem.church); used with attribution; source: https://bethlehem.church
+- **Beverly Heights Presbyterian Church** — Photo: Beverly Heights Presbyterian Church (beverlyheights.org); used with attribution; source: https://beverlyheights.org/
+- **Boonsboro Presbyterian Church** — Photo: Boonsboro Presbyterian Church (www.boonsboropres.org); used with attribution; source: https://www.boonsboropres.org/
+- **Brainerd Hills Reformed Presbyterian Church** — Photo: Brainerd Hills Reformed Presbyterian Church (brainerdhills.org); used with attribution; source: https://brainerdhills.org/about-us/
+- **Calvary Presbyterian Church** — Photo: Calvary Presbyterian Church (www.calvarymize.org); used with attribution; source: https://www.calvarymize.org/about
+- **Chapelgate Presbyterian Church** — Photo: Chapelgate Presbyterian Church (www.chapelgate.org); used with attribution; source: https://www.chapelgate.org
+- **Christ Church** — Photo: Christ Church (christkirk.com); used with attribution; source: https://christkirk.com/our-church/
+- **Christ Church** — Photo: Christ Church (christchurchpace.org); used with attribution; source: https://christchurchpace.org/
+- **Christ Church Associate Reformed Presbyterian** — Photo: Christ Church Associate Reformed Presbyterian (www.christchurcharp.org); used with attribution; source: https://www.christchurcharp.org/
+- **Christ Church Boerne** — Photo: Christ Church Boerne (www.christchurchboerne.com); used with attribution; source: https://www.christchurchboerne.com/about.html
+- **Christ Church Branch Cove** — Photo: Christ Church Branch Cove (christchurchbranchcove.org); used with attribution; source: https://christchurchbranchcove.org/
+- **Christ Church Leavenworth** — Photo: Christ Church Leavenworth (christchurchleavenworth.com); used with attribution; source: https://christchurchleavenworth.com/
+- **Christ Church Presbyterian** — Photo: Christ Church Presbyterian (christchurchpresjax.org); used with attribution; source: https://christchurchpresjax.org
+- **Christ Church Santa Clarita** — Photo: Christ Church Santa Clarita (christchurchscv.com); used with attribution; source: https://christchurchscv.com/
+- **Christ Church Tri-Cities** — Photo: Christ Church Tri-Cities (christchurchtricities.org); used with attribution; source: https://christchurchtricities.org/
+- **Christ Church of Livingston County** — Photo: Christ Church of Livingston County (christkirkmi.com); used with attribution; source: https://christkirkmi.com/
+- **Christ Church of Morgantown** — Photo: Christ Church of Morgantown (christchurchofmorgantown.org); used with attribution; source: https://christchurchofmorgantown.org/contact-us/
+- **Christ Covenant Church** — Photo: Christ Covenant Church (langleychurch.org); used with attribution; source: https://langleychurch.org/contact-us/
+- **Christ Covenant Church** — Photo: Christ Covenant Church (christcovenant.org); used with attribution; source: https://christcovenant.org
+- **Christ Covenant Presbyterian Church** — Photo: Christ Covenant Presbyterian Church (www.ccpc-pca.com); used with attribution; source: https://www.ccpc-pca.com
+- **Christ Covenant Reformed Church** — Photo: Christ Covenant Reformed Church (www.ccrchurch.org); used with attribution; source: https://www.ccrchurch.org/who-we-are
+- **Christ Our Hope Church** — Photo: Christ Our Hope Church (www.christourhopechurch.com); used with attribution; source: https://www.christourhopechurch.com
+- **Christ Our Hope Presbyterian Church** — Photo: Christ Our Hope Presbyterian Church (christourhopechurch.org); used with attribution; source: https://christourhopechurch.org/visit/
+- **Christ Presbyterian Church** — Photo: Christ Presbyterian Church (cpcknoxville.org); used with attribution; source: https://cpcknoxville.org/about-us/welcome/
+- **Christ Presbyterian Church** — Photo: Christ Presbyterian Church (christpres.org); used with attribution; source: https://christpres.org
+- **Christ Presbyterian Church Burke** — Photo: Christ Presbyterian Church Burke (cpcburke.org); used with attribution; source: https://cpcburke.org
+- **Christ Reformed Church** — Photo: Christ Reformed Church (christ-reformed-church.net); used with attribution; source: https://christ-reformed-church.net/
+- **Christ Reformed Church** — Photo: Christ Reformed Church (crcmaine.church); used with attribution; source: https://crcmaine.church/
+- **Christ Reformed Church** — Photo: Christ Reformed Church (www.christreformeddc.org); used with attribution; source: https://www.christreformeddc.org
+- **Christ Reformed Presbyterian Church** — Photo: Christ Reformed Presbyterian Church (thereignofchrist.com); used with attribution; source: https://thereignofchrist.com
+- **Christ the King Church** — Photo: Christ the King Church (christthekingnky.com); used with attribution; source: https://christthekingnky.com/
+- **Christ the King Reformed Baptist Church** — Photo: Christ the King Reformed Baptist Church (christthekingrbc.org); used with attribution; source: https://christthekingrbc.org
+- **ChristChurch Presbyterian** — Photo: ChristChurch Presbyterian (christchurchatlanta.org); used with attribution; source: https://christchurchatlanta.org
+- **Church Creek Presbyterian Church** — Photo: Church Creek Presbyterian Church (www.church-creek.org); used with attribution; source: https://www.church-creek.org/about
+- **Church of the King** — Photo: Church of the King (cotksac.com); used with attribution; source: https://cotksac.com/contact
+- **Church of the Triumphant King** — Photo: Church of the Triumphant King (triumphantking.com); used with attribution; source: https://triumphantking.com/
+- **Cities Church** — Photo: Cities Church (www.citieschurch.com); used with attribution; source: https://www.citieschurch.com/leadership
+- **Clearnote Church** — Photo: Clearnote Church (www.clearnotechurch.com); used with attribution; source: https://www.clearnotechurch.com/staff
+- **College Hill Reformed Church** — Nyttend; Public domain; source: https://commons.wikimedia.org/wiki/File:College_Hill_Reformed_Presbyterian_Church.jpg
+- **Community Presbyterian Church** — Photo: Community Presbyterian Church (www.kalamazoocpc.org); used with attribution; source: https://www.kalamazoocpc.org/leadership
+- **Cornerstone Presbyterian Church** — Photo: Cornerstone Presbyterian Church (cornerstone-opc.org); used with attribution; source: https://cornerstone-opc.org
+- **Cornerstone Presbyterian Church** — Photo: Cornerstone Presbyterian Church (cornerstoneedgefield.org); used with attribution; source: https://cornerstoneedgefield.org
+- **Cornerstone Presbyterian Church** — Photo: Cornerstone Presbyterian Church (www.cornerstonepresfranklin.org); used with attribution; source: https://www.cornerstonepresfranklin.org
+- **Cornerstone Presbyterian Church** — Photo: Cornerstone Presbyterian Church (www.cornerstonehuntsville.org); used with attribution; source: https://www.cornerstonehuntsville.org
+- **Cornerstone Reformed Church** — Photo: Cornerstone Reformed Church (www.cornerstonereformedcrec.org); used with attribution; source: https://www.cornerstonereformedcrec.org/
+- **Covenant Associate Reformed Presbyterian Church** — Photo: Covenant Associate Reformed Presbyterian Church (covenantarp.com); used with attribution; source: https://covenantarp.com/
+- **Covenant Presbyterian Church** — Photo: Covenant Presbyterian Church (www.covenant-presbyterian.church); used with attribution; source: https://www.covenant-presbyterian.church/
+- **Covenant Presbyterian Church** — Photo: Covenant Presbyterian Church (www.covpres.com); used with attribution; source: https://www.covpres.com
+- **Covenant Presbyterian Church** — Photo: Covenant Presbyterian Church (www.covenantcleveland.com); used with attribution; source: https://www.covenantcleveland.com
+- **Covenant Presbyterian Church** — Photo: Covenant Presbyterian Church (www.covenantpca.com); used with attribution; source: https://www.covenantpca.com
+- **Covenant Presbyterian Church** — Photo: Covenant Presbyterian Church (www.covenant-pca.com); used with attribution; source: https://www.covenant-pca.com/
+- **Covenant Presbyterian Church** — Photo: Covenant Presbyterian Church (www.covpca.com); used with attribution; source: https://www.covpca.com
+- **Covenant Reformed Church** — Photo: Covenant Reformed Church (covenantkirk.org); used with attribution; source: https://covenantkirk.org/
+- **Covenant United Reformed Church of Pantego** — Photo: Covenant United Reformed Church of Pantego (www.covenanturc.org); used with attribution; source: https://www.covenanturc.org
+- **Dallas Reformed Baptist Church** — Photo: Dallas Reformed Baptist Church (www.dallasreformedbaptistchurch.org); used with attribution; source: https://www.dallasreformedbaptistchurch.org/about
+- **East River Church** — Photo: East River Church (eastriverchurch.org); used with attribution; source: https://eastriverchurch.org
+- **Eastern Heights Presbyterian Church** — Photo: Eastern Heights Presbyterian Church (www.easternheights.org); used with attribution; source: https://www.easternheights.org
+- **Escondido United Reformed Church** — Photo: Escondido United Reformed Church (www.escondidourc.org); used with attribution; source: https://www.escondidourc.org/about
+- **Evangelical Reformed Church** — Photo: Evangelical Reformed Church (wroclaw.reformacja.pl); used with attribution; source: https://wroclaw.reformacja.pl/
+- **Faith Presbyterian Church** — Photo: Faith Presbyterian Church (www.faithpca.org); used with attribution; source: https://www.faithpca.org
+- **First Church (PCA)** — Photo: First Church (PCA) (www.firstchurchpca.org); used with attribution; source: https://www.firstchurchpca.org/
+- **First Church Artesia** — Photo: First Church Artesia (www.artesiareformed.com); used with attribution; source: https://www.artesiareformed.com/
+- **First Orthodox Presbyterian Church** — Photo: First Orthodox Presbyterian Church (www.firstopc.org); used with attribution; source: https://www.firstopc.org
+- **First Presbyterian Church** — Abductive; CC0 1.0 Universal Public Domain Dedication; source: https://commons.wikimedia.org/wiki/File:FirstPresbyterianColaSC.jpg
+- **First Presbyterian Church** — Photo: First Presbyterian Church (www.1stpresbyterian.com); used with attribution; source: https://www.1stpresbyterian.com/visit
+- **Fort Worth Presbyterian Church** — Photo: Fort Worth Presbyterian Church (fortworthpca.org); used with attribution; source: https://fortworthpca.org
+- **Gospel Fellowship Presbyterian Church** — Photo: Gospel Fellowship Presbyterian Church (www.gospelfellowshippca.org); used with attribution; source: https://www.gospelfellowshippca.org
+- **Gospel Reformed Church** — Photo: Gospel Reformed Church (www.gospelreformed.church); used with attribution; source: https://www.gospelreformed.church
+- **Grace Community Church** — Photo: Grace Community Church (cvillegrace.org); used with attribution; source: https://cvillegrace.org
+- **Grace Covenant Presbyterian Church** — Photo: Grace Covenant Presbyterian Church (gcov.org); used with attribution; source: https://gcov.org/
+- **Grace Orthodox Presbyterian Church** — Photo: Grace Orthodox Presbyterian Church (www.graceopcsheboygan.com); used with attribution; source: https://www.graceopcsheboygan.com/
+- **Grace Presbyterian Church** — Photo: Grace Presbyterian Church (gracefresno.com); used with attribution; source: https://gracefresno.com
+- **Grace Reformed Church** — Photo: Grace Reformed Church (www.gracereformedweiser.com); used with attribution; source: https://www.gracereformedweiser.com/about/
+- **Grand Rapids Free Reformed Church** — Photo: Grand Rapids Free Reformed Church (www.frcgrandrapids.org); used with attribution; source: https://www.frcgrandrapids.org
+- **Greenville Associate Reformed Presbyterian Church** — Photo: Greenville Associate Reformed Presbyterian Church (www.greenvillearp.com); used with attribution; source: https://www.greenvillearp.com
+- **Heritage Church** — Photo: Heritage Church (heritagecenterville.org); used with attribution; source: https://heritagecenterville.org/
+- **Heritage Reformed Congregation** — Photo: Heritage Reformed Congregation (heritagereformed.com); used with attribution; source: https://heritagereformed.com/locations/grand-rapids-michigan-heritage-reformed-congregation-of-grand-rapids/
+- **Holy Covenant Church** — Photo: Holy Covenant Church (holycovenantchurch.com); used with attribution; source: https://holycovenantchurch.com/
+- **Holy Trinity Church** — Photo: Holy Trinity Church (www.holytrinitykirk.com); used with attribution; source: https://www.holytrinitykirk.com/
+- **Holy Trinity Presbyterian Church** — Photo: Holy Trinity Presbyterian Church (www.htpctampa.org); used with attribution; source: https://www.htpctampa.org
+- **Holy Trinity Reformed Church** — Photo: Holy Trinity Reformed Church (www.reformedholytrinity.org); used with attribution; source: https://www.reformedholytrinity.org/about
+- **Hope of Christ Presbyterian Church** — Photo: Hope of Christ Presbyterian Church (www.hopeofchrist.net); used with attribution; source: https://www.hopeofchrist.net
+- **Hudsonville Protestant Reformed Church** — Photo: Hudsonville Protestant Reformed Church (www.hudsonvilleprc.org); used with attribution; source: https://www.hudsonvilleprc.org/about
+- **Immanuel Fellowship Church** — Photo: Immanuel Fellowship Church (www.reformedifc.com); used with attribution; source: http://www.reformedifc.com/
+- **Immanuel Presbyterian Church** — Photo: Immanuel Presbyterian Church (immanuelpca.org); used with attribution; source: https://immanuelpca.org/about
+- **Independent Presbyterian Church** — Michael Rivera, CC BY-SA 4.0, via Wikimedia Commons; CC BY-SA 4.0; source: https://commons.wikimedia.org/wiki/File:Independent_Presbyterian_Church_of_Savannah.jpg
+- **Jubilee Presbyterian Church** — Photo: Jubilee Presbyterian Church (www.jubileepresbyterianchurch.org); used with attribution; source: https://www.jubileepresbyterianchurch.org/
+- **King of Kings Presbyterian Church** — Photo: King of Kings Presbyterian Church (www.kkchurch.org); used with attribution; source: https://www.kkchurch.org
+- **King's Church** — Photo: King's Church (www.kingschurchcrec.com); used with attribution; source: https://www.kingschurchcrec.com/
+- **King's Covenant Reformed Church** — Photo: King's Covenant Reformed Church (www.kingscovenantchurch.org); used with attribution; source: https://www.kingscovenantchurch.org/
+- **King's Cross Reformed Church** — Photo: King's Cross Reformed Church (kingscrossatx.org); used with attribution; source: https://kingscrossatx.org/
+- **Liberty Presbyterian Church** — Photo: Liberty Presbyterian Church (libertychurchpca.org); used with attribution; source: https://libertychurchpca.org/
+- **Living Stone Reformed Church** — Photo: Living Stone Reformed Church (livingstonekirk.com); used with attribution; source: https://livingstonekirk.com
+- **Living Way Reformed Presbyterian Church** — Photo: Living Way Reformed Presbyterian Church (lwrpc.org); used with attribution; source: https://lwrpc.org/
+- **Lynden American Reformed Church** — Photo: Lynden American Reformed Church (lyndenchurch.com); used with attribution; source: https://lyndenchurch.com
+- **Madison Reformed Church** — Photo: Madison Reformed Church (www.madisonreformed.com); used with attribution; source: https://www.madisonreformed.com
+- **McIlwain Memorial Presbyterian Church** — Photo: McIlwain Memorial Presbyterian Church (www.mcilwain.org); used with attribution; source: https://www.mcilwain.org
+- **Mercy Presbyterian Church** — Photo: Mercy Presbyterian Church (www.mercypres.org); used with attribution; source: https://www.mercypres.org
+- **Messiah's Church** — Photo: Messiah's Church (www.messiahschurch.org); used with attribution; source: https://www.messiahschurch.org
+- **Mitchell Road Presbyterian Church** — Photo: Mitchell Road Presbyterian Church (www.mitchellroad.org); used with attribution; source: https://www.mitchellroad.org
+- **New City Presbyterian Church** — Photo: New City Presbyterian Church (www.newcitycincy.org); used with attribution; source: https://www.newcitycincy.org
+- **New Life Presbyterian Church** — Photo: New Life Presbyterian Church (www.newlifehopewell.com); used with attribution; source: https://www.newlifehopewell.com
+- **North Shore Fellowship** — Photo: North Shore Fellowship (www.nsfellowship.com); used with attribution; source: https://www.nsfellowship.com
+- **Northland Reformed Church** — Photo: Northland Reformed Church (northlandreformed.org); used with attribution; source: http://northlandreformed.org
+- **Oakland Hills Community Church** — Photo: Oakland Hills Community Church (www.ohcc.net); used with attribution; source: https://www.ohcc.net/
+- **Occoquan Bible Church** — Photo: Occoquan Bible Church (www.obc.org); used with attribution; source: http://www.obc.org/
+- **Oceanside United Reformed Church** — Photo: Oceanside United Reformed Church (www.oceansideurc.org); used with attribution; source: https://www.oceansideurc.org
+- **Orlando Reformed Presbyterian Church** — Photo: Orlando Reformed Presbyterian Church (www.orlandorpc.org); used with attribution; source: http://www.orlandorpc.org/
+- **Ortega Presbyterian Church** — Photo: Ortega Presbyterian Church (ortegapres.com); used with attribution; source: https://ortegapres.com/about
+- **Park Cities Presbyterian Church** — Photo: Park Cities Presbyterian Church (pcpc.org); used with attribution; source: https://pcpc.org
+- **Peace Presbyterian Church** — Photo: Peace Presbyterian Church (www.peacepca.org); used with attribution; source: https://www.peacepca.org
+- **Peninsula Reformed Presbyterian Church** — Photo: Peninsula Reformed Presbyterian Church (peninsulareformed.com); used with attribution; source: https://peninsulareformed.com/
+- **Pinelands Presbyterian Church** — Photo: Pinelands Presbyterian Church (pinelandspca.org); used with attribution; source: https://pinelandspca.org
+- **Providence Church** — Photo: Providence Church (www.providencekirk.com); used with attribution; source: https://www.providencekirk.com/
+- **Providence Church** — Photo: Providence Church (www.providencepensacola.org); used with attribution; source: https://www.providencepensacola.org/aboutus
+- **Providence Reformed Presbyterian Church** — Photo: Providence Reformed Presbyterian Church (www.providencestlouis.com); used with attribution; source: https://www.providencestlouis.com/
+- **Raymond Presbyterian Church** — Photo: Raymond Presbyterian Church (www.raymondpresbyterianchurch.com); used with attribution; source: https://www.raymondpresbyterianchurch.com
+- **Redeemer Presbyterian Church** — Photo: Redeemer Presbyterian Church (redeemer-charleston.org); used with attribution; source: https://redeemer-charleston.org
+- **Redeemer Presbyterian Church** — Photo: Redeemer Presbyterian Church (www.redeemerpresbyterian.org); used with attribution; source: https://www.redeemerpresbyterian.org
+- **Redeemer Presbyterian Church** — Photo: Redeemer Presbyterian Church (www.redeemerpca.com); used with attribution; source: https://www.redeemerpca.com
+- **Redeemer Presbyterian Church** — Photo: Redeemer Presbyterian Church (www.rpc.opc.org); used with attribution; source: http://www.rpc.opc.org
+- **Redeemer Reformed Church** — Photo: Redeemer Reformed Church (redeemerokc.org); used with attribution; source: https://redeemerokc.org/
+- **Refuge Church** — Photo: Refuge Church (www.refugeutah.org); used with attribution; source: https://www.refugeutah.org
+- **Royal Spring Chapel** — Photo: Royal Spring Chapel (www.royalspringchapel.com); used with attribution; source: https://www.royalspringchapel.com
+- **Sandhills Presbyterian Church** — Photo: Sandhills Presbyterian Church (sandhillspresbyterian.org); used with attribution; source: https://sandhillspresbyterian.org/
+- **Sandy Springs Orthodox Presbyterian Church** — Photo: Sandy Springs Orthodox Presbyterian Church (sandyspringschurch.org); used with attribution; source: https://sandyspringschurch.org/
+- **Seattle Reformed Presbyterian Church** — Photo: Seattle Reformed Presbyterian Church (www.seattlerpc.com); used with attribution; source: https://www.seattlerpc.com
+- **Seven Springs Presbyterian Church** — Photo: Seven Springs Presbyterian Church (sevenspringspresbyterian.com); used with attribution; source: https://sevenspringspresbyterian.com/
+- **Shiloh Presbyterian Church** — Photo: Shiloh Presbyterian Church (www.shilohopc.org); used with attribution; source: https://www.shilohopc.org/
+- **Smithton Culloden Free Church of Scotland** — Photo: Smithton Culloden Free Church of Scotland (smithtonchurch.com); used with attribution; source: https://smithtonchurch.com/
+- **South Austin Presbyterian Church** — Photo: South Austin Presbyterian Church (www.southaustinpres.org); used with attribution; source: https://www.southaustinpres.org/visit
+- **Southwood Presbyterian Church** — Photo: Southwood Presbyterian Church (www.southwood.org); used with attribution; source: https://www.southwood.org
+- **Sovereign Grace Presbyterian Church** — Photo: Sovereign Grace Presbyterian Church (www.sovereigngrace.org); used with attribution; source: https://www.sovereigngrace.org
+- **Sovereign King Church** — Photo: Sovereign King Church (www.sovereignkingchurch.com); used with attribution; source: https://www.sovereignkingchurch.com/
+- **St. Paul's Presbyterian Church** — Photo: St. Paul's Presbyterian Church (stpaulsorlando.com); used with attribution; source: https://stpaulsorlando.com
+- **Stony Point Church** — Photo: Stony Point Church (stonypointchurch.org); used with attribution; source: https://stonypointchurch.org
+- **The King's Chapel** — Photo: The King's Chapel (kingschapelnyc.org); used with attribution; source: https://kingschapelnyc.org/
+- **The Kirk Presbyterian Church** — Photo: The Kirk Presbyterian Church (kirkpca.org); used with attribution; source: https://kirkpca.org
+- **Town North Presbyterian Church** — Photo: Town North Presbyterian Church (www.tnpc.org); used with attribution; source: https://www.tnpc.org/
+- **Trinitas Presbyterian Church** — Photo: Trinitas Presbyterian Church (www.trinitaschurch.com); used with attribution; source: https://www.trinitaschurch.com
+- **Trinity Church** — Photo: Trinity Church (www.trinitykirk.org); used with attribution; source: http://www.trinitykirk.org/
+- **Trinity Church Denver** — Photo: Trinity Church Denver (trinitychurchdenver.org); used with attribution; source: https://trinitychurchdenver.org/
+- **Trinity Church Seattle** — Photo: Trinity Church Seattle (www.trinitychurchseattle.org); used with attribution; source: https://www.trinitychurchseattle.org/
+- **Trinity Presbyterian Church** — Photo: Trinity Presbyterian Church (trinitypcatn.org); used with attribution; source: https://trinitypcatn.org
+- **Trinity Presbyterian Church** — Photo: Trinity Presbyterian Church (www.trinityspartanburg.com); used with attribution; source: https://www.trinityspartanburg.com/about
+- **Trinity Presbyterian Church of Northern Kentucky** — Photo: Trinity Presbyterian Church of Northern Kentucky (www.trinitynky.org); used with attribution; source: https://www.trinitynky.org
+- **Trinity Reformed Church** — Photo: Trinity Reformed Church (trinityreformedcrec.com); used with attribution; source: https://trinityreformedcrec.com/
+- **Trinity Reformed Church** — Photo: Trinity Reformed Church (trinityreformedga.com); used with attribution; source: https://trinityreformedga.com/
+- **Trinity Reformed Church of Martinsburg** — Photo: Trinity Reformed Church of Martinsburg (martinskirk.com); used with attribution; source: https://martinskirk.com/
+- **Trinity Reformed Presbyterian Church** — Photo: Trinity Reformed Presbyterian Church (www.trinityrpc.org); used with attribution; source: https://www.trinityrpc.org/
+- **Trinity United Reformed Church** — Photo: Trinity United Reformed Church (trinityurcvisalia.org); used with attribution; source: https://trinityurcvisalia.org/
+- **University Reformed Church** — Photo: University Reformed Church (universityreformedchurch.org); used with attribution; source: https://universityreformedchurch.org
+- **Wayside Presbyterian Church** — Photo: Wayside Presbyterian Church (www.waysidechurch.org); used with attribution; source: https://www.waysidechurch.org/
+- **West Creek Orthodox Presbyterian Church** — Photo: West Creek Orthodox Presbyterian Church (www.westcreekopc.org); used with attribution; source: https://www.westcreekopc.org/
+- **West End Presbyterian Church** — Photo: West End Presbyterian Church (wepc.org); used with attribution; source: https://wepc.org/visit
+- **Westminster Chapel** — Photo: Westminster Chapel (westminsterchapel.ca); used with attribution; source: https://westminsterchapel.ca/
+- **Westminster Presbyterian Church** — Photo: Westminster Presbyterian Church (www.wmpca.org); used with attribution; source: https://www.wmpca.org
+- **Westminster Presbyterian Church** — Photo: Westminster Presbyterian Church (www.wpcajax.us); used with attribution; source: https://www.wpcajax.us
+- **Westminster Presbyterian Church** — Photo: Westminster Presbyterian Church (wpctlh.org); used with attribution; source: https://wpctlh.org/
+- **Wildwood Presbyterian Church** — Photo: Wildwood Presbyterian Church (wildwoodtlh.com); used with attribution; source: https://wildwoodtlh.com
+- **Zeltenreich Reformed Church** — Photo: Zeltenreich Reformed Church (www.zeltenreich.org); used with attribution; source: https://www.zeltenreich.org/
+- **Zion Orthodox Presbyterian Church** — Photo: Zion Orthodox Presbyterian Church (zionopc.org); used with attribution; source: https://zionopc.org
+
+## Persons (303)
+
+- **Aaron Messner** — Photo: www.wmpca.org; used with attribution; source: https://www.wmpca.org/pastors
+- **Aaron Renn** — Photo: COFOUNDER & SENIOR FELLOW (www.americanreformer.org); used with attribution; source: https://www.americanreformer.org/about
+- **Aaron Youngren** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Adriaan C. Neele** — Photo: Dr. Adriaan C. Neele (www.prts.edu); used with attribution; source: https://www.prts.edu/faculty-staff
+- **Albert Mohler** — james.thompson, CC BY 2.0, via Wikimedia Commons; CC BY 2.0; source: https://commons.wikimedia.org/wiki/File:Al_Mohler.jpg
+- **Aldo Leon** — Photo: Pinelands Presbyterian Church (pinelandspca.org); used with attribution; source: https://www.pinelandspca.org/staff
+- **Allan C. Carlson** — Elekes Andor, CC BY-SA 4.0, via Wikimedia Commons; CC BY-SA 4.0; source: https://commons.wikimedia.org/wiki/File:Allan_C._Carlson.jpg
+- **Allen Hawkins** — Photo: Wayside Presbyterian Church, Signal Mountain (www.waysidechurch.org); used with attribution; source: https://www.waysidechurch.org/contact-staff
+- **Andrew Branch** — Photo: Andrew Branch, Author at American Reformer (americanreformer.org); used with attribution; source: https://americanreformer.org/author/andrew-branch/
+- **Andrew Crapuchettes** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Andrew Halsey** — Photo: www.newgenevaacademy.com; used with attribution; source: https://www.newgenevaacademy.com/ourprofessors.html
+- **Andrew Walker** — Photo: www.sbts.edu; used with attribution; source: https://www.sbts.edu/faculty/andrew-t-walker/
+- **Andy Lewis** — Photo: www.mitchellroad.org; used with attribution; source: https://www.mitchellroad.org/staff
+- **Andy Patton** — Photo: www.newcollegefranklin.edu; used with attribution; source: https://www.newcollegefranklin.edu/leadership-faculty
+- **Andy Perry** — Photo: Bible Presbyterian Church Merrill (www.biblepreschurch.org); used with attribution; source: https://www.biblepreschurch.org/our-leaders/
+- **Ardel Caneday** — Photo: Picture of Ardel Caneday (christoverall.com); used with attribution; source: https://christoverall.com/about/
+- **Armen Thomassian** — Photo: faithfpc.org; used with attribution; source: https://faithfpc.org/speakers/rev-armen-thomassian/
+- **Austin Reifel** — Photo: Indy Reformed Church (www.indyurc.org); used with attribution; source: https://www.indyurc.org/about-us
+- **Ben Bowen** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Ben Dunson** — Photo: Greenville Presbyterian Theological Seminary (gpts.edu); used with attribution; source: https://www.gpts.edu/faculty
+- **Ben Garrett** — Photo: www.refugeutah.org; used with attribution; source: https://www.refugeutah.org/ogden-church/leaders
+- **Ben Merkle** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Ben Miller** — Photo: davenantinstitute.org; used with attribution; source: https://davenantinstitute.org/davenant-board/
+- **Ben Phelps** — Photo: Zeltenreich Reformed Church (www.zeltenreich.org); used with attribution; source: https://www.zeltenreich.org/leadership
+- **Ben Ratliff** — Photo: www.politymatters.org; used with attribution; source: https://www.politymatters.org/about/
+- **Ben Zornes** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Benjamin Glaser** — Photo: Bethany ARP Church (bethanyarp.org); used with attribution; source: https://bethanyarp.org/leadership/rev-benjamin-glaser/
+- **Bill Church** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Bo Cogbill** — Photo: Meet our Head Pastor (reformationcovenant.org); used with attribution; source: https://reformationcovenant.org/bo-cogbill
+- **Brad Billheimer** — Photo: redeemerokc.org; used with attribution; source: https://redeemerokc.org/about
+- **Brad Birzer** — Photo: www.hillsdale.edu; used with attribution; source: https://www.hillsdale.edu/majors-minors/history/
+- **Bradley G. Green** — Photo: Picture of Bradley G. Green (christoverall.com); used with attribution; source: https://christoverall.com/about/
+- **Brandon Burks** — Photo: About Our Pastor (www.christreformednky.org); used with attribution; source: https://www.christreformednky.org/pastors-bio
+- **Brandon Chasteen** — Photo: www.newgenevaacademy.com; used with attribution; source: https://www.newgenevaacademy.com/ourprofessors.html
+- **Brandon D. Myers** — Photo: christthekingrbc.org; used with attribution; source: https://christthekingrbc.org/leadership
+- **Brandon Gilanyi** — Photo: All Saints Church (allsaints-church.com); used with attribution; source: https://allsaints-church.com/leadership
+- **Brandon Spun** — Photo: www.newcollegefranklin.edu; used with attribution; source: https://www.newcollegefranklin.edu/leadership-faculty
+- **Brant Bosserman** — Photo: Elders & Deacons (www.trinitaschurch.com); used with attribution; source: https://www.trinitaschurch.com/officers/
+- **Brent Whitefield** — Photo: Covenant Church of Naples Leadership Staff (covenantnaples.com); used with attribution; source: https://covenantnaples.com/staff
+- **Brian Borgman** — Photo: www.gracenevada.com; used with attribution; source: https://www.gracenevada.com/about/our-pastors/brian-borgman/
+- **Brian Brown** — Photo: Trinity Church Denver about (trinitychurchdenver.org); used with attribution; source: https://trinitychurchdenver.org/about
+- **Brian De Jong** — Photo: www.graceopcsheboygan.com; used with attribution; source: https://www.graceopcsheboygan.com/leadership
+- **Brian De Vries** — Photo: Heritage Reformed Congregations pastors (heritagereformed.com); used with attribution; source: https://heritagereformed.com/pastor/
+- **Brian Eshuis** — Photo: www.kalamazoocpc.org; used with attribution; source: https://www.kalamazoocpc.org/leadership
+- **Brian Kohl** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Brian Phillips** — Photo: Parish Presbyterian Church, Franklin (www.parishpres.org); used with attribution; source: https://www.parishpres.org/leadership
+- **Brian Shaw** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Brittain Brewer** — Photo: www.parishpres.org; used with attribution; source: https://www.parishpres.org/leadership
+- **Bruce P. Baugus** — Photo: www.prts.edu; used with attribution; source: https://www.prts.edu/faculty-staff
+- **Bruce Stahl** — Photo: Mr. Bruce Stahl (covenantfamilychurch.net); used with attribution; source: https://covenantfamilychurch.net/leadership/
+- **Bryan Bult** — Photo: www.firstprescolumbia.org; used with attribution; source: https://www.firstprescolumbia.org/pastors-bbult
+- **Bryan Rigg** — Photo: Mercy Presbyterian Church (www.mercypres.org); used with attribution; source: https://www.mercypres.org/leadership-staff/
+- **C. R. Wiley** — Photo: Antioch Presbyterian Church (antiochpca.com); used with attribution; source: https://antiochpca.com/2026/10/19/the-productive-household-fall-family-conference/
+- **Caleb Faires** — Photo: www.parishpres.org; used with attribution; source: https://www.parishpres.org/leadership
+- **Caleb Skogen** — Photo: Providence Reformed Presbyterian Church staff (www.providencestlouis.com); used with attribution; source: https://www.providencestlouis.com/our-staff
+- **Calvin Goligher** — Photo: www.firstopc.org; used with attribution; source: https://www.firstopc.org/about/leadership
+- **Calvin Vanderlinde** — Photo: Canadian Reformed Churches ministers (canrc.org); used with attribution; source: https://canrc.org/ministers
+- **Carlton Wynne** — Photo: sovereigngrace.org; used with attribution; source: https://sovereigngrace.org/about/staff
+- **Carolyn Weber** — Photo: Leadership & Faculty (www.newcollegefranklin.edu); used with attribution; source: https://www.newcollegefranklin.edu/leadership-faculty
+- **Carson Sensing** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Chad Vegas** — Photo: Mr. Chad Vegas (www.gpts.edu); used with attribution; source: https://www.gpts.edu/faculty
+- **Charles Barrett** — Photo: www.gpts.edu; used with attribution; source: https://www.gpts.edu/faculty
+- **Chase Davis** — Photo: boulderwell.org; used with attribution; source: https://boulderwell.org/burntheships
+- **Chase Fluhart** — Photo: Trinity Church (www.trinitycda.org); used with attribution; source: https://www.trinitycda.org/sermons/speakers/chase-fluhart
+- **Chris Florence** — Photo: Peace Presbyterian Church Cary leadership (www.peacepca.org); used with attribution; source: https://www.peacepca.org/leadership
+- **Chris Kou** — Photo: theopolisinstitute.com; used with attribution; source: https://theopolisinstitute.com/our-people/
+- **Chris Voorhees** — Photo: Covenant Church of Naples Leadership Staff (covenantnaples.com); used with attribution; source: https://covenantnaples.com/staff
+- **Christine LaMoreaux** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Christopher Gordon** — Photo: Pastors (www.escondidourc.org); used with attribution; source: https://www.escondidourc.org/pastors
+- **Christopher Schlect** — Photo: nsa.edu; used with attribution; source: https://nsa.edu/about/leadership-faculty
+- **Chuck Colson** — Photo: ChristChurch Presbyterian, Atlanta (christchurchatlanta.org); used with attribution; source: https://christchurchatlanta.org/about
+- **Conrad Mbewe** — Photo: www.thegospelcoalition.org; used with attribution; source: https://www.thegospelcoalition.org/profile/conrad-mbewe/
+- **Craig Scott** — Photo: Westminster Presbyterian Church Greenville TX (westminstergreenville.org); used with attribution; source: https://westminstergreenville.org/WordPress/who-we-are/
+- **Csaba Leidenfrost** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Curtis Spencer** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Dan Kemp** — Photo: nsa.edu; used with attribution; source: https://nsa.edu/contributors/dan-kemp
+- **Daniel Foucachon** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Daniel Helstrom** — Photo: www.citieschurch.com; used with attribution; source: https://www.citieschurch.com/leadership
+- **Daniel Strand** — Photo: www.americanreformer.org; used with attribution; source: https://www.americanreformer.org/about
+- **Daniel Timmer** — Photo: www.prts.edu; used with attribution; source: https://www.prts.edu/faculty-staff
+- **Darryl Dedert** — Photo: Heritage Reformed Congregations pastors (heritagereformedgr.org); used with attribution; source: https://heritagereformedgr.org/our-pastors/
+- **Darryl Hart** — Photo: www.hillsdale.edu; used with attribution; source: https://www.hillsdale.edu/faculty/darryl-hart/
+- **Dave Fan** — Photo: www.newfounding.com; used with attribution; source: https://www.newfounding.com/about
+- **Dave Puente** — Photo: www.pinelandspca.org; used with attribution; source: https://www.pinelandspca.org/staff
+- **David C. Noe** — Photo: www.prts.edu; used with attribution; source: https://www.prts.edu/faculty-staff
+- **David C. Robinson** — Photo: Heritage College & Seminary (heritagecs.edu); used with attribution; source: https://heritagecs.edu/contact/people/david-c-robinson/
+- **David Filson** — Photo: Christ Presbyterian Church Nashville (christpres.org); used with attribution; source: https://christpres.org/ohb/staff/david-filson/
+- **David Gilbert** — Photo: Dr. David Gilbert (www.gpts.edu); used with attribution; source: https://www.gpts.edu/faculty
+- **David Goodwin** — Photo: ACCS Leadership (classicalchristian.org); used with attribution; source: https://classicalchristian.org/leadership/
+- **David Kranendonk** — Photo: Dr. David Kranendonk (www.prts.edu); used with attribution; source: https://www.prts.edu/faculty-staff
+- **David Lipsy** — Photo: Rev. David Lipsy (heritagereformed.com); used with attribution; source: https://heritagereformed.com/pastor/
+- **David Mathis** — Photo: www.citieschurch.com; used with attribution; source: https://www.citieschurch.com/leadership
+- **David McNeely** — Photo: www.wildwoodtlh.com; used with attribution; source: https://www.wildwoodtlh.com/media/speakers/david-mcneely
+- **David R. Erb** — Photo: Leadership & Faculty (nsa.edu); used with attribution; source: https://nsa.edu/about/leadership-faculty
+- **David Richmon** — Photo: Trinity Church Seattle leadership (www.trinitychurchseattle.org); used with attribution; source: https://www.trinitychurchseattle.org/leadership-staff
+- **David Schrock** — Photo: Picture of David Schrock (christoverall.com); used with attribution; source: https://christoverall.com/about/
+- **David T. A. Strain** — Photo: gospelreformation.net; used with attribution; source: https://gospelreformation.net/council/
+- **David Talcott** — Photo: Leadership & Faculty (nsa.edu); used with attribution; source: https://nsa.edu/about/leadership-faculty
+- **David Turner** — Photo: Our Faculty (wplibrary.prts.edu); used with attribution; source: https://wplibrary.prts.edu/about/our-faculty/
+- **David Williams** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Dennis Bullock** — Photo: All Saints Reformed Presbyterian Church, Richmond (www.allsaintspres.org); used with attribution; source: https://www.allsaintspres.org/officers
+- **Derek Thomas** — Photo: www.cckpca.org; used with attribution; source: https://www.cckpca.org/dr-derek-thomas-stated-supply
+- **Don Green** — Photo: Don-Green-2---TCC-2 (www.truthcommunitychurch.org); used with attribution; source: https://www.truthcommunitychurch.org/pastor-don-green
+- **Donald John MacLean** — Photo: Faculty & Staff (westminsterseminaryuk.org); used with attribution; source: https://westminsterseminaryuk.org/faculty-staff
+- **Donny Friederichsen** — Photo: www.lakesidepca.org; used with attribution; source: https://www.lakesidepca.org/staff-and-leadership
+- **Douglas Wilson** — Photo: Christ Church, Moscow (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Drew Abercrombie** — Photo: www.newcollegefranklin.edu; used with attribution; source: https://www.newcollegefranklin.edu/leadership-faculty
+- **Drew Grigg** — Photo: Mercy Presbyterian Church (www.mercypres.org); used with attribution; source: https://www.mercypres.org/leadership-staff/
+- **Dylan Schroeder** — Photo: New Founding About (www.newfounding.com); used with attribution; source: https://www.newfounding.com/about
+- **Emmie Stuart** — Photo: Leadership & Faculty (www.newcollegefranklin.edu); used with attribution; source: https://www.newcollegefranklin.edu/leadership-faculty
+- **Eric Conn** — Photo: www.refugeutah.org; used with attribution; source: https://www.refugeutah.org/ogden-church/leaders
+- **Eric Cook** — Photo: societyforclassicallearning.org; used with attribution; source: https://societyforclassicallearning.org/about
+- **Eric Tracy** — Photo: Covenant ARP Church (covenantarp.com); used with attribution; source: https://covenantarp.com/about/
+- **Ethan McConnell** — Photo: www.wpcajax.us; used with attribution; source: https://www.wpcajax.us/ethan-mcconnell-bio
+- **Gabe Sylvia** — Photo: Our Team (www.christourhopechurch.com); used with attribution; source: https://www.christourhopechurch.com/our-team
+- **Geoff Shaw** — Photo: allsaintskirk.com; used with attribution; source: https://allsaintskirk.com/about/leadership/
+- **George Grant** — Photo: Parish Presbyterian Church (parishpres.org); used with attribution; source: https://www.parishpres.org/leadership
+- **Gerald M. Bilkes** — Photo: www.prts.edu; used with attribution; source: https://www.prts.edu/faculty-staff
+- **Glenn Sunshine** — Photo: moodyaudio.com; used with attribution; source: https://moodyaudio.com/person/glenn-sunshine
+- **Gordon Wilson** — Photo: Christ Church Moscow leadership and staff (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Grant Van Leuven** — Photo: puritanchurch.com; used with attribution; source: https://puritanchurch.com/profiles/grant-van-leuven/
+- **Grayson P. Walker** — Photo: Grayson P. Walker, Author at American Reformer (americanreformer.org); used with attribution; source: https://americanreformer.org/author/gpwalker/
+- **Gregory Wilbur** — Photo: www.newcollegefranklin.edu; used with attribution; source: https://www.newcollegefranklin.edu/leadership-faculty
+- **Hans Boersma** — Photo: Nashotah House (hansboersma.org); used with attribution; source: https://hansboersma.org/about
+- **Harrison Perkins** — Photo: Dr. Harrison Perkins (www.ohcc.net); used with attribution; source: https://www.ohcc.net/leadership
+- **Howie Donahoe** — Photo: www.politymatters.org; used with attribution; source: https://www.politymatters.org/guests/
+- **Ian Hamilton** — Photo: Faculty & Staff (westminsterseminaryuk.org); used with attribution; source: https://westminsterseminaryuk.org/faculty-staff
+- **Ian Kern** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Ian Macleod** — Photo: Grand Rapids Free Reformed Church pastors (www.frcgrandrapids.org); used with attribution; source: https://www.frcgrandrapids.org/pastors
+- **Isaac Grauke** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Jackson Waters** — Photo: Theopolis Institute (americanreformer.org); used with attribution; source: https://americanreformer.org/author/jackwaters/
+- **Jacob Huneycutt** — Photo: americanreformer.org; used with attribution; source: https://americanreformer.org/author/jhuneycutt/
+- **Jacob Martin** — Photo: Community Presbyterian Church Kalamazoo (www.kalamazoocpc.org); used with attribution; source: https://www.kalamazoocpc.org/leadership
+- **Jake McAtee** — Photo: www.camperdownmfa.com; used with attribution; source: https://www.camperdownmfa.com/faculty
+- **Jake Mentzel** — Photo: Church of the King leadership team (cotkin.com); used with attribution; source: https://cotkin.com/new/leadership-team
+- **James Baird** — Photo: Covenant Church of Naples (covenantnaples.com); used with attribution; source: https://covenantnaples.com/staff
+- **James Bejon** — Photo: theopolisinstitute.com; used with attribution; source: https://theopolisinstitute.com/our-people/
+- **James White** — Aaron Shafovaloff, CC BY 3.0, via Wikimedia Commons; CC BY 3.0; source: https://commons.wikimedia.org/wiki/File:James_R._White,_Oct._5_2019.jpg
+- **Jamie Crampton** — Photo: Parish Presbyterian Church, Franklin (www.parishpres.org); used with attribution; source: https://www.parishpres.org/leadership
+- **Jared Bridges** — Photo: Picture of Jared Bridges (christoverall.com); used with attribution; source: https://christoverall.com/about/
+- **Jared Dean** — Photo: libertychurchpca.org; used with attribution; source: https://libertychurchpca.org/about/staff
+- **Jared Longshore** — Photo: Christ Church, Moscow (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Jared McNabb** — Photo: Christ Church of Morgantown (Morgantown) (christchurchofmorgantown.org); used with attribution; source: https://christchurchofmorgantown.org/
+- **Jared Nelson** — Photo: www.politymatters.org; used with attribution; source: https://www.politymatters.org/about/
+- **Jarrod Richey** — Photo: theopolisinstitute.com; used with attribution; source: https://theopolisinstitute.com/our-people/
+- **Jason Dohm** — Photo: churchandfamilylife.com; used with attribution; source: https://churchandfamilylife.com/sermons/speakers/60ca341ee7346d3c2b733f2f/jason-dohm
+- **Jason Glas** — Photo: Picture of Jason Glas (christoverall.com); used with attribution; source: https://christoverall.com/about/
+- **Jason Helopoulos** — Photo: gospelreformation.net; used with attribution; source: https://gospelreformation.net/council/
+- **Jayson Grieser** — Photo: Christ Church Moscow leadership and staff (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Jeff Shafer** — Photo: Hale Institute director Jeff Shafer (www.haleinstitute.org); used with attribution; source: https://www.haleinstitute.org/director
+- **Jeffrey Meyers** — Photo: theopolisinstitute.com; used with attribution; source: https://theopolisinstitute.com/our-people/
+- **Jerry Harwood** — Photo: North Shore Fellowship (www.nsfellowship.com); used with attribution; source: https://www.nsfellowship.com/staff/jerry-harwood
+- **Jim Crapuchettes** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Jim Roberts** — Photo: Westminster Presbyterian Church, Huntsville (www.wpc-hsv.org); used with attribution; source: https://www.wpc-hsv.org/pastors-and-staff
+- **Jody Killingsworth** — Photo: www.newgenevaacademy.com; used with attribution; source: https://www.newgenevaacademy.com/ourprofessors.html
+- **Joe Boot** — Photo: Founders Ministries (founders.org); used with attribution; source: https://founders.org/author-name/joe-boot/
+- **Joe Farley** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Joe Kline** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Joe Rigney** — Photo: Christ Church, Moscow (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Joe Steele** — Photo: www.wpc-hsv.org; used with attribution; source: https://www.wpc-hsv.org/pastors-and-staff
+- **Joel Beeke** — Photo: www.prts.edu; used with attribution; source: https://www.prts.edu/faculty-staff
+- **John Ahern** — Photo: theopolisinstitute.com; used with attribution; source: https://theopolisinstitute.com/our-people/
+- **John Byl** — Photo: Heritage Reformed Congregations pastors (heritagereformed.com); used with attribution; source: https://heritagereformed.com/pastor/
+- **John Canales** — Photo: Christ Presbyterian Church staff and bulletins (christpresbyterian.org); used with attribution; source: https://christpresbyterian.org/staff/
+- **John Crawford** — Photo: theopolisinstitute.com; used with attribution; source: https://theopolisinstitute.com/our-people/
+- **John Orlando** — Photo: Olive Street Presbyterian Church (olivestreetpres.org); used with attribution; source: https://olivestreetpres.org/leadership/
+- **John Sawyer** — Photo: Christ Church, Moscow, Idaho (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Jonathan Crapuchettes** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Jonathan Landry Cruse** — Photo: heidelblog.net; used with attribution; source: https://heidelblog.net/authors-index/
+- **Jonathan Oliphant** — Photo: firstarp.org; used with attribution; source: https://firstarp.org/our-leaders
+- **Jonathan Parnell** — Photo: www.citieschurch.com; used with attribution; source: https://www.citieschurch.com/leadership
+- **Jonathon D. Beeke** — Photo: Puritan Reformed Theological Seminary (www.prts.edu); used with attribution; source: https://www.prts.edu/faculty-staff
+- **Jordan Bernard** — Photo: ebenezerarp.org; used with attribution; source: https://ebenezerarp.org/about-us/staff
+- **Jordan Dorney** — Photo: nsa.edu; used with attribution; source: https://nsa.edu/about/leadership-faculty
+- **Joseph A. Pipa Jr.** — Photo: Greenville Presbyterian Theological Seminary (www.gpts.edu); used with attribution; source: https://www.gpts.edu/faculty
+- **Josh Harp** — Photo: www.kkchurch.org; used with attribution; source: http://www.kkchurch.org/about/leadership-and-staff/
+- **Josh Rollins** — Photo: theopolisinstitute.com; used with attribution; source: https://theopolisinstitute.com/our-people/
+- **Josh Squires** — Photo: www.firstprescolumbia.org; used with attribution; source: https://www.firstprescolumbia.org/pastors
+- **Joshua Abbotoy** — Photo: www.newfounding.com; used with attribution; source: https://www.newfounding.com/about
+- **Joshua Dockter** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Joshua Edgren** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Joshua Gibbs** — Photo: www.theclassicalteachinginstitute.org; used with attribution; source: https://www.theclassicalteachinginstitute.org/staff
+- **Joy Mosley** — Photo: Davenant Institute (davenantinstitute.org); used with attribution; source: https://davenantinstitute.org/davenant-board/
+- **Justin Borger** — Photo: St. Paul's Presbyterian Church (stpaulsorlando.com); used with attribution; source: https://stpaulsorlando.com/ministries/worship
+- **Justin Whear** — Photo: Christ Church, Moscow, Idaho (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Kasey Horvath** — Photo: allsaints-church.com; used with attribution; source: https://allsaints-church.com/leadership
+- **Keith Ginn** — Photo: firstarp.org; used with attribution; source: https://firstarp.org/our-leaders
+- **Keith Mathison** — Photo: www.reformationbiblecollege.org; used with attribution; source: https://www.reformationbiblecollege.org/faculty/keith-a-mathison
+- **Ken Wojnarowski** — Photo: graceharrisburg.org; used with attribution; source: https://graceharrisburg.org/about-grace/leadership/
+- **Kevin Backus** — Photo: www.gpts.edu; used with attribution; source: https://www.gpts.edu/faculty
+- **Kevin DeYoung** — Photo: Crossway (www.crossway.org); used with attribution; source: https://www.crossway.org/authors/kevin-deyoung/
+- **Kevin Humphreys** — Photo: archive.americanreformer.org; used with attribution; source: https://archive.americanreformer.org/author/kevin-humphreys/
+- **Kevin McClure** — Photo: christoverall.com; used with attribution; source: https://christoverall.com/about/
+- **Kevin Swanson** — Photo: sites.generations.org; used with attribution; source: https://sites.generations.org/shepherds/
+- **L. Anthony Curto** — Photo: www.gpts.edu; used with attribution; source: https://www.gpts.edu/faculty
+- **Laurence Windham** — Photo: saintpeterpresbyterian.org; used with attribution; source: https://saintpeterpresbyterian.org/about-our-church/
+- **Lexy Sauvé** — Photo: www.journeywomen.org; used with attribution; source: https://www.journeywomen.org/episode/2017/7/ep17-on-gospel-centered-life?rq=lexy
+- **Louis Cooper** — Photo: www.pinelandspca.org; used with attribution; source: https://www.pinelandspca.org/staff
+- **Lucas Weeks** — Photo: Lucas Weeks / Gravatar (warhornmedia.com); used with attribution; source: https://warhornmedia.com/authors/
+- **Luke Jankovic** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Maarten Kuivenhoven** — Photo: www.prts.edu; used with attribution; source: https://www.prts.edu/faculty-staff
+- **Marc Rust** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Marcus Serven** — Photo: thegenevanfoundation.com; used with attribution; source: https://thegenevanfoundation.com/a-new-class-for-the-fall-semester/
+- **Marek Kizer** — Photo: www.newgenevaacademy.com; used with attribution; source: https://www.newgenevaacademy.com/our-staff.html
+- **Mark Balthrop** — Photo: redeemerokc.org; used with attribution; source: https://redeemerokc.org/about
+- **Mark Davis** — Photo: Park Cities Presbyterian Church (pcpc.org); used with attribution; source: https://pcpc.org/staff/davis-mark
+- **Mark Horne** — Photo: Providence Reformed Presbyterian Church (www.providencestlouis.com); used with attribution; source: https://www.providencestlouis.com/our-staff
+- **Mark Kelderman** — Photo: www.prts.edu; used with attribution; source: https://www.prts.edu/faculty-staff
+- **Mark Reagan** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Marshall Segal** — Photo: www.citieschurch.com; used with attribution; source: https://www.citieschurch.com/leadership
+- **Martin Klauber** — Photo: wplibrary.prts.edu; used with attribution; source: https://wplibrary.prts.edu/about/our-faculty/
+- **Matt Allison** — Photo: ebenezerarp.org; used with attribution; source: https://ebenezerarp.org/about-us/staff
+- **Matt Gray** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Matt Reoli** — Photo: All Saints Church (allsaints-church.com); used with attribution; source: https://allsaints-church.com/leadership
+- **Matthew Everhard** — Photo: Gentle Reformation (gentlereformation.com); used with attribution; source: https://gentlereformation.com/author/matthew/
+- **Max Kozak** — Photo: www.citieschurch.com; used with attribution; source: https://www.citieschurch.com/leadership
+- **Max Ryan** — Photo: Christ Church, Moscow, Idaho (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Megan Basham** — Photo: answersingenesis.org; used with attribution; source: https://answersingenesis.org/bios/megan-basham/
+- **Melton L. Duncan** — Photo: gospelreformation.net; used with attribution; source: https://gospelreformation.net/council/
+- **Micah Meadowcroft** — Photo: archive.americanreformer.org; used with attribution; source: https://archive.americanreformer.org/former-fellows/
+- **Michael Baker** — Photo: Reformed Baptist Church of Fort Worth (www.sermonaudio.com); used with attribution; source: https://www.sermonaudio.com/speakers/7757/
+- **Michael Clary** — Photo: dmichaelclary.com; used with attribution; source: https://dmichaelclary.com/about
+- **Michael Foster** — Photo: King's Domain (kings-domain.com); used with attribution; source: https://kings-domain.com/annual-conference
+- **Michael Horton** — Photo: www.wscal.edu; used with attribution; source: https://www.wscal.edu/faculty-member/michael-s-horton/
+- **Michael Lynch** — Photo: archive.americanreformer.org; used with attribution; source: https://archive.americanreformer.org/author/michael-lynch/
+- **Michael P. V. Barrett** — Photo: Puritan Reformed Theological Seminary (www.prts.edu); used with attribution; source: https://www.prts.edu/faculty-staff
+- **Michael Preciado** — Photo: www.faithopcdallas.org; used with attribution; source: https://www.faithopcdallas.org/about
+- **Michael Thiessen** — Photo: www.royalspringchapel.com; used with attribution; source: https://www.royalspringchapel.com/leadership
+- **Mike Church** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Mitchell Stokes** — Photo: nsa.edu; used with attribution; source: https://nsa.edu/about/leadership-faculty
+- **Myron Steeves** — Photo: davenantinstitute.org; used with attribution; source: https://davenantinstitute.org/davenant-board/
+- **N. D. Wilson** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Nate Fischer** — Photo: www.newfounding.com; used with attribution; source: https://www.newfounding.com/about
+- **Nate Shurden** — Photo: www.newcollegefranklin.edu; used with attribution; source: https://www.newcollegefranklin.edu/leadership-faculty
+- **Nate Xanders** — Photo: Christ the King Church (ctktn.org); used with attribution; source: https://ctktn.org/our-leadership/
+- **Nathan Alberson** — Photo: cotkin.com; used with attribution; source: https://cotkin.com/new/leadership-team
+- **Nathan Bartlett** — Photo: Christ Church, Moscow, Idaho (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Nathan Halberstadt** — Photo: New Founding (www.newfounding.com); used with attribution; source: https://www.newfounding.com/about
+- **Neil Stewart** — Photo: www.firstprescolumbia.org; used with attribution; source: https://www.firstprescolumbia.org/pastors
+- **Nick Holloway** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Owen Anderson** — Photo: americanreformer.org; used with attribution; source: https://americanreformer.org/author/owen-anderson/
+- **Patrick Daly** — Photo: www.gpts.edu; used with attribution; source: https://www.gpts.edu/faculty
+- **Paul Buckley** — Photo: www.plough.com; used with attribution; source: https://www.plough.com/contributors/paul-buckley
+- **Perry Westerman** — Photo: www.kalamazoocpc.org; used with attribution; source: https://www.kalamazoocpc.org/leadership
+- **Pete Jackson** — Photo: christchurchatlanta.org; used with attribution; source: https://christchurchatlanta.org/about
+- **Peter Bringe** — Photo: Covenant Family Church (OPC) (cfcopc.github.io); used with attribution; source: https://cfcopc.github.io/
+- **Peter Leithart** — Photo: Theopolis Institute (theopolisinstitute.com); used with attribution; source: https://theopolisinstitute.com/our-people/
+- **Peter Morrison** — Photo: www.kalamazoocpc.org; used with attribution; source: https://www.kalamazoocpc.org/leadership
+- **Philip Bunch** — Photo: www.greenvillearp.com; used with attribution; source: https://www.greenvillearp.com/staff
+- **Philip Ryan** — Photo: kirkpca.org; used with attribution; source: https://kirkpca.org/about
+- **Reed Best** — Photo: www.rpco.org; used with attribution; source: https://www.rpco.org/pages/our-team
+- **Rich Lusk** — StAnselm, CC BY-SA 4.0, via Wikimedia Commons; CC BY-SA 4.0; source: https://commons.wikimedia.org/wiki/File:Rich_Lusk.jpg
+- **Richard A. Muller** — Photo: Puritan Reformed Theological Seminary (www.prts.edu); used with attribution; source: https://www.prts.edu/faculty-staff
+- **Rick Littlejohn** — Photo: Davenant Institute (davenantinstitute.org); used with attribution; source: https://davenantinstitute.org/davenant-board/
+- **Ricky Johnson** — Photo: sovereigngrace.org; used with attribution; source: https://sovereigngrace.org/about/staff
+- **Rob Sentz** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Robert Cathcart** — Photo: Greenville Presbyterian Theological Seminary (www.gpts.edu); used with attribution; source: https://www.gpts.edu/faculty
+- **Robert Hasler** — Photo: Mere Orthodoxy (mereorthodoxy.com); used with attribution; source: https://mereorthodoxy.com/tag/author-robert-hasler/
+- **Roland Mathews** — Photo: www.gpts.edu; used with attribution; source: https://www.gpts.edu/faculty
+- **Rosaria Butterfield** — Warfieldian, CC BY-SA 4.0, via Wikimedia Commons; CC BY-SA 4.0; source: https://commons.wikimedia.org/wiki/File:Rosaria_Butterfield.jpg
+- **Ryan Elliott** — Photo: davenantinstitute.org; used with attribution; source: https://davenantinstitute.org/davenant-board/
+- **Ryan M. McGraw** — Photo: www.gpts.edu; used with attribution; source: https://www.gpts.edu/faculty
+- **Ryan Sundlie** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Sam Waldron** — Photo: www.cbtseminary.org; used with attribution; source: https://www.cbtseminary.org/academics/faculty-staff
+- **Sarah Skogen** — Photo: Theopolis Institute (theopolisinstitute.com); used with attribution; source: https://theopolisinstitute.com/our-people/
+- **Scott Edburg** — Photo: www.politymatters.org; used with attribution; source: https://www.politymatters.org/about/
+- **Scott Pryor** — Photo: davenantinstitute.org; used with attribution; source: https://davenantinstitute.org/davenant-board/
+- **Scott Yenor** — Photo: classicalchristian.org; used with attribution; source: https://classicalchristian.org/dr-scott-yenor/
+- **Sean McGowan** — Photo: Reformed Christian Politics (reformedchristianpolitics.org); used with attribution; source: https://www.reformedchristianpolitics.org/
+- **Shawn Brandt** — Photo: All Saints Presbyterian Church, Fort Worth (allsaintskirk.com); used with attribution; source: https://allsaintskirk.com/about/leadership/
+- **Stephen G. Myers** — Photo: www.prts.edu; used with attribution; source: https://www.prts.edu/faculty-staff
+- **Stephen Spinnenweber** — Photo: Westminster Presbyterian Church, Jacksonville (wpcajax.us); used with attribution; source: https://www.wpcajax.us/stephen-spinnenwebber-bio
+- **Stephen St. John** — Photo: www.wpc-hsv.org; used with attribution; source: https://www.wpc-hsv.org/pastors-and-staff
+- **Stephen Wolfe** — Photo: Reformed Christian Politics (reformedchristianpolitics.org); used with attribution; source: https://www.reformedchristianpolitics.org/
+- **Steve Jeffery** — Photo: All Saints Presbyterian Church, Fort Worth (allsaintskirk.com); used with attribution; source: https://allsaintskirk.com/about/leadership/
+- **Steve Wilkins** — Photo: redeemertwincities.org; used with attribution; source: https://redeemertwincities.org/church-staff
+- **Terry Gant** — Photo: www.americanreformer.org; used with attribution; source: https://www.americanreformer.org/about
+- **Terry Johnson** — Photo: ipcsav.org; used with attribution; source: https://ipcsav.org/pastors-amp-staff
+- **Tim Jacobs** — Photo: davenanthall.com; used with attribution; source: https://davenanthall.com/faculty/
+- **Tim Mortimore** — Photo: Christ Church, Moscow, Idaho (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Timon Cline** — Photo: American Reformer (archive.americanreformer.org); used with attribution; source: https://archive.americanreformer.org/author/timoncline/
+- **Toby Sumpter** — Photo: Christ Church, Moscow (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Todd Matocha** — Photo: Greenville Associate Reformed Presbyterian Church (www.greenvillearp.com); used with attribution; source: https://www.greenvillearp.com/staff
+- **Tom Garfield** — Photo: veritaspress.com; used with attribution; source: https://veritaspress.com/team-member/tom-garfield
+- **Tom Miller** — Photo: Christ Church, Moscow, Idaho (christkirk.com); used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+- **Tom Schwanda** — Photo: wplibrary.prts.edu; used with attribution; source: https://wplibrary.prts.edu/about/our-faculty/
+- **Tom Spencer** — Photo: Association of Classical Christian Schools (classicalchristian.org); used with attribution; source: https://classicalchristian.org/leadership/
+- **Tom Vander Band** — Photo: www.kalamazoocpc.org; used with attribution; source: https://www.kalamazoocpc.org/leadership
+- **Tony Douglas** — Photo: allsaintskirk.com; used with attribution; source: https://allsaintskirk.com/about/leadership/
+- **Trent Casto** — Photo: covenantnaples.com; used with attribution; source: https://covenantnaples.com/staff
+- **Trent Hunter** — Photo: christoverall.com; used with attribution; source: https://christoverall.com/about/
+- **Tyler Turner** — Photo: allsaintskirk.com; used with attribution; source: https://allsaintskirk.com/about/leadership/
+- **Uriesou (Uri) Brito** — Photo: Providence Church, Pensacola (providencepensacola.org); used with attribution; source: https://www.providencepensacola.org/leadership
+- **Voddie T. Baucham Jr.** — Hope Reformed Baptist Church, CC BY 3.0, via Wikimedia Commons; CC BY 3.0; source: https://commons.wikimedia.org/wiki/File:Dr._Voddie_Baucham_2025_(cropped).jpg
+- **Wade Ortego** — Photo: The King's Congregation (www.theclassicalteachinginstitute.org); used with attribution; source: https://www.theclassicalteachinginstitute.org/staff
+- **Will Keyton** — Photo: sovereigngrace.org; used with attribution; source: https://sovereigngrace.org/about/staff
+- **William Boekestein** — Photo: heidelblog.net; used with attribution; source: https://heidelblog.net/authors-index/
+- **Young Ho Kim** — Photo: www.prts.edu; used with attribution; source: https://www.prts.edu/faculty-staff
+- **Zac Reeves** — Photo: Community Presbyterian Church (www.kalamazoocpc.org); used with attribution; source: https://www.kalamazoocpc.org/leadership
+- **Zachary Garris** — Photo: Reformed Christian Politics (reformedchristianpolitics.org); used with attribution; source: https://www.reformedchristianpolitics.org/
+- **Zachary Groff** — Photo: Antioch Presbyterian Church (antiochpca.com); used with attribution; source: https://antiochpca.com/about/officers-staff/groff/
+- **Zachary Parker** — Photo: Church of the Redeemer (redeemertwincities.org); used with attribution; source: https://redeemertwincities.org/church-staff
+- **Zachary Veselik** — Photo: christkirk.com; used with attribution; source: https://christkirk.com/our-church/leadership-staff/
+
+## Organizations (77)
+
+- **Abounding Grace Radio** — Logo: Abounding Grace Radio (agradio.org); fair use nominative; source: https://agradio.org
+- **Acton Institute** — Logo: Acton Institute (acton.org); fair use nominative; source: https://www.acton.org/
+- **Alliance of Confessing Evangelicals** — Logo: Alliance of Confessing Evangelicals (alliancenet.org); fair use nominative; source: https://www.alliancenet.org/
+- **American Reformer** — Logo: American Reformer (americanreformer.org); fair use nominative; source: https://americanreformer.org/author/zgroff/
+- **Association of Classical Christian Schools (ACCS)** — Logo: Association of Classical Christian Schools (ACCS) (classicalchristian.org); fair use nominative; source: https://classicalchristian.org/
+- **Athanasius Press** — Logo: Athanasius Press (athanasiuspress.org); fair use nominative; source: https://athanasiuspress.org
+- **Berith Press** — Logo: Berith Press (berithpress.com); fair use nominative; source: https://www.berithpress.com/
+- **Bethlehem College and Seminary** — Logo: Bethlehem College and Seminary (bcsmn.edu); fair use nominative; source: https://bcsmn.edu/
+- **Biblical Blueprints** — Logo: Biblical Blueprints (biblicalblueprints.com); fair use nominative; source: https://biblicalblueprints.com
+- **Canon Press** — Logo: Canon Press (canonpress.com); fair use nominative; source: https://canonpress.com
+- **Carolinas Collective Church-Planting Network** — Logo: Carolinas Collective Church-Planting Network (carolinascollective.net); fair use nominative; source: https://carolinascollective.net/
+- **Center for Baptist Leadership** — Logo: Center for Baptist Leadership (centerforbaptistleadership.org); fair use nominative; source: https://centerforbaptistleadership.org/author/michael-clary/page/4/
+- **Center for Cultural Leadership** — Logo: Center for Cultural Leadership (christianculture.com); fair use nominative; source: https://christianculture.com/
+- **Chapelgate Christian Academy** — Photo: Chapelgate Christian Academy (chapelgateacademy.org); used with attribution; source: https://www.chapelgateacademy.org/
+- **Christ Over All** — Logo: Christ Over All (christoverall.com); fair use nominative; source: https://christoverall.com/
+- **Church and Family Life** — Logo: Church and Family Life (churchandfamilylife.com); fair use nominative; source: https://churchandfamilylife.com/
+- **CiRCE Institute** — Logo: CiRCE Institute (circeinstitute.org); fair use nominative; source: https://circeinstitute.org/
+- **Covenant Preparatory School** — Logo: Covenant Preparatory School (covenantprepnc.com); fair use nominative; source: https://covenantprepnc.com/
+- **Covenant Theological Seminary** — Photo: Covenant Theological Seminary (covenantseminary.edu); used with attribution; source: https://www.covenantseminary.edu
+- **CrossPolitic / Fight Laugh Feast Network** — Logo: CrossPolitic / Fight Laugh Feast Network (crosspolitic.com); fair use nominative; source: https://crosspolitic.com
+- **Davenant Institute** — Logo: Davenant Institute (davenantinstitute.org); fair use nominative; source: https://davenantinstitute.org/
+- **DomNet** — Logo: DomNet (crecdomnet.com); fair use nominative; source: https://crecdomnet.com/
+- **Evangel Presbytery** — Logo: Evangel Presbytery (evangelpresbytery.com); fair use nominative; source: https://evangelpresbytery.com/
+- **Ezra Press** — Logo: Ezra Press (ezrapress.com); fair use nominative; source: https://ezrapress.com/pages/our-story
+- **Founders Ministries** — Logo: Founders Ministries (founders.org); fair use nominative; source: https://founders.org/
+- **Founders Seminary** — Logo: Founders Seminary (foundersseminary.org); fair use nominative; source: https://www.foundersseminary.org/
+- **Generations** — Logo: Generations (generations.org); fair use nominative; source: https://generations.org/
+- **Geneva Reformed Seminary** — Logo: Geneva Reformed Seminary (grsonline.org); fair use nominative; source: https://grsonline.org/
+- **Gospel Reformation Network** — Logo: Gospel Reformation Network (gospelreformation.net); fair use nominative; source: https://gospelreformation.net/council/
+- **Grace Agenda Conference** — Logo: Grace Agenda Conference (graceagenda.com); fair use nominative; source: https://www.graceagenda.com/full-schedule
+- **Greenville Presbyterian Theological Seminary** — Photo: Greenville Presbyterian Theological Seminary (gpts.edu); used with attribution; source: https://www.gpts.edu/
+- **Greyfriars Hall** — Logo: Greyfriars Hall (greyfriarshall.com); fair use nominative; source: https://greyfriarshall.com/
+- **Grimké College & Seminary** — Logo: Grimké College & Seminary (grimkeseminary.org); fair use nominative; source: https://grimkeseminary.org/apply
+- **Hale Institute** — Logo: Hale Institute (haleinstitute.org); fair use nominative; source: https://www.haleinstitute.org
+- **Institute for Faith & Culture** — Logo: Institute for Faith & Culture (institutefc.org); fair use nominative; source: https://institutefc.org/
+- **Institute of Christian Politics** — Logo: Institute of Christian Politics (christianpolitics.org); fair use nominative; source: https://www.christianpolitics.org
+- **Jude 3 & the PCA** — Logo: Jude 3 & the PCA (creators.spotify.com); fair use nominative; source: https://creators.spotify.com/pod/profile/westminsterstandard/
+- **King's Domain** — Logo: King's Domain (kings-domain.com); fair use nominative; source: https://kings-domain.com
+- **King's Domain Conference** — Logo: King's Domain Conference (kings-domain.com); fair use nominative; source: https://kings-domain.com/annual-conference
+- **King's Meadow Study Center** — Logo: King's Meadow Study Center (kingsmeadow.com); fair use nominative; source: https://www.kingsmeadow.com/
+- **Ligonier Ministries** — Logo: Ligonier Ministries (about.ligonier.org); fair use nominative; source: https://about.ligonier.org/who-we-are
+- **Local Christendom** — Logo: Local Christendom (localchristendom.com); fair use nominative; source: https://localchristendom.com/
+- **Logos School** — Logo: Logos School (logosschool.com); fair use nominative; source: https://logosschool.com/
+- **Mars Hill Academy** — Logo: Mars Hill Academy (marshill.edu); fair use nominative; source: https://www.marshill.edu/
+- **Mitchell Road Christian Academy** — Logo: Mitchell Road Christian Academy (mitchellroadchristian.org); fair use nominative; source: https://www.mitchellroadchristian.org/
+- **New Christendom Press** — Logo: New Christendom Press (newchristendompress.com); fair use nominative; source: https://newchristendompress.com
+- **New College Franklin** — Logo: New College Franklin (newcollegefranklin.edu); fair use nominative; source: https://www.newcollegefranklin.edu/
+- **New Founding** — Logo: New Founding (newfounding.com); fair use nominative; source: https://www.newfounding.com/
+- **New Geneva Academy** — Logo: New Geneva Academy (newgenevaacademy.com); fair use nominative; source: https://www.newgenevaacademy.com/
+- **New Saint Andrews College** — Paul Sableman, CC BY 2.0, via Wikimedia Commons; CC BY 2.0; source: https://commons.wikimedia.org/wiki/File:New_Saint_Andrews_College.jpg
+- **North American Presbyterian and Reformed Council** — Logo: North American Presbyterian and Reformed Council (naparc.org); fair use nominative; source: https://naparc.org/churches
+- **Ohio Valley Mission** — Logo: Ohio Valley Mission (ohiovalleymission.org); fair use nominative; source: https://www.ohiovalleymission.org/churches-1
+- **Perimeter School** — Logo: Perimeter School (perimeterschool.org); fair use nominative; source: https://www.perimeterschool.org/
+- **Polity Matters** — Logo: Polity Matters (politymatters.org); fair use nominative; source: https://www.politymatters.org/
+- **Presbycast** — Logo: Presbycast (presbycast.libsyn.com); fair use nominative; source: https://presbycast.libsyn.com/
+- **Presbyterian Polity** — Logo: Presbyterian Polity (pcapolity.com); fair use nominative; source: https://pcapolity.com/
+- **Puritan Reformed Theological Seminary** — Jonathon.beeke, CC BY-SA 4.0, via Wikimedia Commons; CC BY-SA 4.0; source: https://commons.wikimedia.org/wiki/File:PRTS_-_building3.jpg
+- **Reformation Bible College** — Photo: Reformation Bible College (reformationbiblecollege.org); used with attribution; source: https://www.reformationbiblecollege.org/
+- **Reformed Baptist Institute** — Logo: Reformed Baptist Institute (reformedbaptist.com); fair use nominative; source: https://www.reformedbaptist.com
+- **Reformed Presbyterian Theological Seminary** — Photo: Reformed Presbyterian Theological Seminary (rpts.edu); used with attribution; source: https://www.rpts.edu/about/history/
+- **Reforming Men** — Logo: Reforming Men (reformingmen.com); fair use nominative; source: https://www.reformingmen.com
+- **Society for Classical Learning** — Logo: Society for Classical Learning (societyforclassicallearning.org); fair use nominative; source: https://societyforclassicallearning.org/
+- **Sovereign King Academy** — Logo: Sovereign King Academy (sovereignkingacademy.com); fair use nominative; source: https://www.sovereignkingacademy.com/
+- **Teach Diligently** — Logo: Teach Diligently (teachdiligently.com); fair use nominative; source: https://teachdiligently.com
+- **The Ambrose School** — Logo: The Ambrose School (theambroseschool.org); fair use nominative; source: https://theambroseschool.org/
+- **The Bahnsen Institute** — Logo: The Bahnsen Institute (bahnseninstitute.com); fair use nominative; source: https://www.bahnseninstitute.com/team/
+- **The Classical Teaching Institute** — Logo: The Classical Teaching Institute (theclassicalteachinginstitute.org); fair use nominative; source: https://www.theclassicalteachinginstitute.org/staff
+- **The Confessional Presbyterian Journal** — Logo: The Confessional Presbyterian Journal (confessional.org); fair use nominative; source: https://confessional.org
+- **The Covenant School** — Logo: The Covenant School (thecovenantschool.com); fair use nominative; source: https://www.thecovenantschool.com/
+- **The Theology Pugcast** — Logo: The Theology Pugcast (theologypugcast.com); fair use nominative; source: https://www.theologypugcast.com/
+- **The Westminster Standard** — Logo: The Westminster Standard (creators.spotify.com); fair use nominative; source: https://creators.spotify.com/pod/profile/westminsterstandard/
+- **Theopolis Institute** — Logo: Theopolis Institute (theopolisinstitute.com); fair use nominative; source: https://theopolisinstitute.com/our-people/
+- **Touchstone Magazine** — Logo: Touchstone Magazine (touchstonemag.com); fair use nominative; source: https://www.touchstonemag.com/
+- **Warhorn Media** — Logo: Warhorn Media (warhornmedia.com); fair use nominative; source: https://warhornmedia.com/
+- **Western Reformed Seminary** — Logo: Western Reformed Seminary (wrs.edu); fair use nominative; source: https://www.wrs.edu
+- **Westminster Presbyterian Theological Seminary** — Logo: Westminster Presbyterian Theological Seminary (westminsterseminaryuk.org); fair use nominative; source: https://westminsterseminaryuk.org/
+- **Westminster Seminary California** — Logo: Westminster Seminary California (wscal.edu); fair use nominative; source: https://www.wscal.edu/
+
+## Publications (78)
+
+- **5 Views on Christian Nationalism** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/5-views-on-christian-nationalism
+- **A Justice Primer** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/a-justice-primer
+- **A Neglected Grace: Family Worship in the Christian Home** — Cover: Crossway; fair use nominative; source: https://www.wtsbooks.com/search?q=A+Neglected+Grace+Helopoulos
+- **A Table in the Mist: Ecclesiastes Through New Eyes** — Cover: Athanasius Press; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=A+Table+in+the+Mist+Ecclesiastes+Meyers
+- **Abortion and the Church (Evangel Presbytery study report)** — Cover: Evangel Presbytery; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=9781940017549
+- **Antinomianism in the Reformed Churches** — Cover: Berith Press; fair use nominative; source: https://www.berithpress.com/bookstore/p/antinomianism-in-the-reformed-churches-by-zach-garris
+- **Bulwarks of Unbelief** — Cover: Lexham Press; fair use nominative; source: https://www.wtsbooks.com/search?q=Bulwarks+of+Unbelief+Minich
+- **Christ and Country** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/collections/new-releases/products/christ-and-country
+- **Christ's Crown, Christianity, & the Civil Realm** — Cover: Berith Press; fair use nominative; source: https://www.berithpress.com/best-sellers
+- **Eve in Exile** — Cover: Canon Press; fair use nominative; source: https://Canonpress.com/products/eve-in-exile
+- **Faithful and Fruitful: Essays for Elders and Deacons** — Cover: Reformed Fellowship; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=Faithful+and+Fruitful+Boekestein
+- **Haunted Cosmos: Doing Your Duty in a World That’s Not Just Stuff** — Cover: New Christendom Press; fair use nominative; source: https://newchristendompress.com/products/haunted-cosmos
+- **Hold Fast the Faith: A Devotional Commentary on the Westminster Confession** — Cover: publisher (unidentified); fair use nominative; source: https://www.thriftbooks.com/w/hold-fast-the-faith-a-devotional-commentary-on-the-westminster-confession-of-1647_matthew-everhard/51216825/
+- **Honor Thy Fathers: Recovering the Anti-Feminist Theology of the Reformers** — Cover: New Christendom Press; fair use nominative; source: https://newchristendompress.com/products/honor-thy-fathers
+- **Hospitality: The Convivial Mission of God** — Cover: publisher (unidentified); fair use nominative; source: https://fable.co/book/hospitality-the-convivial-mission-of-god-by-mark-brians-9781957726144
+- **In the House of Tom Bombadil** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/in-the-house-of-tom-bombadil
+- **Infant Baptism: An Introductory Sprinkling for Parishioners** — Cover: Ichthus Publications; fair use nominative; source: https://fable.co/book/1db00937-4ac9-4719-b565-2aba57c9b768
+- **It's Good to Be a Man: A Handbook for Godly Masculinity** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/its-good-to-be-a-man/
+- **Keeping Faith in Medicine** — Cover: Ezra Press; fair use nominative; source: https://ezrapress.com/collections/books
+- **Kill the Dragon, Get the Girl** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/collections/all-books/products/kill-the-dragon
+- **Killing Lust** — Cover: New Christendom Press; fair use nominative; source: https://newchristendompress.com/products/killing-lust
+- **King of Kings: A Reformed Guide to Christian Government** — Cover: Founders Press; fair use nominative; source: https://founderspress.org/products/king-of-kings
+- **Leadership and Emotional Sabotage** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/collections/all-books
+- **Let the Children Worship** — Cover: Crossway; fair use nominative; source: https://www.wtsbooks.com/search?q=Let+the+Children+Worship+Helopoulos
+- **Life in the Negative World** — Cover: Zondervan; fair use nominative; source: https://zondervanacademic.com/products/life-in-the-negative-world
+- **Live Like a Narnian** — Cover: Eyes & Pen Press; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=9780615872049
+- **Loser Theology: Why the Weak Will Not Inherit the Earth** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/loser-theology
+- **Loving the Law: The Law of God in the Life of the Believer** — Cover: Christian Focus; fair use nominative; source: https://www.wtsbooks.com/products/loving-the-law-the-law-of-god-in-the-life-of-the-believer-9781527112520
+- **Loving the Little Years** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/collections/founderssale/products/loving-the-little-years
+- **Man and Woman in Christ** — Cover: Warhorn Media; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=9781940017303
+- **Manmade: Saint Anthony's Guide for Surviving the A.I. Apocalypse** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/manmade-saint-anthonys-guide-to-surviving-the-a-i-apocalypse
+- **Masculine Christianity** — Cover: Knowing Scripture; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=Masculine+Christianity+Garris
+- **Measures of the Mission: A Survey of the Bible, Church, and Family** — Cover: Athanasius Press; fair use nominative; source: https://athanasiuspress.org/products/measures-of-the-mission-a-survey-of-the-bible-church-and-family
+- **Mere Christendom** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/mere-christendom
+- **Mis-Inflation** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/mis-inflation-the-truth-about-inflation-pricing-and-the-creation-of-wealth
+- **Paedofaith: A Primer on the Mystery of Infant Salvation** — Cover: Athanasius Press; fair use nominative; source: https://athanasiuspress.org/collections/all
+- **Pierced for Our Transgressions** — Cover: Crossway; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=Pierced+for+Our+Transgressions+Jeffery
+- **Plowing in Hope** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/plowing-in-hope
+- **Popes and Feminists** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/reformation500
+- **Psalms that Curse: A Brief Primer** — Cover: Reformation Zion Publishing; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=Psalms+that+Curse+McGowan
+- **Reformed Christian Politics** — Cover: Berith Press; fair use nominative; source: https://www.berithpress.com/bookstore/p/reformedchristianpolitics
+- **Reformed Covenant Theology: A Systematic Introduction** — Cover: Lexham Academic; fair use nominative; source: https://www.logos.com/product/260139/reformed-covenant-theology-a-systematic-introduction
+- **Reformed Worship** — Cover: Reformed Academic Press; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=Reformed+Worship+Terry+Johnson
+- **Reforming Marriage** — Cover: Canon Press; fair use nominative; source: https://canonpress.com
+- **Resisting Tyranny: A Christian Response to Government Overreach** — Cover: Ezra Press; fair use nominative; source: https://ezrapress.com/collections/books
+- **The Boniface Option** — Cover: New Christendom Press; fair use nominative; source: https://newchristendompress.com/products/the-boniface-option
+- **The Case for Christian Nationalism** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/collections/all-books
+- **The Case for Classical Christian Education** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/the-case-for-classical-christian-education
+- **The Case for the Christian Family** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/the-case-for-the-christian-family
+- **The Cross** — Cover: 10Publishing; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=9781906173593
+- **The Distinction Between Law and Gospel as the Basis and Boundary of Theological Reflection** — Cover: Mohr Siebeck; fair use nominative; source: https://www.mohrsiebeck.com/en/book/the-distinction-between-law-and-gospel-as-the-basis-and-boundary-of-theological-reflection-9783161595523/
+- **The End of Protestantism: Pursuing Unity in a Fragmented Church** — Cover: Brazos Press; fair use nominative; source: https://www.publishersweekly.com/9781587433771
+- **The Grace of Shame** — Cover: Warhorn Media; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=The+Grace+of+Shame+Bayly
+- **The Household and the War for the Cosmos** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/the-household-and-the-war-for-the-cosmos
+- **The Longhouse: How Feminism Conquered the West and Made Us Miserable** — Cover: New Christendom Press; fair use nominative; source: https://newchristendompress.com/products/the-longhouse
+- **The Lord's Service: The Grace of Covenant Renewal Worship** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/the-lords-service
+- **The Mission of God: A Manifesto of Hope for Society** — Cover: Ezra Press; fair use nominative; source: https://ezrapress.com/collections/books
+- **The Productive Household** — Cover: New Christendom Press; fair use nominative; source: https://newchristendompress.com/products/the-productive-household
+- **The Reluctant Prophet: Jonah Through New Eyes** — Cover: Athanasius Press; fair use nominative; source: https://athanasiuspress.org/collections/all
+- **The Saumur Disputations, Vol. 1** — Cover: Davenant Press; fair use nominative; source: https://davenantinstitute.org/davenant-press/the-saumur-disputations-vol-1/
+- **The Seed of Abraham** — Cover: New Christendom Press; fair use nominative; source: https://newchristendompress.com/products/the-seed-of-abraham
+- **The Sin of Empathy** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/the-sin-of-empathy
+- **The Trinitarian Father** — Cover: Covenant Media Foundation; fair use nominative; source: https://fable.co/book/4ae7086a-8454-458a-9b9c-049e3571396f
+- **The World is Christ's: A Critique of Two Kingdoms Theology** — Cover: Ezra Press; fair use nominative; source: https://ezrapress.com/collections/books
+- **Thinking Biblically About Education** — Cover: Zachary M. Garris; fair use nominative; source: https://www.goodreads.com/book/show/30809372-thinking-biblically-about-education
+- **To You and Your Children** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/to-you-and-your-children
+- **Trembling Joy: A Biblical Defense of Traditional Worship** — Cover: Alliance Publishing; fair use nominative; source: https://reformedresources.org/trembling-joy-a-biblical-defense-of-traditional-worship-paperback/
+- **Trial and Triumph** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/collections/founderssale/products/trial-and-triumph
+- **Trinity Psalter (compiler)** — Cover: Crown & Covenant Publications; fair use nominative; source: https://www.thriftbooks.com/browse/?b.search=9781884527074
+- **Under His Wings: Ruth Through New Eyes** — Cover: Athanasius Press; fair use nominative; source: https://athanasiuspress.org/collections/all
+- **Virtuous Liberty** — Cover: Center for Cultural Leadership; fair use nominative; source: https://fable.co/book/virtuous-liberty-a-christian-defense-of-classical-liberalism-and-the-free-society-against-cultural-leftism-and-the-new-right-by-p-andrew-sandlin-czNFFnmdIW
+- **Wait and Hope: Puritan Wisdom for Joyful Suffering** — Cover: Reformation Heritage Books; fair use nominative; source: https://www.wtsbooks.com/search?q=Wait+and+Hope+Tanner
+- **Welcome to Negative World** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/welcome-to-negative-world-how-to-read-the-times-youre-in
+- **What's So Great About the Doctrines of Grace** — Cover: Reformation Trust; fair use nominative; source: https://www.wtsbooks.com/search?q=Whats+So+Great+About+the+Doctrines+of+Grace+Phillips
+- **White Knights and Reviling Wives** — Cover: New Christendom Press; fair use nominative; source: https://newchristendompress.com/products/white-knights-reviling-wives
+- **Wisdom for Kings and Queens** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/products/wisdom-for-kings-and-queens-truth-for-life-from-the-book-of-proverbs
+- **Wisdom on Her Tongue** — Cover: New Christendom Press; fair use nominative; source: https://newchristendompress.com/products/wisdom-on-her-tongue
+- **You Who: Why You Matter and How to Deal With It** — Cover: Canon Press; fair use nominative; source: https://canonpress.com/collections/all-books

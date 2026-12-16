@@ -9,5 +9,7 @@ private-data/
 data-internal/
 archives/
 *.zip
+!media-packs/*.zip
+public/assets/images/
 image-candidates.json
 image-permissions-required.csv

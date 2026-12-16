@@ -1,10 +1,7 @@
 # Release gate
-Status: pre-implementation, media enrichment pending.
-Baseline source: Christendom Atlas data v1.0, 2026-12-16. Independently ran the supplied validator on internal and public datasets (0 errors, 4 duplicate-name warnings in total) and JSON Schema checks on the seven public arrays (0 violations).
-Known open items:
-- 382 search entries have /churchs/ routes. The staging script normalizes these to /churches/.
-- 24 street-level public church records lack a populated public worship address. Review Muse's location corrections before release; withhold exact pin when evidence remains missing.
-- Confirm media rights, source references, filenames and entity IDs. Do not publish candidate image lists.
-- Review central profiles and sensitive claims manually; schema validation does not certify factual or editorial correctness.
-- Fix hardcoded filesystem paths and verify clean research rebuild before treating the pipeline as portable.
-- Both repositories remain private; no deployment, domain configuration or visibility change until owner approval.
+Data and media staged 2026-12-16. Ready for private implementation; public deployment is **not authorized**.
+- Independent structural validation: zero errors; two warnings about distinct people/churches with identical names. All 382 search paths corrected.
+- Applied 86 location and 56 website correction records, and separately checked several conflicting coordinates. 375 public worship addresses, 357 street-level pins, 22 city-level pins, 3 list-only. City-level pins must not imply an exact venue.
+- 628 image records resolve to entity IDs and all 1,246 distinct optimized asset paths. Refer to MEDIA_POLICY.md and media-merge-report.json. The owner chose permissive staging; rights unresolved for 617 images. No rights holder contacted.
+- Git packs are for development; use unpack_media.py as a build prerequisite, and publish images with credits only under the agreed policy. Do not expose research-only candidates.
+- Manual factual/editorial review, takedown contact, public rights review, accessibility and functional tests, owner approval and domain configuration remain launch gates.

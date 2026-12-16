@@ -1,0 +1,38 @@
+[
+  {
+    "path": "media-packs/images-01.zip",
+    "sha256": "7013c6b2e25f19fa9eae0b37c7f666f0e4cfc1dc005a3b6fe2a1e53de348cdbc",
+    "files": 145,
+    "bytes": 3827101
+  },
+  {
+    "path": "media-packs/images-02.zip",
+    "sha256": "5202dd26c477fa197a4a007ace1bc91e153786e9429c55dc430eeceb1dc55980",
+    "files": 151,
+    "bytes": 3815795
+  },
+  {
+    "path": "media-packs/images-03.zip",
+    "sha256": "7e235f2ebdab805c2ca7b2d706ec6ff43aae2c415c02f22c7bf9bf678573dc58",
+    "files": 254,
+    "bytes": 3676006
+  },
+  {
+    "path": "media-packs/images-04.zip",
+    "sha256": "6eefbbc12cb19db01e15ae98836d916d31a225a06c80e5aff8156fbca52c71bb",
+    "files": 282,
+    "bytes": 3840645
+  },
+  {
+    "path": "media-packs/images-05.zip",
+    "sha256": "9d5b2bf111e7b4667bb36a87cc18f2e0ad3bca3fd8a74ba80d95c11420e4864b",
+    "files": 258,
+    "bytes": 3789527
+  },
+  {
+    "path": "media-packs/images-06.zip",
+    "sha256": "40c8ce6c6f8716babc6b41d9984ffb25cea87265439b9af161ecf92291436994",
+    "files": 156,
+    "bytes": 2688227
+  }
+]
