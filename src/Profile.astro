@@ -29,13 +29,20 @@ const { name, d, id, kind, image, edges } = e;
 const pin = point(d);
 const church = kind === "churches";
 const den = find(d.denomination_id);
-const address = join(
-  d.public_church_address,
-  d.city,
-  d.state,
-  d.postal_code,
-  d.country,
-);
+// The staged address may already include the entire locality or several venues.
+const venue: string = d.public_church_address?.split(/; office /i)[0] || "";
+const address =
+  venue.includes(", " + d.city) || venue.includes(";")
+    ? venue
+    : join(
+        venue,
+        d.city,
+        [d.state, d.postal_code].filter(Boolean).join(" "),
+        d.country,
+      );
+const mapFilters = new URLSearchParams({ q: name });
+if (d.city) mapFilters.set("city", d.city);
+if (d.state) mapFilters.set("state", d.state);
 const works = all.filter(
   (o) =>
     o.kind === "publications" &&
@@ -131,7 +138,7 @@ const overview = clean(
         !(
           d.public_caveats?.federal_vision_position && /federal vision/i.test(s)
         ) &&
-        !/the atlas should|before publication|should not be published|should publish|Separately, secondary reports state|should be attributed rather|do not publish|research_notes|as in qualify/i.test(
+        !/On the Atlas map,|the atlas should|before publication|should not be published|should publish|Separately, secondary reports state|should be attributed rather|do not publish|research_notes|as in qualify/i.test(
           s,
         ),
     )
@@ -243,7 +250,7 @@ const normalizeRole = (type: string) =>
                   ? "Street-level location"
                   : "Approximate area only. This pin does not identify the worship venue."}{" "}
                 ·{" "}
-                <a href={url("map/?q=" + encodeURIComponent(name))}>
+                <a href={url("map/?" + mapFilters.toString())}>
                   Open church map
                 </a>
               </p>
@@ -257,10 +264,10 @@ const normalizeRole = (type: string) =>
                 <a
                   href={
                     "https://www.google.com/maps/dir/?api=1&destination=" +
-                    encodeURIComponent(address)
+                    encodeURIComponent(pin.lat + "," + pin.lng)
                   }
                 >
-                  Directions to public worship address ↗
+                  Directions to mapped worship venue ↗
                 </a>
               )}
             </>

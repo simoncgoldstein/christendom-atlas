@@ -92,3 +92,25 @@ console.log(
     records.length +
     " profiles",
 );
+
+const churches = JSON.parse(read("churches.json"));
+assert.equal(churches.filter((c) => c.point?.exact).length, 357);
+assert.equal(churches.filter((c) => c.point && !c.point.exact).length, 22);
+assert.equal(churches.filter((c) => !c.point).length, 3);
+for (const church of churches) {
+  const html = read(church.path + "index.html");
+  assert.equal(
+    html.includes("google.com/maps/dir/"),
+    !!church.point?.exact,
+    church.path,
+  );
+  assert.equal(html.includes("data-pin="), !!church.point, church.path);
+  if (church.point?.exact)
+    assert(
+      html.includes(
+        encodeURIComponent(church.point.lat + "," + church.point.lng),
+      ),
+      church.path,
+    );
+}
+console.log("All 382 worship location and direction rules passed");
