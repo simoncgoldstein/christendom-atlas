@@ -1,0 +1,94 @@
+import fs from "node:fs";
+import assert from "node:assert/strict";
+import { load } from "cheerio";
+const base = (process.env.BASE_PATH || "/christendom-atlas/").replace(
+  /\/?$/,
+  "/",
+);
+const read = (p) => fs.readFileSync("dist/" + p, "utf8");
+const files = new Set(fs.readdirSync("dist", { recursive: true }));
+const titles = new Set(),
+  descriptions = new Set(),
+  canonical = new Set(),
+  anchors = new Map(),
+  checks = [];
+const sitemap = read("sitemap.xml");
+function check(href, file) {
+  const u = new URL(href, "https://local" + base + file);
+  if (u.hostname !== "local") return;
+  assert(u.pathname.startsWith(base), href);
+  const dest =
+    decodeURIComponent(u.pathname.slice(base.length)) +
+    (u.pathname.endsWith("/") ? "index.html" : "");
+  assert(files.has(dest), file + " -> " + href);
+  if (u.hash && dest.endsWith(".html")) checks.push([dest, u.hash.slice(1)]);
+}
+for (const file of files) {
+  if (file.endsWith(".css"))
+    for (const [, href] of read(file).matchAll(/url\(["']?([^'")]+)/g))
+      if (!href.startsWith("data:")) check(href, file);
+  if (!file.endsWith(".html")) continue;
+  const html = read(file),
+    $ = load(html);
+  anchors.set(
+    file,
+    new Set(
+      $("[id]")
+        .map((_, n) => n.attribs.id)
+        .get(),
+    ),
+  );
+  $("a[href],link[href],img[src],script[src],form[action]").each((_, n) =>
+    check(n.attribs.href || n.attribs.src || n.attribs.action, file),
+  );
+  if ($("[name=robots]").length) continue;
+  assert.equal($("h1").length, 1, file);
+  assert.equal($("img:not([alt])").length, 0, file);
+  assert(
+    !/research_notes|current_church_ids|identity_verification|inclusion_rationale|\[object Object\]/.test(
+      html,
+    ),
+    file,
+  );
+  for (const [value, set] of [
+    [$("title").text(), titles],
+    [$("meta[name=description]").attr("content"), descriptions],
+    [$("link[rel=canonical]").attr("href"), canonical],
+  ]) {
+    assert(value && !set.has(value), file + " " + value);
+    set.add(value);
+  }
+  assert(
+    sitemap.includes(
+      "<loc>" + $("link[rel=canonical]").attr("href") + "</loc>",
+    ),
+    file,
+  );
+  assert($('[property="og:image"]').attr("content"), file);
+}
+for (const [file, hash] of checks)
+  assert(anchors.get(file)?.has(hash), file + "#" + hash);
+const records = JSON.parse(read("search.json"));
+for (const c of records) {
+  check(base + c.path, "index.html");
+  if (c.thumb) check(base + c.thumb, "index.html");
+}
+assert.equal(records.length, 1457);
+assert.equal(
+  [...files].filter(
+    (f) => f.startsWith("assets/images/") && /\.(webp|svg)$/.test(f),
+  ).length,
+  1246,
+);
+assert(![...files].some((f) => /\.zip$|^data\/|^media-packs\//.test(f)));
+console.log(
+  "Checked " +
+    anchors.size +
+    " HTML pages, " +
+    titles.size +
+    " unique indexed pages, " +
+    checks.length +
+    " fragments and " +
+    records.length +
+    " profiles",
+);

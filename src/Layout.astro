@@ -1,0 +1,157 @@
+---
+import { url, base } from "./catalog";
+import "@fontsource/eb-garamond/latin-400.css";
+import "@fontsource/eb-garamond/latin-400-italic.css";
+import "@fontsource/eb-garamond/latin-500.css";
+import "@fontsource/source-sans-3/latin-400.css";
+import "@fontsource/source-sans-3/latin-600.css";
+import "./style.css";
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  redirect?: string;
+}
+const { title, description, path, redirect } = Astro.props;
+const canonical = new URL(url(redirect || path), Astro.site);
+const nav = ["Churches", "Map", "People", "Institutions", "About"];
+---
+
+<!doctype html>
+<html lang="en" data-base={base}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | Christendom Atlas</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={title + " | Christendom Atlas"} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content={new URL(url("brand/social-preview.png"), Astro.site)}
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    {(redirect || path === "404.html") && (
+      <meta name="robots" content="noindex" />
+    )}
+    {redirect && (
+      <meta http-equiv="refresh" content={"0;url=" + url(redirect)} />
+    )}
+    <link rel="icon" href={url("brand/favicon.svg")} />
+    <link rel="apple-touch-icon" href={url("brand/apple-touch-icon.png")} />
+    <link rel="stylesheet" href={url("brand/brand-tokens.css")} />
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <div class="wrap bar">
+        <a href={base}>
+          <img
+            width="240"
+            height="54"
+            src={url("brand/logo-horizontal.svg")}
+            alt="Christendom Atlas home"
+          />
+        </a>
+        <button id="menu" aria-controls="primary" aria-expanded="false">
+          Menu
+        </button>
+        <nav id="primary" aria-label="Main">
+          {nav.map((n) => (
+            <a
+              href={url(n.toLowerCase() + "/")}
+              aria-current={
+                path.startsWith(n.toLowerCase() + "/") ? "page" : undefined
+              }
+            >
+              {n}
+            </a>
+          ))}
+        </nav>
+        <a class="glass" href={url("search/")} aria-label="Search the Atlas">
+          <svg
+            width="23"
+            height="23"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 7 7" />
+          </svg>
+        </a>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <a href={base}>
+            <img
+              src={url("brand/logo-reversed.svg")}
+              width="175"
+              height="114"
+              loading="lazy"
+              alt="Christendom Atlas home"
+            />
+          </a>
+          <p>Building for generations.</p>
+        </div>
+        {[
+          [
+            "Churches",
+            "Map",
+            "People",
+            "Institutions",
+            "Denominations",
+            "Publications",
+          ],
+          ["About", "Methodology", "Changelog", "Privacy"],
+          ["Submit", "Corrections", "Credits"],
+        ].map((links, i) => (
+          <div>
+            <strong>{["Directory", "The Atlas", "Contribute"][i]}</strong>
+            {links.map((n) => (
+              <a href={url(n.toLowerCase() + "/")}>
+                {(
+                  {
+                    Credits: "Image credits",
+                    Submit: "Suggest a listing",
+                    Corrections: "Corrections & takedowns",
+                  } as any
+                )[n] || n}
+              </a>
+            ))}
+          </div>
+        ))}
+      </div>
+    </footer>
+    <script>
+      const menu = document.querySelector("#menu")!;
+      function expand(open: boolean) {
+        menu.setAttribute("aria-expanded", String(open));
+      }
+      menu.addEventListener("click", () =>
+        expand(menu.getAttribute("aria-expanded") !== "true"),
+      );
+      document.addEventListener("keydown", (e) => {
+        if (
+          e.key === "Escape" &&
+          menu.getAttribute("aria-expanded") === "true"
+        ) {
+          expand(false);
+          (menu as HTMLElement).focus();
+        }
+      });
+    </script>
+  </body>
+</html>

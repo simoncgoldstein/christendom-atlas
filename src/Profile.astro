@@ -1,0 +1,492 @@
+---
+import {
+  type Entity,
+  all,
+  url,
+  find,
+  labels,
+  refs,
+  other,
+  status,
+  point,
+  places,
+  join,
+  human,
+  ministry,
+  known,
+  unique,
+  unknown,
+  safe,
+  clean,
+  leaders,
+} from "./catalog";
+import Credit from "./Credit.astro";
+interface Props {
+  e: Entity;
+}
+const { e } = Astro.props;
+const { name, d, id, kind, image, edges } = e;
+const pin = point(d);
+const church = kind === "churches";
+const den = find(d.denomination_id);
+const address = join(
+  d.public_church_address,
+  d.city,
+  d.state,
+  d.postal_code,
+  d.country,
+);
+const works = all.filter(
+  (o) =>
+    o.kind === "publications" &&
+    (o.d.publisher_id === id ||
+      o.d.contributors?.some((c: any) => c.directory_person_id === id)),
+);
+const congregations =
+  kind === "denominations"
+    ? all.filter((o) => o.kind === "churches" && o.d.denomination_id === id)
+    : [];
+const fields: Record<string, string[]> = church
+  ? {
+      "Theology & worship": [
+        "ecclesiastical_tradition",
+        "presbytery_or_regional_body",
+        "church_government",
+        "confession_of_faith",
+        "confessional_subscription",
+        "baptismal_practice",
+        "communion_admission_practice",
+        "paedocommunion_position",
+        "worship_practices",
+        "psalmody_and_hymnody",
+        "musical_instruments",
+        "church_offices",
+      ],
+      Ministries: ministry,
+    }
+  : kind === "people"
+    ? {
+        "Ministry & teaching": [
+          "documented_ministry_emphases",
+          "theological_distinctives",
+          "ordination_status",
+        ],
+      }
+    : kind === "institutions"
+      ? {
+          Institution: [
+            "organization_type",
+            "documented_activities",
+            "location",
+          ],
+        }
+      : kind === "denominations"
+        ? {
+            "Standards & polity": [
+              "abbreviation",
+              "theological_tradition",
+              "confessional_standards",
+              "governing_structure",
+            ],
+          }
+        : {
+            Publication: [
+              "publication_type",
+              "publication_date",
+              "relevant_topics",
+            ],
+          };
+const evidence: Record<string, string[]> = {};
+for (const [field, entries] of Object.entries(d.field_evidence || {}) as [
+  string,
+  any[],
+][]) {
+  if (d.public_caveats?.[field] && field !== "theological_distinctives")
+    continue;
+  for (const a of entries)
+    (evidence[a.source_id] ??= []).push(
+      human(field) + " (" + human(a.evidence_kind || "source") + ")",
+    );
+}
+const ids = unique<string>([
+  ...d.source_ids,
+  ...(d.overview_source_ids || d.biography_source_ids || []),
+  ...Object.keys(evidence),
+  ...edges.flatMap((c) => c.source_ids),
+]);
+const sources = ids.map((s) => refs.get(s)).filter(Boolean);
+const citations = (a: string[]) =>
+  a.map((s) => ids.indexOf(s) + 1).filter(Boolean);
+const raw = d.biography || d.overview || "";
+// Omit editorial instructions and sensitive reporting pending owner review. Keep supplied prose verbatim otherwise.
+const overview = clean(
+  raw
+    .split(/(?<=[.!?]) /)
+    .filter(
+      (s: string) =>
+        !(
+          d.public_caveats?.paedocommunion_position &&
+          /paedocommunion|all baptized members including children/i.test(s)
+        ) &&
+        !(
+          d.public_caveats?.federal_vision_position && /federal vision/i.test(s)
+        ) &&
+        !/the atlas should|before publication|should not be published|should publish|Separately, secondary reports state|should be attributed rather|do not publish|research_notes|as in qualify/i.test(
+          s,
+        ),
+    )
+    .join(" "),
+);
+const category =
+  !!d.public_caveats?.denomination_name ||
+  !!den?.d.public_caveats?.denomination_name;
+const list = (ids: string[]) => ids.map(find).filter((o): o is Entity => !!o);
+const linked = list(
+  unique([
+    ...(d.associated_school_ids || []),
+    ...(d.associated_institution_ids || []),
+    ...(d.denomination_ids || []),
+    ...(d.denominational_affiliations || []),
+  ]),
+);
+const leadership = leaders(e);
+const officials = list(d.leadership_ids || []).filter((o) =>
+  edges.some((c) => status(c) === "Current" && other(e, c)?.id === o.id),
+);
+const normalizeRole = (type: string) =>
+  type === "Pastors at" ? "Pastor at" : type;
+---
+
+<div class="wrap profile">
+  <a href={url(kind + "/")}>← {labels[kind]}</a>
+  <div class="profileGrid">
+    <article>
+      <div class="eyebrow">
+        {places(e) ||
+          d.organization_type ||
+          d.publication_type ||
+          (category ? "Tradition" : labels[kind])}
+      </div>
+      <h1>{name}</h1>
+      {den && (
+        <p>
+          {category ? "Tradition" : "Denomination"} ·{" "}
+          <a href={url(den.path)}>{den.name}</a>
+        </p>
+      )}
+      {category && (
+        <p class="note">
+          This is a tradition or category. It does not indicate membership in an
+          organized denomination.
+        </p>
+      )}
+      {(d.public_caveats?.full_name || d.public_caveats?.organization_name) && (
+        <p class="note">
+          Possible duplicate record. Identity review is pending.{" "}
+          {id === "person_nate-wilson" && (
+            <a href={url(find("person_nd-wilson")!.path)}>See N. D. Wilson</a>
+          )}
+        </p>
+      )}
+      {overview && <p class="intro">{overview}</p>}
+      {id === "person_nick-esch" && (
+        <p class="note">
+          Paedocommunion is recorded by individual self-identification. This
+          does not establish congregational practice.
+        </p>
+      )}
+      {id === "person_zachary-garris" && (
+        <p class="note">
+          The pastoral listing reflects November 2026 preaching. Ministerial
+          standing was under reported appeal as of 16 December 2026. No final
+          determination is asserted.
+        </p>
+      )}
+      {d.publication_status === "publish_with_caveat" && (
+        <p class="note">
+          Documentation is incomplete. Consult the dated sources below before
+          relying on this record.
+        </p>
+      )}
+      <div class="actions">
+        {[
+          [d.official_website, "Official website"],
+          [d.church_directory_url, "Church directory"],
+          [d.sermon_archive, "Sermons"],
+          [d.url, "Publication link"],
+        ].map(
+          ([href, label]) =>
+            safe(href) && (
+              <a class="btn" href={href}>
+                {label} ↗
+              </a>
+            ),
+        )}
+      </div>
+      {church && (
+        <section>
+          <h2>Worship & location</h2>
+          <dl>
+            <dt>Public worship address</dt>
+            <dd>{d.public_church_address ? address : unknown}</dd>
+            <dt>Service times</dt>
+            <dd>{known(d.lord_day_services) || unknown}</dd>
+            <dt>Church status</dt>
+            <dd>{known(d.church_status) || unknown}</dd>
+            <dt>Current leadership</dt>
+            <dd>{leadership.join(", ") || unknown}</dd>
+          </dl>
+          {pin ? (
+            <>
+              <p>
+                {pin.exact
+                  ? "Street-level location"
+                  : "Approximate area only. This pin does not identify the worship venue."}{" "}
+                ·{" "}
+                <a href={url("map/?q=" + encodeURIComponent(name))}>
+                  Open church map
+                </a>
+              </p>
+              <div
+                class="mini"
+                data-pin={JSON.stringify({ ...pin, name })}
+                aria-label={"Location of " + name}
+                role="region"
+              ></div>
+              {pin.exact && (
+                <a
+                  href={
+                    "https://www.google.com/maps/dir/?api=1&destination=" +
+                    encodeURIComponent(address)
+                  }
+                >
+                  Directions to public worship address ↗
+                </a>
+              )}
+            </>
+          ) : (
+            <p>Map location unavailable. Confirm the venue with the church.</p>
+          )}
+        </section>
+      )}
+      {d.contributors && (
+        <>
+          <h2>Contributors</h2>
+          {d.contributors.map((c: any) => (
+            <p>
+              {!c.external && find(c.directory_person_id) ? (
+                <a href={url(find(c.directory_person_id)!.path)}>{c.name}</a>
+              ) : (
+                c.name
+              )}{" "}
+              · {c.role}
+            </p>
+          ))}
+          <p>
+            Publisher ·{" "}
+            {find(d.publisher_id) ? (
+              <a href={url(find(d.publisher_id)!.path)}>
+                {find(d.publisher_id)!.name}
+              </a>
+            ) : (
+              unknown
+            )}
+          </p>
+          {d.public_caveats && (
+            <p class="note">
+              Some bibliographic details remain unverified. External
+              contributors are credited by name.
+            </p>
+          )}
+        </>
+      )}
+      {Object.entries(fields).map(([title, keys]) => (
+        <section>
+          <h2>{title}</h2>
+          <dl>
+            {keys.map((k) => (
+              <div>
+                <dt>{human(k)}</dt>
+                <dd>
+                  {d.public_caveats?.[k] ||
+                  (k === "communion_admission_practice" &&
+                    d.public_caveats?.paedocommunion_position) ||
+                  (k === "theological_distinctives" &&
+                    d.theological_tag_qualifications)
+                    ? "Unverified. See sources."
+                    : clean(
+                        known([d[k]].flat().filter(Boolean).join(", ")) ||
+                          unknown,
+                      )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))}
+      {kind === "institutions" && (
+        <section>
+          <h2>Current leadership</h2>
+          {officials.length ? (
+            officials.map((o) => (
+              <a class="row" href={url(o.path)}>
+                {o.name}
+              </a>
+            ))
+          ) : (
+            <p>{unknown}</p>
+          )}
+        </section>
+      )}
+      {linked.length > 0 && (
+        <>
+          <h2>Institutional context</h2>
+          {linked.map((o) => (
+            <a class="row" href={url(o.path)}>
+              {o.name}
+            </a>
+          ))}
+        </>
+      )}
+      {[
+        ["Associated churches", congregations],
+        ["Selected works", works],
+      ].map(
+        (pair) =>
+          (pair[1] as Entity[]).length > 0 && (
+            <section>
+              <h2>{pair[0] as string}</h2>
+              {(pair[1] as Entity[]).map((o) => (
+                <a class="row" href={url(o.path)}>
+                  {o.name} {places(o)}
+                </a>
+              ))}
+            </section>
+          ),
+      )}
+      {["Current", "Historical", "Unknown"].map((state) => {
+        const rows = edges.filter((c) => status(c) === state && other(e, c));
+        return (
+          rows.length > 0 && (
+            <section>
+              <h2>
+                {state === "Unknown" ? "Unconfirmed" : state} relationships
+              </h2>
+              <p class="note">
+                Speaking, authorship and collaboration do not establish office,
+                membership or agreement.
+              </p>
+              {rows.map((c) => {
+                const o = other(e, c)!;
+                return (
+                  <div class="row">
+                    {c.source_entity_id === id ? (
+                      name
+                    ) : (
+                      <a href={url(o.path)}>{o.name}</a>
+                    )}{" "}
+                    ·{" "}
+                    {c.source_entity_id === "person_george-grant" &&
+                    c.relationship_type === "Pastors at"
+                      ? "Pastor emeritus"
+                      : normalizeRole(c.relationship_type)}{" "}
+                    ·{" "}
+                    {c.source_entity_id === id ? (
+                      <a href={url(o.path)}>{o.name}</a>
+                    ) : (
+                      name
+                    )}
+                    {c.connection_id ===
+                      "conn_person-toby-sumpter-elder-at-church-christ-church-moscow-id" &&
+                      " · Elder pro tem, 2025 secondary report only"}
+                    {c.connection_id ===
+                      "conn_zachary-groff-editor-of-the-confessional-presbyterian" &&
+                      " · Managing editor, 2022–2026"}
+                    {[c.start_date, c.end_date].filter(Boolean).length > 0 &&
+                      " · " +
+                        [c.start_date, c.end_date].filter(Boolean).join(" – ")}
+                    {citations(c.source_ids).map((n) => (
+                      <a
+                        class="cite"
+                        href={"#source-" + n}
+                        aria-label={"Source " + n}
+                      >
+                        [{n}]
+                      </a>
+                    ))}
+                  </div>
+                );
+              })}
+            </section>
+          )
+        );
+      })}
+      <h2 id="sources">Sources</h2>
+      <ol class="sources">
+        {sources.map(
+          (s, i) =>
+            s && (
+              <li id={"source-" + (i + 1)}>
+                {safe(s.source_url!) ? (
+                  <a href={s.source_url!}>{s.source_title}</a>
+                ) : (
+                  s.source_title + " (unlinked reference)"
+                )}
+                <small>
+                  {[
+                    s.publisher,
+                    s.publication_date,
+                    s.access_date && "Accessed " + s.access_date,
+                  ]
+                    .filter(Boolean)
+                    .join(" · ")}
+                </small>
+                {evidence[s.source_id] && (
+                  <small>{unique(evidence[s.source_id]).join(" · ")}</small>
+                )}
+              </li>
+            ),
+        )}
+      </ol>
+      <a href={url("corrections/?record=" + id)}>Suggest a correction →</a>
+    </article>
+    <aside>
+      {image && (
+        <figure id="credit">
+          <img
+            class={image.image_type}
+            alt={image.alt_text}
+            src={url(image.local_asset_path)}
+            loading="lazy"
+          />
+          <figcaption>
+            <Credit {image} />
+            <a href={url("credits/#" + id)}>Image register</a>
+          </figcaption>
+        </figure>
+      )}
+      <div class="record">
+        <h2>Record details</h2>Research status · {d.research_status || unknown}
+        <br />
+        Verified on · {d.verification_date || unknown}
+        <p>
+          <a href="#sources">View sources ({sources.length})</a>
+        </p>
+        <a href={url("corrections/?record=" + id)}>Suggest a correction</a>
+      </div>
+    </aside>
+  </div>
+</div>
+<script>
+  const node = document.querySelector<HTMLElement>("[data-pin]");
+  if (node) {
+    const observer = new IntersectionObserver(async (entries) => {
+      if (entries[0].isIntersecting) {
+        observer.disconnect();
+        const { mini } = await import("./maps");
+        mini(node, JSON.parse(node.dataset.pin!));
+      }
+    });
+    observer.observe(node);
+  }
+</script>

@@ -1,0 +1,74 @@
+---
+import Layout from "../Layout.astro";
+import Profile from "../Profile.astro";
+import Directory from "../Directory.astro";
+import Info from "../Info.astro";
+import {
+  pages,
+  labels,
+  all,
+  redirects,
+  url,
+  places,
+  find,
+  type Entity,
+} from "../catalog";
+export function getStaticPaths() {
+  return [
+    ...Object.keys(pages).map((key) => ({
+      params: { route: key },
+      props: { key },
+    })),
+    ...all.map((entity) => ({
+      params: { route: entity.path.slice(0, -1) },
+      props: { entity },
+    })),
+    ...redirects.map((r) => ({
+      params: { route: r.path.slice(0, -1) },
+      props: { redirect: r.target },
+    })),
+  ];
+}
+interface Props {
+  key?: string;
+  entity?: Entity;
+  redirect?: Entity;
+}
+const { key = "", entity: e, redirect: r } = Astro.props;
+const path = Astro.params.route + "/";
+const title = e
+  ? [
+      e.name,
+      places(e) ||
+        e.d.organization_type ||
+        e.d.denomination_ids
+          ?.map((id: string) => find(id)?.d.abbreviation)
+          .join(", "),
+      labels[e.kind],
+    ]
+      .filter(Boolean)
+      .join(" · ")
+  : r
+    ? "Moved · " + r.name
+    : pages[key];
+const description = e
+  ? [e.name, places(e), e.summary].filter(Boolean).join(" · ")
+  : r
+    ? "Permanent profile for " + r.name
+    : pages[key] +
+      " | Explore the independent directory of broadly Reformed churches, people and institutions.";
+---
+
+<Layout {title} {description} {path} redirect={r?.path}>
+  {e ? (
+    <Profile e={e} />
+  ) : r ? (
+    <p>
+      <a href={url(r.path)}>{r.name}</a>
+    </p>
+  ) : labels[key] || ["map", "search"].includes(key) ? (
+    <Directory section={key} />
+  ) : (
+    <Info section={key} />
+  )}
+</Layout>

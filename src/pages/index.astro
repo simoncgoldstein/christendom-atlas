@@ -1,0 +1,178 @@
+---
+import Layout from "../Layout.astro";
+import { groups, labels, url, churches, point } from "../catalog";
+import { geoAlbersUsa, geoPath } from "d3-geo";
+import { feature } from "topojson-client";
+import us from "us-atlas/states-10m.json";
+const states = feature(us as any, us.objects.states as any) as any;
+const proj = geoAlbersUsa().fitExtent(
+  [
+    [20, 20],
+    [680, 430],
+  ],
+  states,
+);
+const path = geoPath(proj);
+const pins = churches
+  .filter((c) => c.country === "US" && point(c))
+  .map((c) => proj([c.longitude!, c.latitude!]))
+  .filter(Boolean);
+const regions = Object.entries(
+  Object.groupBy(
+    churches.filter((c) => c.state && c.country === "US"),
+    (c) => c.state!,
+  ),
+)
+  .sort((a, b) => b[1]!.length - a[1]!.length)
+  .slice(0, 8);
+const names: Record<string, string> = {
+  VA: "Virginia",
+  TX: "Texas",
+  SC: "South Carolina",
+  CA: "California",
+  FL: "Florida",
+  TN: "Tennessee",
+  NC: "North Carolina",
+  PA: "Pennsylvania",
+  GA: "Georgia",
+  AL: "Alabama",
+  OH: "Ohio",
+  ID: "Idaho",
+  WA: "Washington",
+  MI: "Michigan",
+  MO: "Missouri",
+  NY: "New York",
+  IL: "Illinois",
+  CO: "Colorado",
+};
+---
+
+<Layout
+  title="Building for generations"
+  path=""
+  description="Discover broadly Reformed churches, churchmen and institutions by location, confession and documented relationships."
+>
+  <section class="hero">
+    <div class="wrap spread">
+      <div>
+        <div class="eyebrow">Christendom Atlas</div>
+        <h1>
+          Building for
+          <br />
+          <em>generations.</em>
+        </h1>
+        <p>
+          An independent directory of broadly Reformed churches, churchmen and
+          institutions.
+        </p>
+        <form action={url("search/")} role="search">
+          <input
+            type="search"
+            name="q"
+            aria-label="Search all directories"
+            placeholder="Search churches, people, places…"
+          />
+          <button>Search</button>
+        </form>
+        <div class="actions">
+          <a href={url("churches/")}>Find a church →</a>
+          <a href={url("map/")}>Explore the map →</a>
+        </div>
+      </div>
+      <a
+        class="chart"
+        href={url("map/")}
+        aria-label="United States · Church locations. Open the interactive church map"
+      >
+        <svg viewBox="0 0 700 475" aria-hidden="true">
+          <defs>
+            <pattern
+              id="grid"
+              width="45"
+              height="45"
+              patternUnits="userSpaceOnUse"
+            >
+              <path d="M45 0H0V45" fill="none" stroke="#e9dcbd" opacity=".18" />
+            </pattern>
+          </defs>
+          <rect width="700" height="450" fill="url(#grid)" />
+          <path
+            d={path(states)}
+            fill="#315548"
+            stroke="#a9b09a"
+            stroke-width=".8"
+          />
+          {pins.map((p) => (
+            <circle
+              cx={p![0]}
+              cy={p![1]}
+              r="3.3"
+              fill="#efc37b"
+              stroke="#173A30"
+              stroke-width="1"
+            />
+          ))}
+          <text
+            x="350"
+            y="469"
+            text-anchor="middle"
+            fill="#e4d4af"
+            letter-spacing="3"
+            font-size="14"
+          >
+            UNITED STATES · CHURCH LOCATIONS
+          </text>
+        </svg>
+        <img
+          src={url("brand/compass-symbol.svg")}
+          width="80"
+          height="80"
+          alt=""
+        />
+      </a>
+    </div>
+  </section>
+  <div class="stats">
+    <div class="wrap">
+      {Object.keys(groups)
+        .slice(0, 4)
+        .map((k) => (
+          <a href={url(k + "/")}>
+            <span>{groups[k].length}</span>
+            {labels[k]}
+          </a>
+        ))}
+    </div>
+  </div>
+  <section class="wrap region">
+    <div class="heading">
+      <h2>Browse churches by state</h2>
+      <a href={url("churches/")}>All locations →</a>
+    </div>
+    <div class="regions">
+      {regions.map(([s, rows]) => (
+        <a href={url("churches/?state=" + s)}>
+          {names[s] || s}
+          <small>{rows!.length}</small>
+        </a>
+      ))}
+    </div>
+  </section>
+  <section class="wrap mission">
+    <img
+      alt=""
+      src={url("brand/compass-symbol.svg")}
+      width="100"
+      height="100"
+    />
+    <div>
+      <h2>About the Atlas</h2>
+      <p>
+        Jesus Christ is Lord over all of life. The Christian calling extends
+        beyond private devotion to the faithful cultivation of churches,
+        households, communities and institutions across generations.
+      </p>
+      <a href={url("about/")}>Read our mission →</a>
+    </div>
+  </section>
+</Layout>

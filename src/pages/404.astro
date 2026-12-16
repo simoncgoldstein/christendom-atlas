@@ -1,0 +1,18 @@
+---
+import Layout from "../Layout.astro";
+import { url } from "../catalog";
+---
+
+<Layout
+  title="Page not found"
+  description="Return to the directory or search for a profile."
+  path="404.html"
+>
+  <section class="wrap prose">
+    <div class="eyebrow">404</div>
+    <h1>Page not found</h1>
+    <p>The address may have changed.</p>
+    <a href={url("search/")}>Search the Atlas</a> or{" "}
+    <a href={url("churches/")}>browse churches</a>.
+  </section>
+</Layout>

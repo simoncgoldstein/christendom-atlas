@@ -1,0 +1,104 @@
+---
+import { pages, url } from "./catalog";
+interface Props {
+  section: string;
+}
+const { section: k } = Astro.props;
+const map = k === "map";
+---
+
+<div class="wrap directory" data-section={k}>
+  <div class="eyebrow">Christendom Atlas</div>
+  <div class="heading">
+    <h1>{pages[k]}</h1>
+    {(map || k === "churches") && (
+      <a id="switch" class="btn" href={url(map ? "churches/" : "map/")}>
+        {map ? "Church directory" : "View map"} →
+      </a>
+    )}
+  </div>
+  <form id="filters" role="search">
+    <div class="query">
+      <input
+        name="q"
+        type="search"
+        aria-label="Search directory"
+        placeholder={
+          map || k === "churches"
+            ? "Church, pastor, city or state…"
+            : "Search by name or keyword…"
+        }
+      />
+      <button>Search</button>
+      <button type="reset" class="plain">
+        Clear all
+      </button>
+    </div>
+    <div id="primaryFilters" class="filters"></div>
+    <details id="more" hidden>
+      <summary>More filters</summary>
+      <div class="filters" id="extra"></div>
+    </details>
+  </form>
+  {k === "churches" && (
+    <a href={url("denominations/")}>Browse denominations →</a>
+  )}
+  {k === "people" && (
+    <p>
+      Locations reflect current church connections. Role and affiliation
+      searches include historical records.
+    </p>
+  )}
+  <div class="heading">
+    <p id="count" role="status">
+      Loading directory…
+    </p>
+    {map ? (
+      <button id="toggle" aria-controls="panel" aria-expanded="false">
+        Show map
+      </button>
+    ) : (
+      <button id="view" class="plain" aria-pressed="false">
+        Compact list
+      </button>
+    )}
+  </div>
+  <div class:list={[{ split: map }]}>
+    {map && (
+      <section id="panel" aria-label="Church locations">
+        <div class="legend">
+          <span>● Street level</span>
+          <span>◎ Approximate area</span>
+          <button class="plain" id="extent">
+            Fit all results
+          </button>
+          <button class="plain" id="locate">
+            Use my location
+          </button>
+        </div>
+        <div id="atlasMap"></div>
+        <div role="status" id="notice"></div>
+        <small>
+          Area markers are approximate. Churches without coordinates appear only
+          in the list.
+        </small>
+      </section>
+    )}
+    <section id="matches" tabindex="-1" aria-label="Results">
+      <div id="results"></div>
+      <nav id="pager" aria-label="Result pages"></nav>
+    </section>
+  </div>
+  <noscript>
+    Search and map controls require JavaScript.{" "}
+    <a href={url("sitemap.xml")}>All static pages</a>
+  </noscript>
+</div>
+<script>
+  import { directory } from "./directory";
+  directory().catch((error) => {
+    console.error(error);
+    document.querySelector("#count")!.textContent =
+      "Could not load the directory. Reload this page to try again.";
+  });
+</script>

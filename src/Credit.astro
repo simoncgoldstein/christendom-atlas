@@ -1,0 +1,19 @@
+---
+import { type Entity, human, safe } from "./catalog";
+interface Props {
+  image: NonNullable<Entity["image"]>;
+}
+const { image: i } = Astro.props;
+---
+
+<div class="credit">
+  {i.required_attribution || i.photographer_or_rights_holder} ·{" "}
+  <a href={safe(i.source_webpage_url)}>Source</a> ·{" "}
+  {i.license_url ? (
+    <a href={safe(i.license_url)}>{i.license_name}</a>
+  ) : (
+    human(i.license_status)
+  )}
+  {i.rights_review_status !== "documented_license" && " · Rights unresolved"}
+  {i.adaptation_license && <div>{i.adaptation_license}</div>}
+</div>

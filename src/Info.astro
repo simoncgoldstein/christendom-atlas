@@ -1,0 +1,165 @@
+---
+import { url, pages, all, images, find, groups } from "./catalog";
+import Credit from "./Credit.astro";
+import { Content } from "../docs/CONTENT.md";
+interface Props {
+  section: string;
+}
+const { section: k } = Astro.props;
+const submit = k === "submit";
+const issue =
+  "https://github.com/simoncgoldstein/christendom-atlas/issues/new?template=" +
+  (submit ? "listing" : "correction") +
+  ".md";
+---
+
+<section class="wrap prose">
+  <div class="eyebrow">Christendom Atlas</div>
+  {k !== "about" && <h1>{pages[k]}</h1>}
+  {k === "about" && (
+    <>
+      <Content />
+      <p>
+        Listing does not imply endorsement by any listed person, church or
+        organization, or ideological agreement among them. Network proximity is
+        not agreement.
+      </p>
+      <a href={url("methodology/")}>Read our research methodology</a>
+      <h2>Images and corrections</h2>
+      <p>
+        The <a href={url("credits/")}>image register</a> identifies sources and
+        rights. Attribution alone does not establish permission. Send{" "}
+        <a href={url("corrections/")}>corrections or removal requests</a> for
+        review.
+      </p>
+    </>
+  )}
+  {k === "methodology" && (
+    <>
+      <h2>What a record establishes</h2>
+      <p>
+        Profiles draw on public directories, institutional statements,
+        biographies and published works. The sources section records dates and
+        identifies field evidence where available. The verification date refers
+        to the record. Check a congregation’s website before visiting.
+      </p>
+      <h2>Reading relationships</h2>
+      <p>
+        Current and historical links are listed separately. Undated roles
+        without a confirmed status appear under unconfirmed relationships.
+        Speaking, publishing and collaborating do not establish membership or
+        agreement. A denomination’s standards do not by themselves establish a
+        local practice or an individual position.
+      </p>
+      <h2>Limits of coverage</h2>
+      <p>
+        This directory is selective. Counts reflect records in this edition,
+        including possible duplicates. Missing evidence does not mean that a
+        ministry or belief is absent. A ministry filter indicates a documented
+        entry. City markers represent approximate areas. People are searchable
+        by documented institutional ties, never by home address.
+      </p>
+      <p>
+        The overview map uses U.S. Census Bureau boundaries via US Atlas.
+        Interactive maps use OpenStreetMap with regional outlines from Natural
+        Earth and the U.S. Census Bureau when tiles are unavailable.{" "}
+        <a href={url("corrections/")}>Report an error</a>.
+      </p>
+    </>
+  )}
+  {(submit || k === "corrections") && (
+    <>
+      <p>
+        {submit
+          ? "Provide a public name, official website, location where relevant and published evidence of connections to Reformed churches or institutions."
+          : "Identify the page or image, describe the correction, credit change or removal requested, and include a supporting public source where available. Image rights holders may request removal while the attribution or use is reviewed."}
+      </p>
+      <p>
+        Use only public information. Do not include private addresses, personal
+        contact details, confidential correspondence or sensitive allegations.
+        Submissions may become public.
+      </p>
+      <h2>Submit for review</h2>
+      <p>
+        During private preview, only repository collaborators can open an issue.
+        A GitHub account is required. The public intake channel is pending
+        release approval.
+      </p>
+      <a class="btn" id="issue" href={issue}>
+        {submit ? "Suggest a listing" : "Open a correction request"} ↗
+      </a>
+      <p>
+        Accepted changes are recorded in the{" "}
+        <a href={url("changelog/")}>release history</a>.
+      </p>
+    </>
+  )}
+  {k === "privacy" && (
+    <>
+      <p>
+        The Atlas uses no accounts, advertising or analytics. Searches and
+        filtering run in your browser. Shared URLs may contain your search terms
+        and appear in browser history or hosting logs.
+      </p>
+      <p>
+        Interactive maps request tiles from OpenStreetMap, which receives
+        network and map area information. Location access is optional. Your
+        coordinates center the map in your browser and are not saved by the
+        Atlas. Use the directory list to avoid map requests.
+      </p>
+      <p>
+        External sites, including GitHub and{" "}
+        <a href="https://osmfoundation.org/wiki/Privacy_Policy">
+          OpenStreetMap
+        </a>
+        , have separate privacy policies.
+      </p>
+    </>
+  )}
+  {k === "changelog" && (
+    <>
+      <h2>Version 1.0 · 16 December 2026</h2>
+      <p>
+        Private preview of {groups.churches.length} church records,{" "}
+        {groups.people.length} people, {groups.institutions.length}{" "}
+        institutions, {groups.denominations.length} denominations and
+        categories, and {groups.publications.length} publications. Incorporates
+        the staged location and website corrections. Image rights and editorial
+        review remain open.
+      </p>
+    </>
+  )}
+  {k === "credits" && (
+    <>
+      <p>
+        Images are resized and re-encoded for display. Adapted CC BY-SA works
+        retain their original license. Attribution and proposed nominative fair
+        use do not establish permission.{" "}
+        <a href={url("corrections/")}>Request a correction or takedown</a>.
+      </p>
+      {Object.keys(groups)
+        .filter((g) => all.some((e) => e.kind === g && e.image))
+        .map((g) => (
+          <section>
+            <h2>{pages[g]}</h2>
+            {images
+              .filter((i) => find(i.entity_id)?.kind === g)
+              .map((i) => (
+                <article class="row" id={i.entity_id}>
+                  <a href={url(find(i.entity_id)!.path)}>
+                    {find(i.entity_id)!.name}
+                  </a>
+                  <Credit image={i} />
+                </article>
+              ))}
+          </section>
+        ))}
+    </>
+  )}
+</section>
+<script>
+  const link = document.querySelector<HTMLAnchorElement>("#issue");
+  const record = new URLSearchParams(location.search).get("record");
+  if (link && record && /^[\w-]+$/.test(record))
+    link.href += "&title=" + encodeURIComponent("Correction for " + record);
+</script>
