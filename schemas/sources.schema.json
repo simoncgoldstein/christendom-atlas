@@ -1,0 +1,73 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://christendom-atlas.example/schemas/1.0.0/sources.json",
+ "title": "Christendom Atlas sources dataset",
+ "version": "1.0.0",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "access_date": {
+    "type": "string"
+   },
+   "field_publication_controls": {
+    "type": "object"
+   },
+   "primary_or_secondary": {
+    "type": "string"
+   },
+   "public_caveats": {
+    "type": "object"
+   },
+   "publication_date": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "publication_status": {
+    "type": "string",
+    "enum": [
+     "ready",
+     "publish_with_caveat",
+     "needs_review",
+     "hold"
+    ]
+   },
+   "publisher": {
+    "type": "string"
+   },
+   "relevant_entity_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "source_id": {
+    "type": "string"
+   },
+   "source_title": {
+    "type": "string"
+   },
+   "source_type": {
+    "type": "string"
+   },
+   "source_url": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "supported_claims": {
+    "type": "string"
+   },
+   "verification_date": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "source_id"
+  ],
+  "additionalProperties": true
+ }
+}

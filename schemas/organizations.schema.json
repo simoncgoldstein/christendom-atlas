@@ -1,0 +1,141 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://christendom-atlas.example/schemas/1.0.0/organizations.json",
+ "title": "Christendom Atlas organizations dataset",
+ "version": "1.0.0",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "affiliated_church_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "affiliated_person_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "denominational_affiliations": {
+    "type": "array"
+   },
+   "description": {
+    "type": "string"
+   },
+   "directory_role": {
+    "type": "string",
+    "enum": [
+     "directly_relevant",
+     "supporting_institution",
+     "documented_network_connection",
+     "historical_context",
+     "research_only"
+    ]
+   },
+   "documented_activities": {
+    "type": [
+     "array",
+     "null",
+     "string"
+    ]
+   },
+   "field_evidence": {
+    "type": "object"
+   },
+   "field_publication_controls": {
+    "type": "object"
+   },
+   "founder_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "inclusion_evidence_source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "inclusion_rationale": {
+    "type": "string"
+   },
+   "leadership_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "location": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "needs_further_research": {
+    "type": "boolean"
+   },
+   "official_website": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "organization_id": {
+    "type": "string"
+   },
+   "organization_name": {
+    "type": "string"
+   },
+   "organization_type": {
+    "type": "string"
+   },
+   "overview": {
+    "type": "string"
+   },
+   "overview_source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "public_caveats": {
+    "type": "object"
+   },
+   "publication_status": {
+    "type": "string",
+    "enum": [
+     "ready",
+     "publish_with_caveat",
+     "needs_review",
+     "hold"
+    ]
+   },
+   "research_notes": {
+    "type": "string"
+   },
+   "short_description": {
+    "type": "string"
+   },
+   "slug": {
+    "type": "string"
+   },
+   "source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "verification_date": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "organization_id"
+  ],
+  "additionalProperties": true
+ }
+}

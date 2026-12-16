@@ -1,0 +1,85 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://christendom-atlas.example/schemas/1.0.0/publications.json",
+ "title": "Christendom Atlas publications dataset",
+ "version": "1.0.0",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "author_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "contributors": {
+    "type": "array"
+   },
+   "edition_notes": {
+    "type": "string"
+   },
+   "field_evidence": {
+    "type": "object"
+   },
+   "field_publication_controls": {
+    "type": "object"
+   },
+   "public_caveats": {
+    "type": "object"
+   },
+   "publication_date": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "publication_id": {
+    "type": "string"
+   },
+   "publication_status": {
+    "type": "string",
+    "enum": [
+     "ready",
+     "publish_with_caveat",
+     "needs_review",
+     "hold"
+    ]
+   },
+   "publication_type": {
+    "type": "string"
+   },
+   "publisher_id": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "relevant_topics": {
+    "type": "array"
+   },
+   "slug": {
+    "type": "string"
+   },
+   "source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "title": {
+    "type": "string"
+   },
+   "url": {
+    "type": [
+     "null",
+     "string"
+    ]
+   }
+  },
+  "required": [
+   "publication_id"
+  ],
+  "additionalProperties": true
+ }
+}

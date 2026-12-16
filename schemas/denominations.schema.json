@@ -1,0 +1,82 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://christendom-atlas.example/schemas/1.0.0/denominations.json",
+ "title": "Christendom Atlas denominations dataset",
+ "version": "1.0.0",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "abbreviation": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "church_directory_url": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "confessional_standards": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "denomination_id": {
+    "type": "string"
+   },
+   "denomination_name": {
+    "type": "string"
+   },
+   "ecclesiastical_category": {
+    "type": "string"
+   },
+   "field_evidence": {
+    "type": "object"
+   },
+   "field_publication_controls": {
+    "type": "object"
+   },
+   "governing_structure": {
+    "type": "string"
+   },
+   "official_website": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "public_caveats": {
+    "type": "object"
+   },
+   "publication_status": {
+    "type": "string",
+    "enum": [
+     "ready",
+     "publish_with_caveat",
+     "needs_review",
+     "hold"
+    ]
+   },
+   "slug": {
+    "type": "string"
+   },
+   "source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "theological_tradition": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "denomination_id"
+  ],
+  "additionalProperties": true
+ }
+}

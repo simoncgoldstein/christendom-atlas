@@ -1,0 +1,90 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://christendom-atlas.example/schemas/1.0.0/connections.json",
+ "title": "Christendom Atlas connections dataset",
+ "version": "1.0.0",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "connection_id": {
+    "type": "string"
+   },
+   "current_status": {
+    "type": "string",
+    "enum": [
+     "Current",
+     "Historical",
+     "Unknown"
+    ]
+   },
+   "end_date": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "evidence_strength": {
+    "type": "string"
+   },
+   "field_evidence": {
+    "type": "object"
+   },
+   "field_publication_controls": {
+    "type": "object"
+   },
+   "public_caveats": {
+    "type": "object"
+   },
+   "publication_status": {
+    "type": "string",
+    "enum": [
+     "ready",
+     "publish_with_caveat",
+     "needs_review",
+     "hold"
+    ]
+   },
+   "relationship_description": {
+    "type": "string"
+   },
+   "relationship_type": {
+    "type": "string"
+   },
+   "role_subtype": {
+    "type": "string"
+   },
+   "source_entity_id": {
+    "type": "string"
+   },
+   "source_entity_type": {
+    "type": "string"
+   },
+   "source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "start_date": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "target_entity_id": {
+    "type": "string"
+   },
+   "target_entity_type": {
+    "type": "string"
+   },
+   "verification_date": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "connection_id"
+  ],
+  "additionalProperties": true
+ }
+}

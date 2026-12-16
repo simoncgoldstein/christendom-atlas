@@ -1,0 +1,358 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://christendom-atlas.example/schemas/1.0.0/churches.json",
+ "title": "Christendom Atlas churches dataset",
+ "version": "1.0.0",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "associated_institution_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "associated_school_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "baptismal_practice": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "christian_education": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "church_government": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "church_id": {
+    "type": "string"
+   },
+   "church_name": {
+    "type": "string"
+   },
+   "church_offices": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "church_status": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "city": {
+    "type": "string"
+   },
+   "communion_admission_practice": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "community_and_institutional_activity": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "confession_of_faith": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "confessional_subscription": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "country": {
+    "type": "string"
+   },
+   "county": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "denomination_id": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "directory_role": {
+    "type": "string",
+    "enum": [
+     "directly_relevant",
+     "supporting_institution",
+     "documented_network_connection",
+     "historical_context",
+     "research_only"
+    ]
+   },
+   "documented_public_theology": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "ecclesiastical_tradition": {
+    "type": "string"
+   },
+   "elder_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "evangelism": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "family_discipleship": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "federal_vision_position": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "field_evidence": {
+    "type": "object"
+   },
+   "field_publication_controls": {
+    "type": "object"
+   },
+   "geocoding_address_used": {
+    "type": "string"
+   },
+   "geocoding_date": {
+    "type": "string"
+   },
+   "geocoding_precision": {
+    "type": "string",
+    "enum": [
+     "street_level",
+     "city_level",
+     "approximate",
+     null
+    ]
+   },
+   "geocoding_source": {
+    "type": "string"
+   },
+   "inclusion_evidence_source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "inclusion_rationale": {
+    "type": "string"
+   },
+   "latitude": {
+    "type": "number"
+   },
+   "location_status": {
+    "type": "string",
+    "enum": [
+     "documented",
+     "location_unavailable"
+    ]
+   },
+   "location_type": {
+    "type": "string",
+    "enum": [
+     "worship_venue",
+     "approximate_area"
+    ]
+   },
+   "longitude": {
+    "type": "number"
+   },
+   "lord_day_services": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "mens_discipleship": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "metropolitan_area": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "musical_instruments": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "needs_further_research": {
+    "type": "boolean"
+   },
+   "official_website": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "overview": {
+    "type": "string"
+   },
+   "overview_source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "paedocommunion_position": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "pastor_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "postal_code": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "presbytery_or_regional_body": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "psalmody_and_hymnody": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "public_caveats": {
+    "type": "object"
+   },
+   "public_church_address": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "public_contact_information": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "publication_review_reason": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "publication_status": {
+    "type": "string",
+    "enum": [
+     "ready",
+     "publish_with_caveat",
+     "needs_review",
+     "hold"
+    ]
+   },
+   "publicly_documented_congregational_size": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "publicly_documented_young_adult_ministry": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "research_notes": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "research_status": {
+    "type": "string"
+   },
+   "sermon_archive": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "short_description": {
+    "type": "string"
+   },
+   "slug": {
+    "type": "string"
+   },
+   "source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "state": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "verification_date": {
+    "type": "string"
+   },
+   "worship_practices": {
+    "type": [
+     "null",
+     "string"
+    ]
+   }
+  },
+  "required": [
+   "church_id"
+  ],
+  "additionalProperties": true
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://christendom-atlas.example/schemas/1.0.0/people.json",
+ "title": "Christendom Atlas people dataset",
+ "version": "1.0.0",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "alternative_names": {
+    "type": "array"
+   },
+   "author_publication_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "biography": {
+    "type": "string"
+   },
+   "biography_source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "connection_to_reference_figures": {
+    "type": [
+     "array",
+     "null",
+     "string"
+    ]
+   },
+   "current_church_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "current_ministerial_standing": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "denomination_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "directory_role": {
+    "type": "string",
+    "enum": [
+     "directly_relevant",
+     "supporting_institution",
+     "documented_network_connection",
+     "historical_context",
+     "research_only"
+    ]
+   },
+   "discovery_source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "documented_ministry_emphases": {
+    "type": "array"
+   },
+   "field_evidence": {
+    "type": "object"
+   },
+   "field_publication_controls": {
+    "type": "object"
+   },
+   "full_name": {
+    "type": "string"
+   },
+   "inclusion_evidence_source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "inclusion_rationale": {
+    "type": "string"
+   },
+   "institutional_affiliation_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "needs_further_research": {
+    "type": "boolean"
+   },
+   "notable_books": {
+    "type": "array"
+   },
+   "official_website": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "ordination_status": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "person_id": {
+    "type": "string"
+   },
+   "public_biography": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "public_caveats": {
+    "type": "object"
+   },
+   "public_professional_profiles": {
+    "type": "array"
+   },
+   "public_roles": {
+    "type": [
+     "array",
+     "string"
+    ]
+   },
+   "publication_review_reason": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "publication_status": {
+    "type": "string",
+    "enum": [
+     "ready",
+     "publish_with_caveat",
+     "needs_review",
+     "hold"
+    ]
+   },
+   "research_notes": {
+    "type": [
+     "null",
+     "string"
+    ]
+   },
+   "research_status": {
+    "type": "string"
+   },
+   "short_description": {
+    "type": "string"
+   },
+   "slug": {
+    "type": "string"
+   },
+   "source_ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "theological_distinctives": {
+    "type": "array"
+   },
+   "theological_tag_qualifications": {
+    "type": "object"
+   },
+   "verification_date": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "person_id"
+  ],
+  "additionalProperties": true
+ }
+}
