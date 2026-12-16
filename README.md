@@ -2,7 +2,7 @@
 
 Building for generations.
 
-An independent directory of broadly Reformed churches, churchmen and institutions. This branch contains the private v1.0 preview. No publishing or deployment workflow is enabled.
+An independent directory of broadly Reformed churches, churchmen and institutions. [Visit Christendom Atlas](https://simoncgoldstein.github.io/christendom-atlas/).
 
 ## Local review
 
@@ -34,8 +34,10 @@ Use `CHROME_BIN` to select an existing Chromium executable. CI runs the same che
 - `src/Profile.astro` displays documented material, caveats, sources and credits. More specific dated role qualifications take precedence over conflicting current flags. Undocumented values stay unknown.
 - `docs/` records the original specifications and release policy. The supplied datasets and media packs remain unchanged.
 
-## Release gate
+## GitHub Pages
 
-The production output is `dist/`. Defaults target the eventual project path on GitHub Pages. For a custom domain set `SITE_URL` to the approved HTTPS origin and `BASE_PATH` to `/` before building. The canonical URLs, assets and sitemap follow these settings. Do not publish from the repository root.
+Push to `main` or choose **Actions → Deploy Christendom Atlas → Run workflow** on `main`. Other branches and pull requests run validation only. Keep the Pages source set to GitHub Actions.
 
-Keep the repository private and do not deploy until the owner approves. Complete editorial and rights review, confirm a publicly accessible correction and takedown channel, review accessibility with assistive technology, and confirm the domain. The GitHub issue templates currently require repository access. Of 628 images, 617 still require rights review. See [the release gate](docs/RELEASE_GATE.md) and [media policy](docs/MEDIA_POLICY.md).
+The workflow builds for `https://simoncgoldstein.github.io` with `BASE_PATH=/christendom-atlas/`. Astro uses this prefix for static assets, client data, links, canonical URLs and the sitemap. Only `dist/` is uploaded after validation. Only the deployment job receives Pages and identity token write permissions.
+
+Use [corrections and takedowns](https://simoncgoldstein.github.io/christendom-atlas/corrections/) for public requests. Of 628 images, 617 have unresolved rights. The [media policy](docs/MEDIA_POLICY.md) records the original staging decision. Publication does not establish permission.
