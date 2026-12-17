@@ -17,6 +17,24 @@ const map = k === "map";
       </a>
     )}
   </div>
+  {["churches", "map", "people", "institutions"].includes(k) && (
+    <div class="scopeBar">
+      <div role="group" aria-label="Directory scope">
+        <button id="focus" aria-pressed="true">
+          In focus
+        </button>
+        {k === "people" && (
+          <button id="related" aria-pressed="false">
+            Collaborators
+          </button>
+        )}
+        <button id="all" aria-pressed="false">
+          Full directory
+        </button>
+      </div>
+      <a href={url("methodology/#focus")}>Selection criteria</a>
+    </div>
+  )}
   <form id="filters" role="search">
     <div class="query">
       <input
@@ -34,20 +52,39 @@ const map = k === "map";
         Clear all
       </button>
     </div>
-    <div id="primaryFilters" class="filters"></div>
     <details id="more" hidden>
-      <summary>More filters</summary>
-      <div class="filters" id="extra"></div>
+      <summary>Filters</summary>
+      <div id="primaryFilters" class="filters"></div>
+      <details id="extraPanel" hidden>
+        <summary>More filters</summary>
+        <div class="filters" id="extra"></div>
+      </details>
     </details>
+    <div id="active"></div>
   </form>
+  <dialog id="picker" aria-labelledby="pickerTitle">
+    <div class="heading">
+      <h2 id="pickerTitle"></h2>
+      <button type="button" class="plain" id="dismiss">
+        Close
+      </button>
+    </div>
+    <input
+      type="search"
+      aria-label="Find an option"
+      placeholder="Type to narrow the list…"
+      autofocus
+    />
+    <div id="choices"></div>
+  </dialog>
   {k === "churches" && (
     <a href={url("denominations/")}>Browse denominations →</a>
   )}
   {k === "people" && (
-    <p>
-      Locations reflect current church connections. Role and affiliation
-      searches include historical records.
-    </p>
+    <small id="peopleNote">
+      Locations follow current church roles. Full profiles include earlier
+      roles.
+    </small>
   )}
   <div class="heading">
     <p id="count" role="status">

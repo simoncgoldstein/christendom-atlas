@@ -1,3 +1,4 @@
+import { institutionsInFocus, peopleInFocus } from "./focus";
 import churches from "../data/churches.json";
 import people from "../data/people.json";
 import institutions from "../data/organizations.json";
@@ -89,14 +90,17 @@ export const other = (e: Entity, c: (typeof connections)[number]) =>
   find(c.source_entity_id === e.id ? c.target_entity_id : c.source_entity_id);
 export const status = (c: (typeof connections)[number]) =>
   c.connection_id ===
-  "conn_person-toby-sumpter-elder-at-church-christ-church-moscow-id"
-    ? "Unknown"
+  "conn_person-timon-cline-other-documented-relationship-org-american-reformer"
+    ? "Historical"
     : c.connection_id ===
-        "conn_zachary-groff-editor-of-the-confessional-presbyterian"
-      ? "Historical"
-      : c.relationship_type === "Former pastor at" || c.end_date
+        "conn_person-toby-sumpter-elder-at-church-christ-church-moscow-id"
+      ? "Unknown"
+      : c.connection_id ===
+          "conn_zachary-groff-editor-of-the-confessional-presbyterian"
         ? "Historical"
-        : c.current_status || "Unknown";
+        : c.relationship_type === "Former pastor at" || c.end_date
+          ? "Historical"
+          : c.current_status || "Unknown";
 export const places = (e: Entity) =>
   join(e.d.city, e.d.state, e.d.country) || e.d.location || "";
 export function point(d: Entity["d"]) {
@@ -143,6 +147,105 @@ export const leaders = (e: Entity) =>
           (c.source_entity_id === "person_george-grant" ? " (emeritus)" : ""),
       ),
   );
+type Basis = { text: string; path: string; group?: string };
+const focusIndex = new Map<string, Basis[]>();
+export const reasons = (id: string) => focusIndex.get(id) || [];
+function include(id: string, entry: Basis) {
+  if (!find(id)) throw Error("Unknown focus ID " + id);
+  const rows = reasons(id);
+  if (!rows.some((r) => r.text === entry.text))
+    focusIndex.set(id, [...rows, entry]);
+}
+for (const id of institutionsInFocus) {
+  const institution = find(id)!;
+  include(id, { text: "Selected institution", path: "methodology/#focus" });
+  for (const edge of institution.edges) {
+    if (
+      edge.target_entity_id !== id ||
+      edge.source_entity_type !== "person" ||
+      status(edge) !== "Current" ||
+      !edge.source_ids.length
+    )
+      continue;
+    let role = edge.relationship_type;
+    if (
+      role === "Other documented relationship" &&
+      institution.d.leadership_ids?.includes(edge.source_entity_id)
+    )
+      role = "Leadership";
+    if (
+      ![
+        "Leadership",
+        "Fellow at",
+        "Author for",
+        "Editor of",
+        "Board member of",
+        "Published by",
+      ].includes(role)
+    )
+      continue;
+    include(edge.source_entity_id, {
+      text: role + " · " + institution.name,
+      path: institution.path,
+      group: institution.name,
+    });
+  }
+}
+for (const id of peopleInFocus)
+  if (!reasons(id).length)
+    include(id, {
+      text: "Selected churchman or writer",
+      path: "methodology/#focus",
+    });
+// Exactly one further step to a church with a current, sourced office.
+for (const edge of connections) {
+  const person = find(edge.source_entity_id);
+  if (
+    !person ||
+    person.kind !== "people" ||
+    !reasons(person.id).length ||
+    edge.target_entity_type !== "church" ||
+    status(edge) !== "Current" ||
+    !edge.source_ids.length ||
+    !["Pastors at", "Elder at"].includes(edge.relationship_type) ||
+    person.id === "person_george-grant"
+  )
+    continue;
+  const office = edge.relationship_type === "Pastors at" ? "Pastor" : "Elder";
+  for (const basis of reasons(person.id))
+    include(edge.target_entity_id, {
+      text:
+        office + " · " + person.name + (basis.group ? " · " + basis.group : ""),
+      path: person.path,
+      group: basis.group,
+    });
+}
+export function collaborators(e: Entity): Basis[] {
+  if (e.kind !== "people" || reasons(e.id).length) return [];
+  return e.edges.flatMap((c) => {
+    const contact = other(e, c);
+    if (
+      !contact ||
+      contact.kind !== "people" ||
+      !reasons(contact.id).length ||
+      status(c) !== "Current" ||
+      !c.source_ids.length ||
+      !["Ministry collaborator", "Coauthor with"].includes(c.relationship_type)
+    )
+      return [];
+    return [
+      {
+        text:
+          (c.relationship_type === "Coauthor with"
+            ? "Coauthor"
+            : "Ministry connection") +
+          " · " +
+          contact.name,
+        path: contact.path,
+      },
+    ];
+  });
+}
 export function card(e: Entity) {
   const { id, name, path, kind, d, image, summary } = e;
   const den = find(d.denomination_id);
@@ -196,6 +299,9 @@ export function card(e: Entity) {
           : kind === "denominations"
             ? { tradition: d.theological_tradition }
             : { type: d.publication_type };
+  const basis = reasons(id);
+  if (kind === "people" || kind === "churches")
+    facets.network = basis.map((r) => r.group);
   const filters: Record<string, string[]> = {};
   for (const [k, v] of Object.entries(facets))
     filters[k] = unique(
@@ -236,6 +342,8 @@ export function card(e: Entity) {
     summary,
     meta,
     leadership,
+    basis,
+    contacts: collaborators(e),
     terms,
     filters,
     point: point(d),

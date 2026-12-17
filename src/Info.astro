@@ -1,5 +1,6 @@
 ---
 import { url, pages, all, images, find, groups } from "./catalog";
+import { institutionsInFocus, peopleInFocus } from "./focus";
 import Credit from "./Credit.astro";
 import { Content } from "../docs/CONTENT.md";
 interface Props {
@@ -36,6 +37,52 @@ const issue =
   )}
   {k === "methodology" && (
     <>
+      <h2 id="focus">How the focused directory works</h2>
+      <p>
+        Start with five publications and publishers. Select one to see the
+        people connected to it.
+      </p>
+      <ul>
+        {institutionsInFocus.map((id) => (
+          <li>
+            <a
+              href={url(
+                "people/?network=" + encodeURIComponent(find(id)!.name),
+              )}
+            >
+              {find(id)!.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p>
+        People enter this view through a documented current role in authorship,
+        publishing, editing, leadership, board service or a fellowship, or
+        through direct editorial selection. A byline documents a contribution.
+        It does not establish agreement with every view a publisher holds.
+      </p>
+      <details class="fold">
+        <summary>Individually selected churchmen and writers</summary>
+        {peopleInFocus.map((id) => (
+          <a class="row" href={url(find(id)!.path)}>
+            {find(id)!.name}
+          </a>
+        ))}
+      </details>
+      <p>
+        Churches appear through a current, sourced pastor or elder connection to
+        one of these people. Denominational membership alone, guest appearances,
+        former roles and shared contacts do not qualify. A leader’s views cannot
+        be attributed to a congregation without separate evidence.
+      </p>
+      <p>
+        <a href={url("people/?scope=related")}>Collaborators</a> shows other
+        people with a current, sourced ministry collaboration or coauthorship
+        directly linked to someone in focus. This list does not expand through
+        further contacts. Choose{" "}
+        <a href={url("churches/?scope=all")}>Full directory</a> for broader
+        coverage. Global search includes all records.
+      </p>
       <h2>What a record establishes</h2>
       <p>
         Profiles draw on public directories, institutional statements,
@@ -80,9 +127,7 @@ const issue =
         GitHub issues are public.
       </p>
       <h2>Submit for review</h2>
-      <p>
-        Sign in to GitHub to submit your request.
-      </p>
+      <p>Sign in to GitHub to submit your request.</p>
       <a class="btn" id="issue" href={issue}>
         {submit ? "Suggest a listing" : "Open a correction request"} ↗
       </a>
@@ -116,6 +161,13 @@ const issue =
   )}
   {k === "changelog" && (
     <>
+      <h2>17 December 2026</h2>
+      <p>
+        Added the <a href={url("methodology/#focus")}>focused directory</a> and
+        a separate view of direct collaborators. All earlier profiles remain
+        available through global search. Long filters are searchable, and
+        profile sections open on demand.
+      </p>
       <h2>Version 1.0 · 16 December 2026</h2>
       <p>
         First release with {groups.churches.length} church records,{" "}
@@ -138,8 +190,11 @@ const issue =
       {Object.keys(groups)
         .filter((g) => all.some((e) => e.kind === g && e.image))
         .map((g) => (
-          <section>
-            <h2>{pages[g]}</h2>
+          <details class="fold">
+            <summary>
+              {pages[g]} (
+              {images.filter((i) => find(i.entity_id)?.kind === g).length})
+            </summary>
             {images
               .filter((i) => find(i.entity_id)?.kind === g)
               .map((i) => (
@@ -150,12 +205,13 @@ const issue =
                   <Credit image={i} />
                 </article>
               ))}
-          </section>
+          </details>
         ))}
     </>
   )}
 </section>
 <script>
+  import "./folds";
   const link = document.querySelector<HTMLAnchorElement>("#issue");
   const record = new URLSearchParams(location.search).get("record");
   if (link && record && /^[\w-]+$/.test(record))

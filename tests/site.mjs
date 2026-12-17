@@ -114,3 +114,52 @@ for (const church of churches) {
     );
 }
 console.log("All 382 worship location and direction rules passed");
+const focusPeople = records.filter(
+  (r) => r.kind === "people" && r.basis.length,
+);
+const featuredChurches = churches.filter((r) => r.basis.length);
+assert(focusPeople.length > 0 && focusPeople.length < 857);
+assert(featuredChurches.length > 0 && featuredChurches.length < 382);
+assert(
+  focusPeople.some(
+    (r) =>
+      r.id === "person_zachary-garris" &&
+      r.basis.some((b) => b.group === "American Reformer"),
+  ),
+);
+assert(
+  !focusPeople
+    .find((r) => r.id === "person_timon-cline")
+    .basis.some((b) => b.group === "American Reformer"),
+);
+const collaborators = records.filter((r) => r.contacts.length);
+assert(collaborators.length > 0);
+for (const person of collaborators) {
+  assert(!person.basis.length);
+  assert(
+    person.contacts.every((c) => focusPeople.some((p) => p.path === c.path)),
+  );
+}
+const edges = JSON.parse(fs.readFileSync("data/connections.json", "utf8"));
+for (const c of featuredChurches) {
+  for (const basis of c.basis) {
+    const person = focusPeople.find((p) => p.path === basis.path);
+    assert(
+      person &&
+        edges.some(
+          (e) =>
+            e.source_entity_id === person.id &&
+            e.target_entity_id === c.id &&
+            e.current_status === "Current" &&
+            ["Pastors at", "Elder at"].includes(e.relationship_type) &&
+            e.source_ids.length,
+        ),
+    );
+  }
+}
+console.log(
+  "Focused people, churches and separate collaborators",
+  focusPeople.length,
+  featuredChurches.length,
+  collaborators.length,
+);

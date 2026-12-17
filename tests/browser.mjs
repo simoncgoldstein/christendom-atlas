@@ -83,7 +83,14 @@ try {
           state: "attached",
         });
         await p.click("#extent");
-        assert.match(await p.innerText("#count"), /382 results · 379 mapped/);
+        const focused = churches.filter((c) => c.basis.length);
+        assert.equal(
+          await p.innerText("#count"),
+          focused.length +
+            " results · " +
+            focused.filter((c) => c.point).length +
+            " mapped",
+        );
       }
       assert.equal(
         await p.evaluate(() => document.documentElement.scrollWidth),
@@ -123,7 +130,12 @@ try {
   await go("churches/");
   await p.click("#pager button:last-of-type");
   assert(p.url().includes("page=2"));
-  await p.selectOption("select[name=state]", "VA");
+  await p.click("#all");
+  assert.equal(await p.innerText("#count"), "382 results");
+  await p.click("#more > summary");
+  await p.click("#pick-state");
+  await p.fill("#picker input", "VA");
+  await p.getByRole("button", { name: "VA", exact: true }).click();
   const count = churches.filter((c) => c.filters.state.includes("VA")).length;
   assert.equal(await p.innerText("#count"), count + " results");
   await p.click("#switch");
@@ -151,7 +163,7 @@ try {
       "/churches/",
     ),
   );
-  await go("churches/?q=Mark+Brians");
+  await go("churches/?q=Mark+Brians&scope=all");
   assert(await p.locator('h3 a[href$="' + exact.path + '"]').count());
   await p.fill("input", "zxq987654321");
   await p.press("input", "Enter");
@@ -159,13 +171,52 @@ try {
   await p.click("button[type=reset]");
   await p.click("#view");
   assert(await p.locator(".compact").count());
-  await p.click("summary");
+  await p.click("#more > summary");
+  await p.click("#extraPanel > summary");
   await p.selectOption("[name=country]", "CA");
   await p.reload();
   await p.waitForFunction(
     () => document.querySelector("#count").textContent === "6 results",
   );
   await p.setViewportSize({ width: 375, height: 850 });
+  await go("people/");
+  await p.click("#more > summary");
+  await p.selectOption("[name=network]", "American Reformer");
+  assert(p.url().includes("network=American+Reformer"));
+  assert((await p.locator(".reason").count()) > 0);
+  assert(
+    (await p.locator(".reason").allTextContents()).every((t) =>
+      t.includes("American Reformer"),
+    ),
+  );
+  await p.click("#related");
+  assert(p.url().includes("scope=related"));
+  assert(!p.url().includes("network="));
+  await p.click("#pick-church");
+  await audit("church-picker", 375);
+  await p.keyboard.press("Escape");
+  assert(await p.locator("#pick-church:focus").count());
+  await p.click("#all");
+  assert.equal(await p.innerText("#count"), "857 results");
+  await p.click("#focus");
+  await p.locator(".disclose").first().click();
+  assert.equal(
+    await p.locator(".disclose").first().getAttribute("aria-expanded"),
+    "true",
+  );
+  await go("institutions/american-reformer/");
+  await p
+    .locator("summary")
+    .filter({ hasText: "Current relationships" })
+    .click();
+  const fold = p.locator("details.fold[open]").first();
+  assert.equal(await fold.locator(".row:visible").count(), 8);
+  await fold.locator("button").click();
+  assert.equal(await fold.locator(".row:visible").count(), 16);
+  await p.click('a[href="#sources"]');
+  await p.waitForSelector("ol.sources:visible");
+  await go("credits/#person_douglas-wilson");
+  await p.waitForSelector("#person_douglas-wilson:visible");
   await p.focus("#menu");
   await p.keyboard.press("Enter");
   await p.keyboard.press("Tab");

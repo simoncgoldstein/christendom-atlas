@@ -1,6 +1,14 @@
 ---
 import Layout from "../Layout.astro";
-import { groups, labels, url, churches, point } from "../catalog";
+import {
+  groups,
+  labels,
+  url,
+  churches as records,
+  point,
+  reasons,
+  all,
+} from "../catalog";
 import { geoAlbersUsa, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import us from "us-atlas/states-10m.json";
@@ -13,6 +21,7 @@ const proj = geoAlbersUsa().fitExtent(
   states,
 );
 const path = geoPath(proj);
+const churches = records.filter((c) => reasons(c.church_id).length);
 const pins = churches
   .filter((c) => c.country === "US" && point(c))
   .map((c) => proj([c.longitude!, c.latitude!]))
@@ -133,12 +142,19 @@ const names: Record<string, string> = {
     </div>
   </section>
   <div class="stats">
+    <div class="scopeCaption">
+      In focus ·{" "}
+      <a href={url("methodology/#focus")}>How records are selected</a> ·{" "}
+      <a href={url("churches/?scope=all")}>Full directory →</a>
+    </div>
     <div class="wrap">
       {Object.keys(groups)
-        .slice(0, 4)
+        .slice(0, 3)
         .map((k) => (
           <a href={url(k + "/")}>
-            <span>{groups[k].length}</span>
+            <span>
+              {all.filter((e) => e.kind === k && reasons(e.id).length).length}
+            </span>
             {labels[k]}
           </a>
         ))}
@@ -147,7 +163,7 @@ const names: Record<string, string> = {
   <section class="wrap region">
     <div class="heading">
       <h2>Browse churches by state</h2>
-      <a href={url("churches/")}>All locations →</a>
+      <a href={url("churches/")}>All featured locations →</a>
     </div>
     <div class="regions">
       {regions.map(([s, rows]) => (

@@ -756,3 +756,367 @@ dt {
     font-size: 2.35rem;
   }
 }
+
+/* Directory scope and compact, bounded controls */
+[hidden] {
+  display: none !important;
+}
+.scopeCaption {
+  text-align: center;
+  padding: 1.3rem 0 0;
+  color: var(--forest);
+}
+.scopeCaption a {
+  display: inline;
+  border: 0;
+  text-decoration: underline;
+}
+.stats .wrap {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 1rem 0 1.75rem;
+}
+.scopeBar,
+.scopeBar [role="group"],
+#active,
+.basis {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.scopeBar {
+  margin-top: 1.25rem;
+  gap: 1.2rem;
+}
+.scopeBar [role="group"] {
+  gap: 0;
+  border: 1px solid var(--forest);
+  border-radius: 5px;
+  overflow: hidden;
+}
+.scopeBar button {
+  border: 0;
+  background: var(--surface);
+  color: var(--forest);
+  border-radius: 0;
+}
+.scopeBar button[aria-pressed="true"] {
+  background: var(--forest);
+  color: white;
+}
+.scopeBar button:focus-visible {
+  outline-offset: -4px;
+  outline-color: var(--gold);
+}
+.scopeBar a,
+.scopeCaption {
+  font-size: 1rem;
+}
+#filters {
+  padding: 1rem;
+  margin: 1rem 0 0.5rem;
+}
+#more > summary,
+#extraPanel > summary {
+  margin-top: 0.6rem;
+  min-height: 32px;
+}
+#active:not(:empty) {
+  margin-top: 0.6rem;
+}
+.pick,
+.chip {
+  background: var(--surface);
+  color: var(--forest);
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+  text-align: left;
+}
+.pick {
+  width: 100%;
+  font-weight: 400;
+  margin-top: 5px;
+  border-color: #797c72;
+}
+.pick:before {
+  content: "⌕";
+  float: right;
+  padding-left: 0.5rem;
+}
+.pick:hover,
+.chip:hover,
+#choices button:hover {
+  background: var(--parchment);
+}
+.chip {
+  font-size: 0.95rem;
+  min-height: 36px;
+  max-width: min(100%, 22rem);
+  border-radius: 22px;
+}
+.chip:before {
+  content: "×";
+  float: right;
+  padding-left: 0.5em;
+}
+#picker {
+  width: min(490px, 94vw);
+  max-height: 85dvh;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 10px;
+  color: var(--ink);
+  padding: 1.2rem;
+}
+#picker::backdrop {
+  background: #0a211bb3;
+}
+#picker h2 {
+  font-size: 1.65rem;
+}
+#picker input {
+  width: 100%;
+  margin: 0.75rem 0;
+}
+#choices {
+  max-height: min(48dvh, 390px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+#choices button {
+  display: block;
+  width: 100%;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: var(--forest);
+  padding: 0.65rem;
+  text-align: left;
+  font-weight: 400;
+  border-bottom: 1px solid var(--border);
+}
+#choices button[aria-pressed="true"] {
+  background: var(--forest);
+  color: white;
+}
+#choices button:focus-visible {
+  outline-offset: -4px;
+}
+.card > div,
+.filters label {
+  min-width: 0;
+  width: 100%;
+}
+.card {
+  padding: 1.1rem;
+}
+.reason,
+.basis {
+  color: #654b21;
+  font-size: 0.96rem;
+}
+.card p {
+  margin: 0.4em 0;
+}
+.clipped {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.disclose {
+  background: transparent;
+  border: 0;
+  text-decoration: underline;
+  color: var(--forest);
+  padding: 0;
+  min-height: 32px;
+  font-size: 1rem;
+}
+.disclose:hover {
+  background: var(--parchment);
+}
+.compact .card {
+  padding: 1rem;
+}
+.compact .clipped {
+  -webkit-line-clamp: 2;
+}
+#results .cards {
+  align-items: start;
+}
+.basis {
+  margin: 0.9rem 0;
+  border-left: 3px solid var(--gold);
+  padding-left: 0.8rem;
+  gap: 0.3rem 1rem;
+}
+.basis a {
+  font-size: 1rem;
+}
+.fold,
+.overview,
+.localMap {
+  margin: 0.8rem 0;
+  border-top: 1px solid var(--border);
+}
+.fold summary,
+.overview summary,
+.localMap summary {
+  margin: 0;
+  padding: 0.85rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  list-style: none;
+  cursor: pointer;
+}
+.fold summary {
+  font: 500 1.55rem/1.2 var(--heading-font);
+}
+.fold summary::-webkit-details-marker,
+.overview summary::-webkit-details-marker,
+.localMap summary::-webkit-details-marker {
+  display: none;
+}
+.fold summary:after,
+.overview summary:after,
+.localMap summary:after {
+  content: "+";
+  font: 1.4rem var(--body-font);
+  color: #715320;
+}
+details[open].fold summary:after,
+details[open].overview summary:after,
+details[open].localMap summary:after {
+  content: "−";
+}
+.fold[open] summary,
+.overview[open] summary,
+.localMap[open] summary {
+  color: #735727;
+}
+.fold .row,
+.sources li {
+  padding: 0.6rem 0;
+}
+.fold .row:target,
+.sources li:target {
+  background: var(--surface);
+  box-shadow: inset 3px 0 var(--gold);
+  padding-left: 0.75rem;
+}
+.fold .note {
+  margin: 0.3rem 0 0.8rem;
+}
+.profile .intro {
+  font-size: 1.13rem;
+}
+.profile .actions {
+  margin-bottom: 1rem;
+}
+.profile .actions:empty {
+  display: none;
+}
+.profile dt,
+.profile dd {
+  padding-block: 0.55rem;
+}
+@media (min-width: 901px) {
+  #primaryFilters {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  }
+}
+@media (max-width: 680px) {
+  .scopeBar {
+    gap: 0.55rem;
+    justify-content: space-between;
+  }
+  .scopeBar button {
+    padding: 0.45rem 0.7rem;
+    font-size: 1rem;
+  }
+  .scopeBar a {
+    font-size: 0.95rem;
+  }
+  .stats a {
+    font-size: 0.97rem;
+  }
+  .stats span {
+    font-size: 2rem;
+  }
+  .directory .heading h1 {
+    font-size: 2.25rem;
+  }
+  .directory .heading {
+    gap: 0.45rem;
+  }
+  .directory .heading .btn {
+    font-size: 1rem;
+    padding: 0.4rem 0.65rem;
+  }
+  .query input {
+    flex: 1 0 60%;
+  }
+  .query .plain {
+    padding: 0;
+    min-height: 32px;
+  }
+  #filters {
+    padding: 0.8rem;
+  }
+  .profile dt {
+    padding-bottom: 0;
+  }
+  .profile dd {
+    padding-top: 0;
+  }
+  .compact figure {
+    flex-basis: 68px;
+  }
+  .compact h3 {
+    font-size: 1.35rem;
+  }
+  .compact .card {
+    gap: 0.75rem;
+    padding: 0.8rem;
+  }
+  .fold summary {
+    font-size: 1.36rem;
+  }
+}
+@media (max-width: 500px) {
+  [data-section="people"] .scopeBar [role="group"] {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    width: 100%;
+  }
+  [data-section="people"] .scopeBar button {
+    font-size: 0.95rem;
+    padding-inline: 0.25rem;
+  }
+  .query {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+  .query input {
+    width: 100%;
+  }
+  .query .plain {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  #more {
+    margin-top: -38px;
+  }
+  #more > summary {
+    max-width: 60%;
+  }
+  #more[hidden] {
+    margin-top: 0;
+  }
+}

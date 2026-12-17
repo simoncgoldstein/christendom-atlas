@@ -24,6 +24,7 @@ import Credit from "./Credit.astro";
 interface Props {
   e: Entity;
 }
+import { reasons, collaborators } from "./catalog";
 const { e } = Astro.props;
 const { name, d, id, kind, image, edges } = e;
 const pin = point(d);
@@ -41,6 +42,7 @@ const address =
         d.country,
       );
 const mapFilters = new URLSearchParams({ q: name });
+if (!reasons(id).length) mapFilters.set("scope", "all");
 if (d.city) mapFilters.set("city", d.city);
 if (d.state) mapFilters.set("state", d.state);
 const works = all.filter(
@@ -160,12 +162,42 @@ const leadership = leaders(e);
 const officials = list(d.leadership_ids || []).filter((o) =>
   edges.some((c) => status(c) === "Current" && other(e, c)?.id === o.id),
 );
+const inverse = (role: string) =>
+  (
+    ({
+      "Pastors at": "Pastor",
+      "Elder at": "Elder",
+      "Former pastor at": "Former pastor",
+      "Published by": "Publication",
+      "Author for": "Author",
+      "Editor of": "Editor",
+      "Board member of": "Board member",
+      "Faculty member at": "Faculty member",
+      "Fellow at": "Fellow",
+      "Founder of": "Founder",
+      "Conference speaker at": "Speaker",
+      "Member of": "Member",
+      "Seminary graduate of": "Graduate",
+      "Conference organizer": "Organizer",
+    }) as Record<string, string>
+  )[role] || role;
 const normalizeRole = (type: string) =>
   type === "Pastors at" ? "Pastor at" : type;
 ---
 
 <div class="wrap profile">
-  <a href={url(kind + "/")}>← {labels[kind]}</a>
+  <a
+    href={url(
+      kind +
+        "/" +
+        (!reasons(id).length &&
+        ["churches", "people", "institutions"].includes(kind)
+          ? "?scope=all"
+          : ""),
+    )}
+  >
+    ← {labels[kind]}
+  </a>
   <div class="profileGrid">
     <article>
       <div class="eyebrow">
@@ -195,7 +227,31 @@ const normalizeRole = (type: string) =>
           )}
         </p>
       )}
-      {overview && <p class="intro">{overview}</p>}
+      {collaborators(e).length > 0 && (
+        <div class="basis">
+          <strong>Collaborators</strong>
+          {collaborators(e).map((b) => (
+            <a href={url(b.path)}>{b.text}</a>
+          ))}
+        </div>
+      )}
+      {reasons(id).length > 0 && (
+        <div class="basis">
+          <strong>In focus</strong>
+          {reasons(id).map((b) => (
+            <a href={url(b.path)}>{b.text}</a>
+          ))}
+        </div>
+      )}
+      {overview &&
+        (overview.length > 360 ? (
+          <details class="overview">
+            <summary>{kind === "people" ? "Biography" : "Overview"}</summary>
+            <p class="intro">{overview}</p>
+          </details>
+        ) : (
+          <p class="intro">{overview}</p>
+        ))}
       {id === "person_nick-esch" && (
         <p class="note">
           Paedocommunion is recorded by individual self-identification. This
@@ -254,12 +310,15 @@ const normalizeRole = (type: string) =>
                   Open church map
                 </a>
               </p>
-              <div
-                class="mini"
-                data-pin={JSON.stringify({ ...pin, name })}
-                aria-label={"Location of " + name}
-                role="region"
-              ></div>
+              <details class="localMap">
+                <summary>Show location map</summary>
+                <div
+                  class="mini"
+                  data-pin={JSON.stringify({ ...pin, name })}
+                  aria-label={"Location of " + name}
+                  role="region"
+                ></div>
+              </details>
               {pin.exact && (
                 <a
                   href={
@@ -308,8 +367,8 @@ const normalizeRole = (type: string) =>
         </>
       )}
       {Object.entries(fields).map(([title, keys]) => (
-        <section>
-          <h2>{title}</h2>
+        <details class="fold">
+          <summary>{title}</summary>
           <dl>
             {keys.map((k) => (
               <div>
@@ -329,11 +388,11 @@ const normalizeRole = (type: string) =>
               </div>
             ))}
           </dl>
-        </section>
+        </details>
       ))}
       {kind === "institutions" && (
-        <section>
-          <h2>Current leadership</h2>
+        <details class="fold">
+          <summary>Current leadership</summary>
           {officials.length ? (
             officials.map((o) => (
               <a class="row" href={url(o.path)}>
@@ -343,42 +402,52 @@ const normalizeRole = (type: string) =>
           ) : (
             <p>{unknown}</p>
           )}
-        </section>
+        </details>
       )}
       {linked.length > 0 && (
-        <>
-          <h2>Institutional context</h2>
+        <details class="fold">
+          <summary>Institutional context</summary>
           {linked.map((o) => (
             <a class="row" href={url(o.path)}>
               {o.name}
             </a>
           ))}
-        </>
+        </details>
       )}
       {[
-        ["Associated churches", congregations],
+        [
+          "Churches in focus",
+          congregations.filter((o) => reasons(o.id).length),
+        ],
+        [
+          "Other listed churches",
+          congregations.filter((o) => !reasons(o.id).length),
+        ],
         ["Selected works", works],
       ].map(
         (pair) =>
           (pair[1] as Entity[]).length > 0 && (
-            <section>
-              <h2>{pair[0] as string}</h2>
+            <details class="fold">
+              <summary>
+                {pair[0] as string} ({pair[1].length})
+              </summary>
               {(pair[1] as Entity[]).map((o) => (
                 <a class="row" href={url(o.path)}>
                   {o.name} {places(o)}
                 </a>
               ))}
-            </section>
+            </details>
           ),
       )}
       {["Current", "Historical", "Unknown"].map((state) => {
         const rows = edges.filter((c) => status(c) === state && other(e, c));
         return (
           rows.length > 0 && (
-            <section>
-              <h2>
-                {state === "Unknown" ? "Unconfirmed" : state} relationships
-              </h2>
+            <details class="fold">
+              <summary>
+                {state === "Unknown" ? "Unconfirmed" : state} relationships (
+                {rows.length})
+              </summary>
               <p class="note">
                 Speaking, authorship and collaboration do not establish office,
                 membership or agreement.
@@ -387,22 +456,13 @@ const normalizeRole = (type: string) =>
                 const o = other(e, c)!;
                 return (
                   <div class="row">
-                    {c.source_entity_id === id ? (
-                      name
-                    ) : (
-                      <a href={url(o.path)}>{o.name}</a>
-                    )}{" "}
-                    ·{" "}
+                    <a href={url(o.path)}>{o.name}</a> ·{" "}
                     {c.source_entity_id === "person_george-grant" &&
                     c.relationship_type === "Pastors at"
                       ? "Pastor emeritus"
-                      : normalizeRole(c.relationship_type)}{" "}
-                    ·{" "}
-                    {c.source_entity_id === id ? (
-                      <a href={url(o.path)}>{o.name}</a>
-                    ) : (
-                      name
-                    )}
+                      : c.source_entity_id === id
+                        ? normalizeRole(c.relationship_type)
+                        : inverse(c.relationship_type)}
                     {c.connection_id ===
                       "conn_person-toby-sumpter-elder-at-church-christ-church-moscow-id" &&
                       " · Elder pro tem, 2025 secondary report only"}
@@ -424,38 +484,39 @@ const normalizeRole = (type: string) =>
                   </div>
                 );
               })}
-            </section>
+            </details>
           )
         );
       })}
-      <h2 id="sources">Sources</h2>
-      <ol class="sources">
-        {sources.map(
-          (s, i) =>
-            s && (
-              <li id={"source-" + (i + 1)}>
-                {safe(s.source_url!) ? (
-                  <a href={s.source_url!}>{s.source_title}</a>
-                ) : (
-                  s.source_title + " (unlinked reference)"
-                )}
-                <small>
-                  {[
-                    s.publisher,
-                    s.publication_date,
-                    s.access_date && "Accessed " + s.access_date,
-                  ]
-                    .filter(Boolean)
-                    .join(" · ")}
-                </small>
-                {evidence[s.source_id] && (
-                  <small>{unique(evidence[s.source_id]).join(" · ")}</small>
-                )}
-              </li>
-            ),
-        )}
-      </ol>
-      <a href={url("corrections/?record=" + id)}>Suggest a correction →</a>
+      <details class="fold">
+        <summary id="sources">Sources ({sources.length})</summary>
+        <ol class="sources">
+          {sources.map(
+            (s, i) =>
+              s && (
+                <li id={"source-" + (i + 1)}>
+                  {safe(s.source_url!) ? (
+                    <a href={s.source_url!}>{s.source_title}</a>
+                  ) : (
+                    s.source_title + " (unlinked reference)"
+                  )}
+                  <small>
+                    {[
+                      s.publisher,
+                      s.publication_date,
+                      s.access_date && "Accessed " + s.access_date,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")}
+                  </small>
+                  {evidence[s.source_id] && (
+                    <small>{unique(evidence[s.source_id]).join(" · ")}</small>
+                  )}
+                </li>
+              ),
+          )}
+        </ol>
+      </details>
     </article>
     <aside>
       {image && (
@@ -485,6 +546,7 @@ const normalizeRole = (type: string) =>
   </div>
 </div>
 <script>
+  import "./folds";
   const node = document.querySelector<HTMLElement>("[data-pin]");
   if (node) {
     const observer = new IntersectionObserver(async (entries) => {

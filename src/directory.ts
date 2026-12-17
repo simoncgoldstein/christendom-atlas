@@ -21,6 +21,7 @@ const titles: Record<string, string> = {
   institutions: "Institutions",
   denominations: "Denominations",
   publications: "Publications",
+  network: "Focus group",
   metro: "Metropolitan area",
   state: "State / province",
   denomination: "Denomination / tradition",
@@ -29,7 +30,7 @@ const titles: Record<string, string> = {
   research: "Research status",
   communion: "Communion admission",
 };
-function result(c: Card) {
+function result(c: Card, network?: string) {
   const item = el("article", "", "card " + c.kind);
   const href = base + c.path;
   if (c.thumb) {
@@ -45,9 +46,39 @@ function result(c: Card) {
     title = el("h3");
   title.append(link(c.name, href));
   if (c.meta) body.append(el("small", c.meta));
-  body.append(title, el("p", c.summary));
+  body.append(title);
+  const reason =
+    c.basis.find((r) => network && r.group === network) ||
+    c.basis[0] ||
+    c.contacts[0];
+  if (reason && ["people", "churches"].includes(c.kind))
+    body.append(el("small", reason.text, "reason"));
+  if (c.summary) {
+    const summary = el("p", c.summary);
+    body.append(summary);
+    if (c.summary.length > 125) {
+      summary.className = "clipped";
+      const toggle = document.createElement("button");
+      toggle.className = "disclose";
+      toggle.textContent = "Read more";
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.onclick = () => {
+        const clipped = summary.classList.toggle("clipped");
+        toggle.textContent = clipped ? "Read more" : "Show less";
+        toggle.setAttribute("aria-expanded", String(!clipped));
+      };
+      body.append(toggle);
+    }
+  }
   if (c.leadership.length)
-    body.append(el("small", "Current leadership · " + c.leadership.join(", ")));
+    body.append(
+      el(
+        "small",
+        "Current leadership · " +
+          c.leadership.slice(0, 2).join(", ") +
+          (c.leadership.length > 2 ? " +" + (c.leadership.length - 2) : ""),
+      ),
+    );
   if (c.kind === "churches" && !c.point?.exact)
     body.append(el("small", c.point ? "Approximate area" : "List only"));
   item.append(body);
@@ -69,12 +100,63 @@ export async function directory() {
     ignoreLocation: true,
     ignoreFieldNorm: true,
   });
+  const scoped = !!get("focus");
+  let full = !scoped,
+    related = false;
   const selects: HTMLSelectElement[] = [];
+  const pickers = new Map<HTMLSelectElement, HTMLButtonElement>();
+  const dialog = get<HTMLDialogElement>("picker");
+  const search = dialog.querySelector("input")!;
+  const choices = get("choices");
+  const titleFor = (key: string) =>
+    titles[key] || key[0].toUpperCase() + key.slice(1);
+  get("dismiss").onclick = () => dialog.close();
+  function pick(select: HTMLSelectElement) {
+    get("pickerTitle").textContent = titleFor(select.name);
+    search.value = "";
+    function render() {
+      choices.replaceChildren();
+      const query = search.value.trim().toLowerCase();
+      for (const option of select.options) {
+        if (
+          option.disabled ||
+          (query && !option.text.toLowerCase().includes(query))
+        )
+          continue;
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = option.text;
+        b.setAttribute("aria-pressed", String(option.selected));
+        b.onclick = () => {
+          select.value = option.value;
+          dialog.close();
+          page = 1;
+          draw("push");
+        };
+        choices.append(b);
+      }
+      if (!choices.children.length)
+        choices.append(el("p", "No matching options"));
+      choices.scrollTop = 0;
+    }
+    search.oninput = render;
+    search.onkeydown = (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        choices.querySelector("button")?.click();
+      }
+    };
+    render();
+    dialog.showModal();
+    search.focus();
+  }
   const keys = [...new Set(data.flatMap((c) => Object.keys(c.filters)))];
   const first =
     map || section === "churches"
-      ? ["state", "denomination", "city"]
-      : keys.slice(0, 3);
+      ? ["network", "state", "denomination", "city"]
+      : section === "people"
+        ? ["network", "role", "church", "institution"]
+        : keys.slice(0, 3);
   for (const key of [...first, ...keys.filter((k) => !first.includes(k))]) {
     const choices = [
       ...new Set(data.flatMap((c) => c.filters[key] || [])),
@@ -87,11 +169,23 @@ export async function directory() {
     select.add(new Option("All", ""));
     for (const value of choices) select.add(new Option(value, value));
     selects.push(select);
-    label.append(select);
+    if (choices.length > 12 || choices.some((v) => v.length > 55)) {
+      const opener = document.createElement("button");
+      opener.type = "button";
+      opener.className = "pick";
+      opener.id = "pick-" + key;
+      opener.setAttribute("aria-haspopup", "dialog");
+      opener.onclick = () => pick(select);
+      select.hidden = true;
+      pickers.set(select, opener);
+      label.htmlFor = opener.id;
+      label.append(opener, select);
+    } else label.append(select);
     get(first.includes(key) ? "primaryFilters" : "extra").append(label);
   }
   const more = get<HTMLDetailsElement>("more");
-  more.hidden = !get("extra").children.length;
+  more.hidden = !selects.length;
+  get("extraPanel").hidden = !get("extra").children.length;
   const results = get("results"),
     pager = get("pager"),
     view = get("view"),
@@ -123,6 +217,17 @@ export async function directory() {
     const q = input.value.trim(),
       params = new URLSearchParams();
     if (q) params.set("q", q);
+    if (scoped) {
+      if (full) params.set("scope", "all");
+      if (related) params.set("scope", "related");
+      get("focus").setAttribute("aria-pressed", String(!full && !related));
+      get("related")?.setAttribute("aria-pressed", String(related));
+      if (get("peopleNote"))
+        get("peopleNote").textContent = related
+          ? "Direct collaborators of featured people. Shared work does not imply agreement."
+          : "Locations follow current church roles. Full profiles include earlier roles.";
+      get("all").setAttribute("aria-pressed", String(full));
+    }
     let matches = data;
     if (q) {
       const needle = q.toLocaleLowerCase();
@@ -137,6 +242,59 @@ export async function directory() {
       matches = [...new Set([...names, ...exact])];
       if (!matches.length) matches = fuse.search(q).map((r) => r.item);
     }
+    const within = (c: Card) =>
+      full || (related ? c.contacts.length > 0 : c.basis.length > 0);
+    const scopeMatches = matches.filter(within);
+    const allCount = matches.filter((c) =>
+      selects.every((s) => !s.value || c.filters[s.name]?.includes(s.value)),
+    ).length;
+    matches = scopeMatches;
+    const active = get("active");
+    active.replaceChildren();
+    for (const s of selects) {
+      if (s.name === "network" && s.parentElement)
+        s.parentElement.hidden = related;
+      const available = new Set(
+        data
+          .filter(within)
+          .filter((c) =>
+            selects.every(
+              (other) =>
+                other === s ||
+                !other.value ||
+                c.filters[other.name]?.includes(other.value),
+            ),
+          )
+          .flatMap((c) => c.filters[s.name] || []),
+      );
+      for (const o of s.options)
+        o.disabled = !!o.value && !o.selected && !available.has(o.value);
+      const opener = pickers.get(s);
+      if (opener) {
+        opener.textContent = s.value || "All";
+        opener.setAttribute(
+          "aria-label",
+          titleFor(s.name) + ": " + opener.textContent,
+        );
+      }
+      if (s.value) {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "chip";
+        chip.textContent = titleFor(s.name) + " · " + s.value;
+        chip.setAttribute("aria-label", "Remove " + chip.textContent);
+        chip.onclick = () => {
+          s.value = "";
+          page = 1;
+          draw("push");
+          more.querySelector("summary")?.focus();
+        };
+        active.append(chip);
+      }
+    }
+    more.querySelector("summary")!.textContent = active.children.length
+      ? "Filters (" + active.children.length + ")"
+      : "Filters";
     for (const s of selects)
       if (s.value) {
         params.set(s.name, s.value);
@@ -181,6 +339,13 @@ export async function directory() {
         el("p", "Try fewer filters or a different spelling."),
       );
     }
+    if (!full && !hits.length && allCount > 0) {
+      const reveal = document.createElement("button");
+      reveal.className = "plain";
+      reveal.textContent = "Show all " + allCount + " in the full directory";
+      reveal.onclick = () => get("all").click();
+      if (!hits.length) results.append(reveal);
+    }
     for (const group of grouped) {
       const rows = group.slice((page - 1) * size, page * size);
       if (!rows.length) continue;
@@ -190,7 +355,9 @@ export async function directory() {
         global ? "" : "sr",
       );
       const grid = el("div", "", "cards");
-      grid.append(...rows.map(result));
+      grid.append(
+        ...rows.map((c) => result(c, params.get("network") || undefined)),
+      );
       results.append(heading, grid);
     }
     if (pages > 1) {
@@ -215,11 +382,12 @@ export async function directory() {
   }
   function restore() {
     const params = new URLSearchParams(location.search);
+    full = !scoped || params.get("scope") === "all";
+    related = !!get("related") && params.get("scope") === "related";
     input.value = params.get("q") || "";
     for (const s of selects) {
-      s.value = params.get(s.name) || "";
+      s.value = related && s.name === "network" ? "" : params.get(s.name) || "";
       if (s.selectedIndex < 0) s.selectedIndex = 0;
-      if (s.value && more.contains(s)) more.open = true;
     }
     page = parseInt(params.get("page") || "1") || 1;
     compact = params.get("view") === "list";
@@ -251,6 +419,18 @@ export async function directory() {
     draw("push");
     input.focus();
   };
+  if (scoped)
+    for (const id of ["focus", "related", "all"]) {
+      if (!get(id)) continue;
+      get(id).onclick = () => {
+        full = id === "all";
+        related = id === "related";
+        if (related)
+          for (const s of selects) if (s.name === "network") s.value = "";
+        page = 1;
+        draw("push");
+      };
+    }
   if (view)
     view.onclick = () => {
       compact = !compact;
