@@ -198,6 +198,16 @@ try {
   assert(await p.locator("#pick-church:focus").count());
   await p.click("#all");
   assert.equal(await p.innerText("#count"), "857 results");
+  await p.click("#pick-church");
+  await p.fill("#picker input", "Christ Church Moscow");
+  await p
+    .getByRole("button", {
+      name: "Christ Church · Moscow, ID, US",
+      exact: true,
+    })
+    .click();
+  assert((await p.locator("h3 a").count()) > 0);
+  await p.click("button[type=reset]");
   await p.click("#focus");
   await p.locator(".disclose").first().click();
   assert.equal(

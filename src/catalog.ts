@@ -289,7 +289,13 @@ export function card(e: Entity) {
         ? {
             role: d.public_roles,
             denomination: denoms.map((o) => o.name),
-            church: linked("churches"),
+            // Keep old name-only URLs working. New choices identify the congregation by locality.
+            church: [
+              ...linked("churches"),
+              ...related
+                .filter((o) => o.kind === "churches")
+                .map((o) => o.name + " · " + places(o)),
+            ],
             institution: linked("institutions"),
             state: geo.map((g) => g.state),
             city: geo.map((g) => g.city),

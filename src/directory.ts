@@ -116,11 +116,17 @@ export async function directory() {
     search.value = "";
     function render() {
       choices.replaceChildren();
-      const query = search.value.trim().toLowerCase();
+      const words = search.value
+        .toLowerCase()
+        .split(/[^\p{L}\p{N}]+/u)
+        .filter(Boolean);
       for (const option of select.options) {
         if (
           option.disabled ||
-          (query && !option.text.toLowerCase().includes(query))
+          (select.name === "church" &&
+            option.value &&
+            !option.value.includes(" · ")) ||
+          !words.every((word) => option.text.toLowerCase().includes(word))
         )
           continue;
         const b = document.createElement("button");
