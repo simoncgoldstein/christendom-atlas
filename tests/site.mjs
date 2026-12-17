@@ -45,7 +45,7 @@ for (const file of files) {
   assert.equal($("h1").length, 1, file);
   assert.equal($("img:not([alt])").length, 0, file);
   assert(
-    !/research_notes|current_church_ids|identity_verification|inclusion_rationale|\[object Object\]/.test(
+    !/research_notes|denomination_ids|this pass|For Atlas users|Phase [12] |current_church_ids|identity_verification|inclusion_rationale|\[object Object\]/.test(
       html,
     ),
     file,

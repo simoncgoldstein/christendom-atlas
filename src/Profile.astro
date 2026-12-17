@@ -25,7 +25,7 @@ interface Props {
   e: Entity;
 }
 import { reasons, collaborators } from "./catalog";
-import { areas, review, classification } from "./focus";
+import { areas, review, classification, networks } from "./focus";
 const { e } = Astro.props;
 const { name, d, id, kind, image, edges } = e;
 const pin = point(d);
@@ -268,6 +268,16 @@ const normalizeRole = (type: string) =>
                 {b.text} →
               </a>
             ))}
+          {networks
+            .filter((n) => n.anchor === id)
+            .map((n) => (
+              <a
+                class="row"
+                href={url("search/?network=" + encodeURIComponent(n.name))}
+              >
+                Explore this network →
+              </a>
+            ))}
           {areas(id).map((a) => (
             <a
               class="row"
@@ -506,9 +516,7 @@ const normalizeRole = (type: string) =>
                       : c.source_entity_id === id
                         ? normalizeRole(c.relationship_type)
                         : inverse(c.relationship_type)}
-                    {c.connection_id ===
-                      "conn_person-toby-sumpter-elder-at-church-christ-church-moscow-id" &&
-                      " · Elder pro tem, 2025 secondary report only"}
+                    {c.role_detail && " · " + c.role_detail}
                     {c.connection_id ===
                       "conn_zachary-groff-editor-of-the-confessional-presbyterian" &&
                       " · Managing editor, 2022–2026"}

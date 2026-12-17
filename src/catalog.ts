@@ -133,7 +133,7 @@ export const leaders = (e: Entity) =>
       .map(
         (c) =>
           find(c.source_entity_id)!.name +
-          (c.source_entity_id === "person_george-grant" ? " (emeritus)" : ""),
+          (c.role_detail ? " (" + c.role_detail + ")" : ""),
       ),
   );
 type Basis = { text: string; path: string; group?: string };
