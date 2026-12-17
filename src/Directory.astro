@@ -17,7 +17,7 @@ const map = k === "map";
       </a>
     )}
   </div>
-  {["churches", "map", "people", "institutions"].includes(k) && (
+  {["churches", "map", "people", "institutions", "search"].includes(k) && (
     <div class="scopeBar">
       <div role="group" aria-label="Directory scope">
         <button id="focus" aria-pressed="true">
@@ -32,7 +32,7 @@ const map = k === "map";
           Full directory
         </button>
       </div>
-      <a href={url("methodology/#focus")}>Selection criteria</a>
+      <a href={url("networks/")}>Networks & regions →</a>
     </div>
   )}
   <form id="filters" role="search">
@@ -43,7 +43,7 @@ const map = k === "map";
         aria-label="Search directory"
         placeholder={
           map || k === "churches"
-            ? "Church, pastor, city or state…"
+            ? "Church, pastor or city…"
             : "Search by name or keyword…"
         }
       />
@@ -59,6 +59,9 @@ const map = k === "map";
         <summary>More filters</summary>
         <div class="filters" id="extra"></div>
       </details>
+      {k === "churches" && (
+        <a href={url("denominations/")}>Browse denominations →</a>
+      )}
     </details>
     <div id="active"></div>
   </form>
@@ -77,9 +80,7 @@ const map = k === "map";
     />
     <div id="choices"></div>
   </dialog>
-  {k === "churches" && (
-    <a href={url("denominations/")}>Browse denominations →</a>
-  )}
+
   {k === "people" && (
     <small id="peopleNote">
       Locations follow current church roles. Full profiles include earlier

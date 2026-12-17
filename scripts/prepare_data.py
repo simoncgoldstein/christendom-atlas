@@ -6,7 +6,7 @@ Requires jsonschema. Does not overwrite input files.
 import argparse, json, pathlib, collections
 from jsonschema.validators import validator_for
 KINDS = dict(people="person_id", churches="church_id", organizations="organization_id", denominations="denomination_id", connections="connection_id", sources="source_id", publications="publication_id")
-ROUTES = {"person":"people", "church":"churches", "institution":"institutions"}
+ROUTES = {"person":"people", "church":"churches", "organization":"institutions","publication":"publications","denomination":"denominations"}
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument("input",type=pathlib.Path)
 p.add_argument("output",type=pathlib.Path)
@@ -43,7 +43,7 @@ for x in data["churches"]:
     if (lat is None)!=(lon is None) or (lat is not None and not(-90<=lat<=90 and -180<=lon<=180)):
         errors.append(f"{x['church_id']}: invalid coordinates")
 index=load("search-index.json")
-kind_by_type={"church":"churches","person":"people","institution":"organizations"}
+kind_by_type={"church":"churches","person":"people","organization":"organizations","publication":"publications","denomination":"denominations"}
 for rec in index:
     typ=rec["type"]
     if typ not in ROUTES or rec["id"] not in ids[kind_by_type[typ]]:
@@ -56,3 +56,6 @@ args.output.mkdir(parents=True,exist_ok=True)
 for k,v in data.items(): write(k+".json",v)
 manifest=load("manifest.json");manifest.pop("internal_record_counts",None);manifest["record_counts"]={k:len(v) for k,v in data.items()}
 write("manifest.json",manifest);write("search-index.json",index);write("id-aliases.json",load("id-aliases.json"))
+
+for key in ("editorial","networks","ecosystems","images"):
+    write(key+".json",load(key+".json"))

@@ -1120,3 +1120,56 @@ details[open].localMap summary:after {
     margin-top: 0;
   }
 }
+#narrow {
+  display: block;
+  width: 100%;
+  margin-top: 0.4rem;
+}
+.browse {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 0 1.5rem;
+  align-items: start;
+}
+.collection > summary {
+  cursor: pointer;
+  font: 600 1.5rem/1.3 var(--heading-font, serif);
+  padding: 1rem 0;
+}
+.collection {
+  border-bottom: 1px solid var(--gold);
+}
+.collection[hidden] {
+  display: none;
+}
+.browse details {
+  border-top: 1px solid var(--gold);
+  padding: 0.6rem 0;
+}
+.browse summary {
+  display: list-item;
+  min-height: 38px;
+  cursor: pointer;
+}
+.browse a {
+  display: inline-block;
+  margin: 0 1rem 0 0;
+  padding: 0.6rem 0;
+  text-transform: capitalize;
+}
+.selection .row,
+.card .disclose {
+  display: block;
+}
+.card small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.card .disclose {
+  min-height: 40px;
+}
+.card [hidden],
+.browse[hidden],
+.browse [hidden] {
+  display: none;
+}

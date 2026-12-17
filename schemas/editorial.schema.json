@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "uniqueItems": true,
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "properties": {
+      "entity_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "classification": {
+        "enum": [
+          "Core",
+          "Associated",
+          "Supporting",
+          "Extended"
+        ]
+      },
+      "pillars": {
+        "type": "array",
+        "uniqueItems": true,
+        "minItems": 1,
+        "items": {
+          "enum": [
+            "Church",
+            "Household",
+            "Education",
+            "Intellectual life",
+            "Enterprise",
+            "Civil society"
+          ]
+        }
+      },
+      "rationale": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source_ids": {
+        "type": "array",
+        "uniqueItems": true,
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "links": {
+        "type": "array",
+        "uniqueItems": true,
+        "minItems": 0,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "required": [
+      "entity_id",
+      "classification",
+      "pillars",
+      "rationale",
+      "source_ids",
+      "links"
+    ],
+    "additionalProperties": false
+  }
+}

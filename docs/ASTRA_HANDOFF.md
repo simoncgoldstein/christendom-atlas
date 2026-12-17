@@ -1,3 +1,9 @@
+# v1.1 release process
+
+The owner authorized the existing public GitHub Pages deployment. Use the [current editorial policy](EDITORIAL_POLICY.md), [maintenance guide](MAINTENANCE.md) and README validation commands. Existing media rights flags remain in force. Keep unreviewed additions out of the release.
+
+## Archived v1.0 instructions
+
 # Astra implementation handoff
 **Ready for private implementation. Do not deploy or make the repositories public without owner approval.**
 

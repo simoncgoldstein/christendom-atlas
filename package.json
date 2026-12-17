@@ -26,11 +26,12 @@
     "world-atlas": "^2.0.2"
   },
   "name": "christendom-atlas",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "python3 scripts/unpack_media.py && astro dev",
-    "build": "python3 scripts/unpack_media.py && node tests/data.mjs && astro build",
+    "index": "node scripts/index.mjs",
+    "build": "npm run index && python3 scripts/unpack_media.py && node tests/data.mjs && astro build",
     "check": "astro check",
     "preview": "astro preview",
     "test": "node tests/site.mjs && node tests/browser.mjs"

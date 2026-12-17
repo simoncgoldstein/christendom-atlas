@@ -72,6 +72,9 @@ try {
       "people/douglas-wilson/",
       "institutions/canon-press/",
       "about/",
+      "methodology/",
+      "networks/",
+      "people/brian-sauve/",
       "corrections/",
       "credits/",
     ]) {
@@ -131,7 +134,7 @@ try {
   await p.click("#pager button:last-of-type");
   assert(p.url().includes("page=2"));
   await p.click("#all");
-  assert.equal(await p.innerText("#count"), "382 results");
+  assert.equal(await p.innerText("#count"), churches.length + " results");
   await p.click("#more > summary");
   await p.click("#pick-state");
   await p.fill("#picker input", "VA");
@@ -181,7 +184,12 @@ try {
   await p.setViewportSize({ width: 375, height: 850 });
   await go("people/");
   await p.click("#more > summary");
-  await p.selectOption("[name=network]", "American Reformer");
+  await p.click("#pick-network");
+  await p.fill("#picker input", "American Reformer");
+  await p
+    .locator("#choices button")
+    .filter({ hasText: "American Reformer" })
+    .click();
   assert(p.url().includes("network=American+Reformer"));
   assert((await p.locator(".reason").count()) > 0);
   assert(
@@ -197,7 +205,10 @@ try {
   await p.keyboard.press("Escape");
   assert(await p.locator("#pick-church:focus").count());
   await p.click("#all");
-  assert.equal(await p.innerText("#count"), "857 results");
+  assert.equal(
+    await p.innerText("#count"),
+    JSON.parse(fs.readFileSync("dist/people.json")).length + " results",
+  );
   await p.click("#pick-church");
   await p.fill("#picker input", "Christ Church Moscow");
   await p
@@ -214,6 +225,24 @@ try {
     await p.locator(".disclose").first().getAttribute("aria-expanded"),
     "true",
   );
+  await go("networks/");
+  await p.fill("#narrow", "Stonewall");
+  await p.locator(".browse summary:visible").click();
+  await p.locator(".browse a:visible").first().click();
+  assert.match(p.url(), /stonewall-fellowship/);
+  await go("institutions/?pillar=Education");
+  assert((await p.locator(".card").count()) > 0);
+  await go("search/?scope=all&region=Nashville-Franklin");
+  assert((await p.locator(".card").count()) > 1);
+  await go("churches/?network=Evangel+Presbytery");
+  assert.equal(await p.innerText("#count"), "9 results");
+  await p.click("#all");
+  assert.equal(await p.innerText("#count"), "10 results");
+  await p.click("#switch");
+  await p.waitForFunction(() =>
+    document.querySelector("#count").textContent.includes("results"),
+  );
+  assert.match(await p.innerText("#count"), /^10 results/);
   await go("institutions/american-reformer/");
   await p
     .locator("summary")

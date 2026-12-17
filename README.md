@@ -4,6 +4,10 @@ Building for generations.
 
 An independent directory of broadly Reformed churches, churchmen and institutions. [Visit Christendom Atlas](https://simoncgoldstein.github.io/christendom-atlas/).
 
+## Version 1.1
+
+Read the [editorial policy](docs/EDITORIAL_POLICY.md) and [incremental maintenance guide](docs/MAINTENANCE.md). Start with the churches and map. Use Networks & regions to explore 24 priority and eight supporting networks. Full directory includes broader reference listings.
+
 ## Local review
 
 Use Node 24, npm and Python 3. Run from the repository root.
@@ -19,6 +23,7 @@ Open [the local preview](http://localhost:4321/christendom-atlas/). For live edi
 ## Validation
 
 ```sh
+npm run index
 npm run check
 npx playwright-core install chromium --only-shell
 npm run build
@@ -32,7 +37,7 @@ Use `CHROME_BIN` to select an existing Chromium executable. CI runs the same che
 - `src/catalog.ts` joins public records, sources, connections, aliases and eligible media. The static endpoints in `src/pages/` expose directory subsets. Each profile is rendered at build time.
 - `src/directory.ts` handles URL state, search, facets and pagination. The list and Leaflet clusters consume the same matches. Use **Fit all results** to include distant markers. The initial broad view focuses on the contiguous United States.
 - `src/Profile.astro` displays documented material, caveats, sources and credits. More specific dated role qualifications take precedence over conflicting current flags. Undocumented values stay unknown.
-- `docs/` records the original specifications and release policy. The supplied datasets and media packs remain unchanged.
+- `docs/` records the original specifications and release policy. The v1.1 public datasets are canonical. Media packs retain the existing approved inventory.
 
 ## GitHub Pages
 

@@ -1,0 +1,107 @@
+---
+import { networks, ecosystems } from "./focus";
+import { all, card, find, url } from "./catalog";
+const rows = all.map(card);
+---
+
+<p>Explore a network’s work or find nearby churches and institutions.</p>
+<label for="narrow">Find a network or region</label>
+<input type="search" id="narrow" placeholder="Name or place" />
+<p id="found" role="status"></p>
+{["Priority", "Supporting", "Regions"].map((tier) => (
+  <details class="collection" open={tier === "Priority"}>
+    <summary>
+      {tier === "Regions" ? tier : tier + " networks"} (
+      {tier === "Regions"
+        ? ecosystems.length
+        : networks.filter((n) => n.tier === tier).length}
+      )
+    </summary>
+    <div class="browse">
+      {tier === "Regions"
+        ? ecosystems.map((a) => (
+            <details>
+              <summary>{a.metro}</summary>
+              {["churches", "institutions", "people"].map(
+                (k) =>
+                  rows.some(
+                    (c) => c.kind === k && a.entity_ids.includes(c.id),
+                  ) && (
+                    <a
+                      href={url(
+                        k + "/?scope=all&region=" + encodeURIComponent(a.metro),
+                      )}
+                    >
+                      {k}
+                    </a>
+                  ),
+              )}
+              <a
+                href={url(
+                  "search/?scope=all&region=" + encodeURIComponent(a.metro),
+                )}
+              >
+                All regional records
+              </a>
+            </details>
+          ))
+        : networks
+            .filter((n) => n.tier === tier)
+            .map((n) => (
+              <details>
+                <summary>{n.name}</summary>
+                <a href={url(find(n.anchor)!.path)}>
+                  {n.anchor.startsWith("pub_") ? "Publication" : "Profile"}
+                </a>
+                {["churches", "people", "institutions"].map((k) => {
+                  const eligible = rows.filter(
+                    (c) => c.kind === k && c.filters.network?.includes(n.name),
+                  );
+                  if (!eligible.some((c) => c.id !== n.anchor)) return null;
+                  const scope = eligible.some(
+                    (c) => c.basis.length && c.id !== n.anchor,
+                  )
+                    ? ""
+                    : "scope=all&";
+                  return (
+                    <a
+                      href={url(
+                        k +
+                          "/?" +
+                          scope +
+                          "network=" +
+                          encodeURIComponent(n.name),
+                      )}
+                    >
+                      {k}
+                    </a>
+                  );
+                })}
+              </details>
+            ))}
+    </div>
+  </details>
+))}
+<script>
+  const input = document.querySelector<HTMLInputElement>("#narrow")!;
+  input.oninput = () => {
+    const query = input.value.trim().toLowerCase();
+    let count = 0;
+    for (const group of document.querySelectorAll<HTMLElement>(".browse")) {
+      for (const row of group.querySelectorAll("details")) {
+        row.hidden = !row
+          .querySelector("summary")!
+          .textContent!.toLowerCase()
+          .includes(query);
+        if (!row.hidden) count++;
+      }
+      const parent = group.closest("details")!;
+      parent.hidden = !group.querySelector("details:not([hidden])");
+      parent.open =
+        query !== "" || parent === document.querySelector(".collection");
+    }
+    document.getElementById("found")!.textContent = query
+      ? count + " matches"
+      : "";
+  };
+</script>

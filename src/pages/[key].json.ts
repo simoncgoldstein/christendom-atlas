@@ -8,7 +8,15 @@ export function GET({ params }: { params: { key: string } }) {
     .map(card);
   return Response.json(
     params.key === "search"
-      ? items.map(({ filters, point, ...rest }) => ({ ...rest, filters: {} }))
+      ? items.map(({ filters, point, ...rest }) => ({
+          ...rest,
+          filters: {
+            network: filters.network || [],
+            pillar: filters.pillar || [],
+            region: filters.region || [],
+            classification: filters.classification || [],
+          },
+        }))
       : items,
   );
 }

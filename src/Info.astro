@@ -1,6 +1,6 @@
 ---
 import { url, pages, all, images, find, groups } from "./catalog";
-import { institutionsInFocus, peopleInFocus } from "./focus";
+import Discovery from "./Discovery.astro";
 import Credit from "./Credit.astro";
 import { Content } from "../docs/CONTENT.md";
 interface Props {
@@ -17,6 +17,7 @@ const issue =
 <section class="wrap prose">
   <div class="eyebrow">Christendom Atlas</div>
   {k !== "about" && <h1>{pages[k]}</h1>}
+  {k === "networks" && <Discovery />}
   {k === "about" && (
     <>
       <Content />
@@ -37,52 +38,35 @@ const issue =
   )}
   {k === "methodology" && (
     <>
-      <h2 id="focus">How the focused directory works</h2>
+      <h2 id="focus">How listings are selected</h2>
       <p>
-        Start with five publications and publishers. Select one to see the
-        people connected to it.
-      </p>
-      <ul>
-        {institutionsInFocus.map((id) => (
-          <li>
-            <a
-              href={url(
-                "people/?network=" + encodeURIComponent(find(id)!.name),
-              )}
-            >
-              {find(id)!.name}
-            </a>
-          </li>
-        ))}
-      </ul>
-      <p>
-        People enter this view through a documented current role in authorship,
-        publishing, editing, leadership, board service or a fellowship, or
-        through direct editorial selection. A byline documents a contribution.
-        It does not establish agreement with every view a publisher holds.
+        Start with churches and people doing sustained public work across the{" "}
+        <a href={url("networks/")}>priority networks</a>. A denomination, a
+        single byline or a guest appearance alone never qualifies a listing.
       </p>
       <details class="fold">
-        <summary>Individually selected churchmen and writers</summary>
-        {peopleInFocus.map((id) => (
-          <a class="row" href={url(find(id)!.path)}>
-            {find(id)!.name}
-          </a>
-        ))}
+        <summary>Four classifications</summary>
+        <p>
+          <strong>Core</strong> records document substantial direct activity.{" "}
+          <strong>Associated</strong> records show collaboration or an active
+          church officer’s work. That work does not speak for the church.
+        </p>
+        <p>
+          <strong>Supporting</strong> institutions appear alongside these
+          groups. <strong>Extended</strong> records provide reference and
+          history. Select <a href={url("search/?scope=all")}>Full directory</a>{" "}
+          for every listing.
+        </p>
       </details>
-      <p>
-        Churches appear through a current, sourced pastor or elder connection to
-        one of these people. Denominational membership alone, guest appearances,
-        former roles and shared contacts do not qualify. A leader’s views cannot
-        be attributed to a congregation without separate evidence.
-      </p>
-      <p>
-        <a href={url("people/?scope=related")}>Collaborators</a> shows other
-        people with a current, sourced ministry collaboration or coauthorship
-        directly linked to someone in focus. This list does not expand through
-        further contacts. Choose{" "}
-        <a href={url("churches/?scope=all")}>Full directory</a> for broader
-        coverage. Global search includes all records.
-      </p>
+      <details class="fold">
+        <summary>Networks and places</summary>
+        <p>
+          Network filters follow documented current work, including an officer’s
+          own work. They do not establish membership or agreement. Regional
+          lists bring together local records without implying a partnership.
+          Collaborators are shown separately.
+        </p>
+      </details>
       <h2>What a record establishes</h2>
       <p>
         Profiles draw on public directories, institutional statements,
@@ -161,6 +145,11 @@ const issue =
   )}
   {k === "changelog" && (
     <>
+      <h2>Version 1.1 · 17 December 2026</h2>
+      <p>
+        Added four classifications, 32 networks, six pillars and 13 regional
+        directories. Reconciled officer roles and separated historical ties.
+      </p>
       <h2>17 December 2026</h2>
       <p>
         Added the <a href={url("methodology/#focus")}>focused directory</a> and
@@ -170,11 +159,9 @@ const issue =
       </p>
       <h2>Version 1.0 · 16 December 2026</h2>
       <p>
-        First release with {groups.churches.length} church records,{" "}
-        {groups.people.length} people, {groups.institutions.length}{" "}
-        institutions, {groups.denominations.length} denominations and
-        categories, and {groups.publications.length} publications. Incorporates
-        the staged location and website corrections. Image rights and editorial
+        First release with 382 churches, 857 people, 105 institutions, 31
+        denominations and categories, and 82 publications. Incorporates the
+        staged location and website corrections. Image rights and editorial
         review remain open.
       </p>
     </>

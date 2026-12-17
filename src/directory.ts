@@ -21,7 +21,9 @@ const titles: Record<string, string> = {
   institutions: "Institutions",
   denominations: "Denominations",
   publications: "Publications",
-  network: "Focus group",
+  network: "Network",
+  pillar: "Institutional pillar",
+  region: "Regional directory",
   metro: "Metropolitan area",
   state: "State / province",
   denomination: "Denomination / tradition",
@@ -47,28 +49,35 @@ function result(c: Card, network?: string) {
   title.append(link(c.name, href));
   if (c.meta) body.append(el("small", c.meta));
   body.append(title);
-  const reason =
-    c.basis.find((r) => network && r.group === network) ||
-    c.basis[0] ||
-    c.contacts[0];
-  if (reason && ["people", "churches"].includes(c.kind))
-    body.append(el("small", reason.text, "reason"));
-  if (c.summary) {
+  if (c.kind !== "denominations")
+    body.append(
+      el(
+        "small",
+        [
+          c.classification,
+          network ||
+            (c.kind === "churches" && c.basis.length
+              ? c.basis[0].text.split(" · ").slice(0, 2).join(" · ")
+              : ""),
+        ]
+          .filter(Boolean)
+          .join(" · "),
+        "reason",
+      ),
+    );
+  if (c.summary && c.summary !== c.name) {
     const summary = el("p", c.summary);
-    body.append(summary);
-    if (c.summary.length > 125) {
-      summary.className = "clipped";
-      const toggle = document.createElement("button");
-      toggle.className = "disclose";
-      toggle.textContent = "Read more";
-      toggle.setAttribute("aria-expanded", "false");
-      toggle.onclick = () => {
-        const clipped = summary.classList.toggle("clipped");
-        toggle.textContent = clipped ? "Read more" : "Show less";
-        toggle.setAttribute("aria-expanded", String(!clipped));
-      };
-      body.append(toggle);
-    }
+    summary.hidden = true;
+    const toggle = document.createElement("button");
+    toggle.className = "disclose";
+    toggle.textContent = "Details";
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.onclick = () => {
+      summary.hidden = !summary.hidden;
+      toggle.textContent = summary.hidden ? "Details" : "Show less";
+      toggle.setAttribute("aria-expanded", String(!summary.hidden));
+    };
+    body.append(toggle, summary);
   }
   if (c.leadership.length)
     body.append(
@@ -159,10 +168,12 @@ export async function directory() {
   const keys = [...new Set(data.flatMap((c) => Object.keys(c.filters)))];
   const first =
     map || section === "churches"
-      ? ["network", "state", "denomination", "city"]
+      ? ["network", "state", "region", "denomination"]
       : section === "people"
-        ? ["network", "role", "church", "institution"]
-        : keys.slice(0, 3);
+        ? ["network", "role", "church", "pillar"]
+        : section === "institutions"
+          ? ["network", "pillar", "region", "type"]
+          : keys.slice(0, 3);
   for (const key of [...first, ...keys.filter((k) => !first.includes(k))]) {
     const choices = [
       ...new Set(data.flatMap((c) => c.filters[key] || [])),
@@ -306,6 +317,14 @@ export async function directory() {
         params.set(s.name, s.value);
         matches = matches.filter((c) => c.filters[s.name]?.includes(s.value));
       }
+    if (!q && !full && !related) {
+      const order = ["Core", "Associated", "Supporting", "Extended"];
+      matches.sort(
+        (a, b) =>
+          order.indexOf(a.classification) - order.indexOf(b.classification) ||
+          a.name.localeCompare(b.name),
+      );
+    }
     hits = matches;
     const size = global ? 5 : 12;
     const grouped = global
@@ -345,12 +364,12 @@ export async function directory() {
         el("p", "Try fewer filters or a different spelling."),
       );
     }
-    if (!full && !hits.length && allCount > 0) {
+    if (!full && allCount > hits.length && (global || !hits.length)) {
       const reveal = document.createElement("button");
       reveal.className = "plain";
       reveal.textContent = "Show all " + allCount + " in the full directory";
       reveal.onclick = () => get("all").click();
-      if (!hits.length) results.append(reveal);
+      results.append(reveal);
     }
     for (const group of grouped) {
       const rows = group.slice((page - 1) * size, page * size);

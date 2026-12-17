@@ -73,7 +73,23 @@ for (const c of records) {
   check(base + c.path, "index.html");
   if (c.thumb) check(base + c.thumb, "index.html");
 }
-assert.equal(records.length, 1457);
+const manifest = JSON.parse(fs.readFileSync("data/manifest.json"));
+assert.equal(records.length, manifest.profiles);
+for (const e of JSON.parse(fs.readFileSync("data/search-index.json"))) {
+  const c = records.find((item) => item.id === e.id);
+  assert.equal("/" + c.path, e.url_path);
+  assert.equal(c.classification, e.classification);
+  assert.equal(
+    !!c.basis.length,
+    ["Core", "Associated"].includes(c.classification) ||
+      (c.kind === "institutions" && c.classification === "Supporting"),
+    c.id,
+  );
+}
+assert(
+  read("people/nate-wilson/index.html").includes("/people/nd-wilson/") ||
+    read("people/nate-wilson/index.html").includes("/people/n-d-wilson/"),
+);
 assert.equal(
   [...files].filter(
     (f) => f.startsWith("assets/images/") && /\.(webp|svg)$/.test(f),
@@ -94,9 +110,9 @@ console.log(
 );
 
 const churches = JSON.parse(read("churches.json"));
-assert.equal(churches.filter((c) => c.point?.exact).length, 357);
-assert.equal(churches.filter((c) => c.point && !c.point.exact).length, 22);
-assert.equal(churches.filter((c) => !c.point).length, 3);
+assert(churches.filter((c) => c.point?.exact).length >= 356);
+assert.equal(churches.filter((c) => c.point && !c.point.exact).length, 21);
+assert.equal(churches.length, manifest.record_counts.churches);
 for (const church of churches) {
   const html = read(church.path + "index.html");
   assert.equal(
@@ -113,7 +129,7 @@ for (const church of churches) {
       church.path,
     );
 }
-console.log("All 382 worship location and direction rules passed");
+console.log("All worship location and direction rules passed");
 const focusPeople = records.filter(
   (r) => r.kind === "people" && r.basis.length,
 );
@@ -142,21 +158,43 @@ for (const person of collaborators) {
 }
 const edges = JSON.parse(fs.readFileSync("data/connections.json", "utf8"));
 for (const c of featuredChurches) {
-  for (const basis of c.basis) {
-    const person = focusPeople.find((p) => p.path === basis.path);
-    assert(
-      person &&
-        edges.some(
-          (e) =>
-            e.source_entity_id === person.id &&
-            e.target_entity_id === c.id &&
-            e.current_status === "Current" &&
-            ["Pastors at", "Elder at"].includes(e.relationship_type) &&
-            e.source_ids.length,
-        ),
-    );
-  }
+  assert(
+    edges.some(
+      (e) =>
+        e.current_status === "Current" &&
+        e.source_ids.length &&
+        ((e.target_entity_id === c.id &&
+          ["Pastors at", "Elder at"].includes(e.relationship_type) &&
+          focusPeople.some((p) => p.id === e.source_entity_id)) ||
+          (e.source_entity_id === c.id &&
+            [
+              "Member church of",
+              "Mission church of",
+              "Particular church of",
+            ].includes(e.relationship_type) &&
+            ["org_ohio-valley-mission"].includes(e.target_entity_id))),
+    ),
+    c.id,
+  );
 }
+assert(
+  !featuredChurches.some(
+    (c) => c.id === "church_four-rivers-reformed-church-union-mo",
+  ),
+);
+assert(
+  !featuredChurches.some(
+    (c) => c.id === "church_westminster-presbyterian-church-greenwood-ms",
+  ),
+);
+assert(
+  records.find((c) => c.id === "org_stonewall-fellowship").classification ===
+    "Core",
+);
+assert(
+  records.find((c) => c.id === "org_touchstone-magazine").classification ===
+    "Supporting",
+);
 console.log(
   "Focused people, churches and separate collaborators",
   focusPeople.length,

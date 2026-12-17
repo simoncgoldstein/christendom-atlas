@@ -25,6 +25,7 @@ interface Props {
   e: Entity;
 }
 import { reasons, collaborators } from "./catalog";
+import { areas, review, classification } from "./focus";
 const { e } = Astro.props;
 const { name, d, id, kind, image, edges } = e;
 const pin = point(d);
@@ -119,6 +120,7 @@ for (const [field, entries] of Object.entries(d.field_evidence || {}) as [
 }
 const ids = unique<string>([
   ...d.source_ids,
+  ...(review(id)?.source_ids || []),
   ...(d.overview_source_ids || d.biography_source_ids || []),
   ...Object.keys(evidence),
   ...edges.flatMap((c) => c.source_ids),
@@ -227,24 +229,65 @@ const normalizeRole = (type: string) =>
           )}
         </p>
       )}
-      {collaborators(e).length > 0 && (
-        <div class="basis">
-          <strong>Collaborators</strong>
+      {kind !== "denominations" && (
+        <details class="fold selection">
+          <summary>{classification(id)} · Why listed</summary>
+          <p>
+            {review(id)?.rationale ||
+              "Broader directory reference. See the documented roles and sources below."}
+            {citations(review(id)?.source_ids || d.source_ids.slice(0, 2)).map(
+              (n) => (
+                <a
+                  class="cite"
+                  href={"#source-" + n}
+                  aria-label={"Source " + n}
+                >
+                  [{n}]
+                </a>
+              ),
+            )}
+          </p>
+          {church && reasons(id).length > 0 && (
+            <small>
+              An officer’s work is personal unless the congregation states
+              otherwise.
+            </small>
+          )}
+          {review(id)?.pillars.map((p) => (
+            <a
+              class="row"
+              href={url("institutions/?pillar=" + encodeURIComponent(p))}
+            >
+              {p} institutions →
+            </a>
+          ))}
+          {reasons(id)
+            .filter((b) => b.group && b.path !== e.path)
+            .map((b) => (
+              <a class="row" href={url(b.path)}>
+                {b.text} →
+              </a>
+            ))}
+          {areas(id).map((a) => (
+            <a
+              class="row"
+              href={url("search/?scope=all&region=" + encodeURIComponent(a))}
+            >
+              {a} →
+            </a>
+          ))}
           {collaborators(e).map((b) => (
-            <a href={url(b.path)}>{b.text}</a>
+            <a class="row" href={url(b.path)}>
+              {b.text}
+            </a>
           ))}
-        </div>
-      )}
-      {reasons(id).length > 0 && (
-        <div class="basis">
-          <strong>In focus</strong>
-          {reasons(id).map((b) => (
-            <a href={url(b.path)}>{b.text}</a>
-          ))}
-        </div>
+          <a class="row" href={url("methodology/#focus")}>
+            Selection criteria →
+          </a>
+        </details>
       )}
       {overview &&
-        (overview.length > 360 ? (
+        (overview.length > 235 ? (
           <details class="overview">
             <summary>{kind === "people" ? "Biography" : "Overview"}</summary>
             <p class="intro">{overview}</p>

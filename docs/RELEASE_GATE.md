@@ -1,3 +1,9 @@
+# v1.1 release process
+
+The owner authorized the existing public GitHub Pages deployment. Use the [current editorial policy](EDITORIAL_POLICY.md), [maintenance guide](MAINTENANCE.md) and README validation commands. Existing media rights flags remain in force. Keep unreviewed additions out of the release.
+
+## Archived v1.0 instructions
+
 # Release gate
 Data and media staged 2026-12-16. Ready for private implementation; public deployment is **not authorized**.
 - Independent structural validation: zero errors; two warnings about distinct people/churches with identical names. All 382 search paths corrected.

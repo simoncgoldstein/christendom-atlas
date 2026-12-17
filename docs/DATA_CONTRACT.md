@@ -1,12 +1,16 @@
-# Christendom Atlas — Frontend Data Contract (v1.0.0)
+# Christendom Atlas — Frontend Data Contract (v1.1.0)
 
-Static GitHub Pages app; no backend, database, auth, or paid API. Consume `public-data/` only.
+Static GitHub Pages app; no backend, database, auth, or paid API. Consume `data/` only.
+
+## Selection and discovery
+
+See [maintenance](MAINTENANCE.md). Validate editorial.json, networks.json, ecosystems.json and search-index.json with the corresponding schemas. The classification in editorial.json controls selection. Legacy directory_role fields are descriptive. The search index includes all five public entity types. The public route for an organization is institutions. Current roles alone feed affiliation filters. Historical contacts remain on profiles.
 
 ## Files
-- `public-data/{people,churches,organizations,denominations,connections,sources,publications}.json`
-- `public-data/manifest.json` — schema version, build date, record counts.
-- `public-data/search-index.json` — lightweight global-search index (id, type, name, slug, url_path, short_description, city, state, search_text).
-- `public-data/id-aliases.json` — merged Phase II IDs → canonical IDs (redirects).
+- `data/{people,churches,organizations,denominations,connections,sources,publications}.json`
+- `data/manifest.json` — schema version, build date, record counts.
+- `data/search-index.json` — lightweight global-search index (id, type, name, slug, url_path, classification, area, search_text).
+- `data/id-aliases.json` — merged Phase II IDs → canonical IDs (redirects).
 
 ## Navigation & URLs
 Churches `/churches/`, Map `/map/`, People `/people/`, Institutions `/institutions/`, About `/about/`.
@@ -23,7 +27,7 @@ Permanent profile URLs: `/churches/{slug}/`, `/people/{slug}/`, `/institutions/{
 - Unknown values are null — display "Not documented", never infer.
 
 ## Repository integration
-The release data lives at repository-root `data/` (the upstream archive calls this `public-data/`). Do not serve internal datasets. Route paths in the index are relative to the deployment base; normalize entity routes before building. Do not trust hand-written route plurals. Build-time imports are preferred; expose only the client-side subsets needed by interactive views.
+The release data lives at repository-root `data/` (the upstream archive calls this `data/`). Do not serve internal datasets. Route paths in the index are relative to the deployment base; normalize entity routes before building. Do not trust hand-written route plurals. Build-time imports are preferred; expose only the client-side subsets needed by interactive views.
 
 Media is optional and joins by entity ID. The owner selected permissive private staging with explicit rights labels; follow MEDIA_POLICY.md and do not expose rejected candidates or permissions worklists. Asset packs are expanded by scripts/unpack_media.py before build. A record with precise coordinates but no independently documented public worship address must not be displayed with an exact location pin until reviewed.
 
